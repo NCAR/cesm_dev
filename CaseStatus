@@ -393,3 +393,5 @@ P03010039, Normal, True' from dir '/glade/campaign/cesm/cesmdata/cseg/runs/cesm2
  ---------------------------------------------------
 2026-11-30 06:19:23: st_archive success 8349582.desched1
  ---------------------------------------------------
+2026-11-30 06:19:26: case.submit starting case.run:8351489.desched1, case.st_archive:8351490.desched1
+ ---------------------------------------------------
