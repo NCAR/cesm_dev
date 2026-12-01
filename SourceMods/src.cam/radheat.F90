@@ -304,10 +304,6 @@ end subroutine radheat_readnl
 
    qrs_mlt_prof = qrs_mlt_profile_a( zref_mid_7km )
    do k = 1,pver
-      ! BUGFIX (radheat MT cold-lid): qrs_mlt_prof is in K/day, so qrs_mlt was K/s,
-      ! but merge_qrx blends it with qrs (=qrs_prime, J/kg/s). Convert to J/kg/s using
-      ! the composition-dependent cpairv before the merge, otherwise the M/LT SW heating
-      ! is ~cpair (~1004x) too small wherever qrl_wt<1 (MT lid, p<~20 Pa) -> cold bias.
       qrs_mlt(:ncol,k) = cpairv(:ncol,k,lchnk) * qrsmlt_scaling * qrs_mlt_prof(k) * max( coszrs(:ncol) , 0._r8 ) / 86400._r8
    end do
 

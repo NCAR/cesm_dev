@@ -34,3 +34,5 @@
  ---------------------------------------------------
 2026-12-01 16:23:38: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=12:00:00 --subgroup case.run  </command>
  ---------------------------------------------------
+2026-12-01 16:26:01: xmlchange success <command> ./xmlchange JOB_PRIORITY=special --force  </command>
+ ---------------------------------------------------
