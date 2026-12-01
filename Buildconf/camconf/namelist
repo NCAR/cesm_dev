@@ -99,4 +99,8 @@ effgw_rdg_beta_max     = 0.75D0
 
 
 
+diff_sponge_fac = 0.1 
+
+
+
 / 

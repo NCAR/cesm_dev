@@ -558,7 +558,7 @@
 /
 &vert_diff_nl
  diff_cnsrv_mass_check		=  .false. 
- diff_sponge_fac		=  0.0D0 
+ diff_sponge_fac		= 0.1
  do_iss		=  .true.  
 /
 &wetdep_inparm
