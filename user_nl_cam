@@ -46,3 +46,9 @@ gw_qbo_hdepth_scaling = 0.29D0
 effgw_rdg_beta         = 0.75D0        
 effgw_rdg_beta_max     = 0.75D0
 
+ ubc_file_cycle_yr= 1850
+ ubc_file_input_type= 'CYCLICAL'
+ ubc_file_path= '/glade/campaign/acom/acom-climate/shawnh/Forcing_Files/b.e30_alpha11b.B1850C_MTt4s.ne30_t233_wgx3.406/GHGloss_ratesCyclic1850/
+GHGloss_rates_1850_10_50_month_1zm_Cyclical_c20261020.nc'
+ ubc_specifier= 'Q:H2O->UBC_FILE'
+
