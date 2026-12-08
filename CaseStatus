@@ -26,3 +26,5 @@
  ---------------------------------------------------
 2026-12-07 18:13:28: xmlchange success <command> ./xmlchange OCN_DIAG_MODE=production  </command>
  ---------------------------------------------------
+2026-12-07 18:13:37: xmlchange success <command> ./xmlchange JOB_PRIORITY=special --force  </command>
+ ---------------------------------------------------
