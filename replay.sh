@@ -58,3 +58,9 @@ cd "${CASEDIR}"
 
 ./case.build --clean
 
+./case.setup
+
+./case.setup --reset
+
+./case.build
+
