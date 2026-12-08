@@ -47,3 +47,4 @@ Writing nuopc_runconfig for components ['CPL', 'ATM', 'LND', 'ICE', 'OCN', 'ROF'
  - Checking for required input datasets in DIN_LOC_ROOT
 -------------------------------------------------------------------------
 run command is mpibind  --label  --line-buffer  --  /glade/derecho/scratch/hannay/b.e30_alpha11d_landice.B1850_LTso.ne30_t233_wgx3.439/bld/cesm.exe   >> cesm.log.$LID 2>&1  
+=>> PBS: job killed: walltime 43217 exceeded limit 43200
