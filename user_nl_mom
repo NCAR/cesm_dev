@@ -16,7 +16,7 @@ DYE_SOURCE_MINDEPTH = 400.0, 300.0
 DYE_SOURCE_MAXDEPTH = 1500.0, 1500.0
 
 BBL_EFFIC = 0.01
-NL_VSTRESS = False
+NL_VSTRESS = True
 
 ! HYBRID_MAP test 4 (2026-11-13)
 ALE_COORDINATE_CONFIG = "HYBRID_MAP:/glade/work/gmarques/mom6_input/hm4.nc,map,sigma2,dz"
