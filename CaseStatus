@@ -22,3 +22,5 @@
  ---------------------------------------------------
 2026-12-07 18:13:24: xmlchange success <command> ./xmlchange GET_REFCASE=true  </command>
  ---------------------------------------------------
+2026-12-07 18:13:26: xmlchange success <command> ./xmlchange RUN_REFDIR=cesm2_init  </command>
+ ---------------------------------------------------
