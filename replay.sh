@@ -1,0 +1,14 @@
+#!/bin/bash
+
+set -e
+
+# Created 2026-12-07 18:12:55
+
+CASEDIR="/glade/campaign/cesm/cesmdata/cseg/runs/cesm2_0/b.e30_alpha11d_landice.B1850_LTso.ne30_t233_wgx3.441"
+
+/glade/work/hannay/cesm_tags/cesm3_0_alpha11d_landice/cime/scripts/create_newcase --compset 1850_CAM70%LT_CLM60%BGC-CROP_CICE_MOM6%MARBL-BIO_MOSART_DGLC%NOEVOLVE_WW3_SESP --res ne30pg3_t233_wg37 --case "${CASEDIR}" --run-unsupported --project 93300722
+
+cd "${CASEDIR}"
+
+./case.setup
+
