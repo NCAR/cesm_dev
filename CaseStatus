@@ -40,3 +40,8 @@
  ---------------------------------------------------
 2026-12-07 17:29:02: case.build starting 
  ---------------------------------------------------
+2026-12-07 17:29:09: case.build error 
+ERROR: Command /glade/work/hannay/cesm_tags/cesm3_0_alpha11d_landice/components/cam/bld/build-namelist -ntasks 5400 -csmdata /glade/campaign/cesm/cesmdata/inputdata -infile /glade/campaign/cesm/cesmdata/cseg/runs/cesm2_0/b.e30_alpha11d_landice.B1850_LTso.ne30_t233_wgx3.439/Buildconf/camconf/namelist -start_ymd 00010101 -ignore_ic_year -use_case 1850_cam_lt -inputdata /glade/campaign/cesm/cesmdata/cseg/runs/cesm2_0/b.e30_alpha11d_landice.B1850_LTso.ne30_t233_wgx3.439/Buildconf/cam.input_data_list -namelist " &atmexp /"  -cmeps failed rc=255
+out=
+err=ERROR(Build::Namelist::_parse_next): expect a F90 constant for a namelist instead got:  '/glade/campaign/acom/acom-climate/shawnh/Forcing_Files/b.e30_alpha11b.B1850C_MTt4s.ne30_t233_wgx3.406/GHGloss_ratesCyclic1850/
+ ---------------------------------------------------
