@@ -94,3 +94,7 @@ cd "${CASEDIR}"
 
 ./xmlchange NTASKS_OCN=2560
 
+./case.setup --reset
+
+./xmlchange NTASKS_OCN=2560
+

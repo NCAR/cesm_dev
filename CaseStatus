@@ -168,3 +168,9 @@ P03010039, Normal, True' from dir '/glade/campaign/cesm/cesmdata/cseg/runs/cesm2
  ---------------------------------------------------
 2026-12-08 11:22:15: xmlchange success <command> ./xmlchange NTASKS_OCN=2560  </command>
  ---------------------------------------------------
+2026-12-08 11:22:18: case.setup starting 
+ ---------------------------------------------------
+2026-12-08 11:22:21: case.setup success 
+ ---------------------------------------------------
+2026-12-08 11:22:33: xmlchange success <command> ./xmlchange NTASKS_OCN=2560  </command>
+ ---------------------------------------------------
