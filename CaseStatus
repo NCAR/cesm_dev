@@ -45,3 +45,5 @@ ERROR: Command /glade/work/hannay/cesm_tags/cesm3_0_alpha11d_landice/components/
 out=
 err=ERROR(Build::Namelist::_parse_next): expect a F90 constant for a namelist instead got:  '/glade/campaign/acom/acom-climate/shawnh/Forcing_Files/b.e30_alpha11b.B1850C_MTt4s.ne30_t233_wgx3.406/GHGloss_ratesCyclic1850/
  ---------------------------------------------------
+2026-12-07 17:32:39: case.build starting 
+ ---------------------------------------------------
