@@ -109,4 +109,8 @@ effgw_rdg_beta_max     = 0.75D0
 
 
 
+ncdata = '/glade/campaign/cesm/cesmdata/inputdata/cesm2_init/b.e30_beta06.B1850C_LTso.ne30_t232_wgx3.166/0237-01-01/b.e30_beta06.B1850C_LTso.ne30_t232_wgx3.166.cam.i.0237-01-01-00000.nc'
+
+
+
 / 
