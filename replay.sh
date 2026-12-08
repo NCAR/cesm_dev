@@ -50,3 +50,7 @@ cd "${CASEDIR}"
 
 ./xmlchange NTASKS_OCN=2560
 
+./case.setup --reset
+
+./case.build --clean
+
