@@ -320,3 +320,5 @@ P03010039, Normal, True' from dir '/glade/campaign/cesm/cesmdata/cseg/runs/cesm2
  ---------------------------------------------------
 2026-12-10 14:36:35: model execution starting 8475968.desched1
  ---------------------------------------------------
+2026-12-10 15:39:54: xmlchange success <command> ./xmlchange RESUBMIT=0  </command>
+ ---------------------------------------------------
