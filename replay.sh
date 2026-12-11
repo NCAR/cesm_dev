@@ -34,3 +34,5 @@ cd "${CASEDIR}"
 
 ./xmlchange JOB_PRIORITY=special --force
 
+./xmlchange RESUBMIT=25,STOP_N=5,STOP_OPTION=nyears
+
