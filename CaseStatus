@@ -14,3 +14,5 @@
  ---------------------------------------------------
 2026-12-11 10:11:03: xmlchange success <command> ./xmlchange RUN_TYPE=hybrid  </command>
  ---------------------------------------------------
+2026-12-11 10:11:05: xmlchange success <command> ./xmlchange GET_REFCASE=true  </command>
+ ---------------------------------------------------
