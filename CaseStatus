@@ -48,3 +48,7 @@
  ---------------------------------------------------
 2026-12-11 11:59:05: model execution success 8484053.desched1
  ---------------------------------------------------
+2026-12-11 11:59:07: case.run error 
+ERROR: Model did not complete - see /glade/derecho/scratch/gmarques/b.e30_alpha11d_landice.B1850_LTso.ne30_t233_wgx3.442/run/med.log.8484053.desched1.261211-115741 
+ 
+ ---------------------------------------------------
