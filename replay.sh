@@ -46,3 +46,5 @@ cd "${CASEDIR}"
 
 ./case.submit
 
+./xmlchange ROF2OCN_ICE_RMAPNAME=/glade/work/gmarques/cesm/tx2_3/runoff_mapping/iceberg/map_r05_to_tx2_3v3_nnsm_e100r100sh_e250r250nh_merged_modified_icbant_deep1000ramp65to60r3250_261210.nc
+

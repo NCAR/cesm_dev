@@ -36,3 +36,5 @@
  ---------------------------------------------------
 2026-12-11 11:17:28: case.submit success case.run:8483987.desched1, case.st_archive:8483988.desched1
  ---------------------------------------------------
+2026-12-11 11:20:51: xmlchange success <command> ./xmlchange ROF2OCN_ICE_RMAPNAME=/glade/work/gmarques/cesm/tx2_3/runoff_mapping/iceberg/map_r05_to_tx2_3v3_nnsm_e100r100sh_e250r250nh_merged_modified_icbant_deep1000ramp65to60r3250_261210.nc  </command>
+ ---------------------------------------------------
