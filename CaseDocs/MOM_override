@@ -23,7 +23,7 @@ NL_VSTRESS = True
 #override MEKE_FRCOEFF = 0.25
 #override USE_KH_BG_2D = False
 #override TAPER_LEITHY = False
-#override TOPO_FILE = "/glade/work/gmarques/mom6_input/topo_sfzflat.nc"
+#override TOPO_FILE = "../../../../../../../../../../glade/work/gmarques/mom6_input/topo_sfzflat.nc"
 
 KPP%
 KPP_NONSOLAR_BUOY_FLUX_BUG = False

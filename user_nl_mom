@@ -41,4 +41,4 @@ USE_KH_BG_2D = False
 TAPER_LEITHY = False
 
 ! new topo file
-TOPO_FILE = "/glade/work/gmarques/mom6_input/topo_sfzflat.nc"
+TOPO_FILE = "../../../../../../../../../../glade/work/gmarques/mom6_input/topo_sfzflat.nc"
