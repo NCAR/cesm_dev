@@ -22,3 +22,5 @@ cd "${CASEDIR}"
 
 ./xmlchange RUN_REFCASE=b.e30_alpha11d_landice.B1850_LTso.ne30_t233_wgx3.441
 
+./xmlchange RUN_REFDATE=0037-01-01
+
