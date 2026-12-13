@@ -144,3 +144,5 @@ ERROR: Model did not complete - see /glade/derecho/scratch/gmarques/b.e30_alpha1
  ---------------------------------------------------
 2026-12-13 09:55:04: case.submit starting case.run:8510750.desched1, case.st_archive:8510751.desched1
  ---------------------------------------------------
+2026-12-13 09:55:06: case.submit success case.run:8510750.desched1, case.st_archive:8510751.desched1
+ ---------------------------------------------------
