@@ -32,3 +32,5 @@
  ---------------------------------------------------
 2026-12-15 16:58:28: xmlchange success <command> ./xmlchange RUN_REFDIR=cesm2_init  </command>
  ---------------------------------------------------
+2026-12-15 16:58:30: xmlchange success <command> ./xmlchange OCN_DIAG_MODE=production  </command>
+ ---------------------------------------------------
