@@ -1,0 +1,88 @@
+---------------- TIMING PROFILE ---------------------
+  Case        : b.e30_alpha11d_landice.B1850_LTso.ne30_t233_wgx3.442
+  LID         : 8524822.desched1.261214-125831
+  Machine     : derecho
+  Caseroot    : /glade/campaign/cesm/cesmdata/cseg/runs/cesm2_0/b.e30_alpha11d_landice.B1850_LTso.ne30_t233_wgx3.442
+  Timeroot    : /glade/campaign/cesm/cesmdata/cseg/runs/cesm2_0/b.e30_alpha11d_landice.B1850_LTso.ne30_t233_wgx3.442/Tools
+  User        : gmarques
+  Curr Date   : Mon Dec 14 21:47:01 2026
+  Driver      : CMEPS
+  grid        : a%ne30np4.pg3_l%ne30np4.pg3_oi%tx2_3v3_r%r05_g%gris4_w%wgx3v7_z%null_m%tx2_3v3
+  compset     : 1850_CAM70%LT_CLM60%BGC-CROP_CICE_MOM6%MARBL-BIO_MOSART_DGLC%NOEVOLVE_WW3_SESP
+  run type    : hybrid, continue_run = TRUE (inittype = FALSE)
+  stop option : nyears, stop_n = 5
+  run length  : 1825 days (1825.0 for ocean)
+
+  component       comp_pes    root_pe   tasks  x threads instances (stride) 
+  ---------        ------     -------   ------   ------  ---------  ------  
+  cpl = cpl        5400        0        5400   x 1       1      (1     ) 
+  atm = cam        5400        0        5400   x 1       1      (1     ) 
+  lnd = clm        2624        0        2624   x 1       1      (1     ) 
+  ice = cice       2776        2624     2776   x 1       1      (1     ) 
+  ocn = mom        2560        5504     2560   x 1       1      (1     ) 
+  rof = mosart     2624        0        2624   x 1       1      (1     ) 
+  glc = dglc       104         5400     104    x 1       1      (1     ) 
+  wav = ww3        104         5400     104    x 1       1      (1     ) 
+  esp = sesp       1           0        1      x 1       1      (1     ) 
+
+  total pes active           : 8064 
+  mpi tasks per node         : 128 
+  pe count for cost estimate : 8064 
+
+  Overall Metrics: 
+    Model Cost:           13949.43   pe-hrs/simulated_year 
+    Model Throughput:        13.87   simulated_years/day 
+
+    Init Time   :     337.762 seconds 
+    Run Time    :   31137.127 seconds       17.061 seconds/day 
+    Final Time  :      34.146 seconds 
+
+
+Runs Time in total seconds, seconds/model-day, and model-years/wall-day 
+CPL Run Time represents time in CPL pes alone, not including time associated with data exchange with other components 
+
+    TOT Run Time:   31137.127 seconds       17.061 seconds/mday        13.87 myears/wday 
+    CPL Run Time:    5431.657 seconds        2.976 seconds/mday        79.53 myears/wday 
+    ATM Run Time:   11982.696 seconds        6.566 seconds/mday        36.05 myears/wday 
+    LND Run Time:    1549.762 seconds        0.849 seconds/mday       278.75 myears/wday 
+    ICE Run Time:    8807.562 seconds        4.826 seconds/mday        49.05 myears/wday 
+    OCN Run Time:   28096.850 seconds       15.396 seconds/mday        15.38 myears/wday 
+    ROF Run Time:     477.957 seconds        0.262 seconds/mday       903.85 myears/wday 
+    GLC Run Time:      12.283 seconds        0.007 seconds/mday     35171.99 myears/wday 
+    WAV Run Time:    4112.786 seconds        2.254 seconds/mday       105.04 myears/wday 
+    ESP Run Time:       0.000 seconds        0.000 seconds/mday         0.00 myears/wday 
+    CPL COMM Time:   8853.495 seconds        4.851 seconds/mday        48.79 myears/wday 
+   NOTE: min:max driver timers (seconds/day):   
+                            CPL (pes 0 to 5399) 
+                                                ATM (pes 0 to 5399) 
+                                                LND (pes 0 to 2623) 
+                                                                   ICE (pes 2624 to 5399) 
+                                                                                       OCN (pes 5504 to 8063) 
+                                                ROF (pes 0 to 2623) 
+                                                                                       GLC (pes 5400 to 5503) 
+                                                                                       WAV (pes 5400 to 5503) 
+                                                ESP (pes 0 to 0) 
+
+
+
+More info on coupler timing:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
