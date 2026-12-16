@@ -84,3 +84,5 @@ cd "${CASEDIR}"
 
 ./xmlchange MARBL_DIAG_MODE=minimal
 
+./case.submit
+

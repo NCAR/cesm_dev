@@ -87,3 +87,5 @@ ERROR: AH listed more than once in /glade/campaign/cesm/cesmdata/cseg/runs/cesm2
  ---------------------------------------------------
 2026-12-16 15:02:12: xmlchange success <command> ./xmlchange MARBL_DIAG_MODE=minimal  </command>
  ---------------------------------------------------
+2026-12-16 15:04:20: case.submit starting case.run:8563611.desched1, case.st_archive:8563612.desched1
+ ---------------------------------------------------
