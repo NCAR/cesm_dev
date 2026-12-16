@@ -1350,7 +1350,7 @@ Caveats:
       <desc>Version of ocean BGC tunings to use (default values can be overwritten by user_nl_mom and user_nl_marbl).
     </desc>
     </entry>
-    <entry id="MARBL_DIAG_MODE" value="cmip7">
+    <entry id="MARBL_DIAG_MODE" value="minimal">
       <type>char</type>
       <valid_values>test_suite,full,cmip7,minimal,none</valid_values>
       <desc> This variable is used to choose from a set of predefined diagnostics configurations in MARBL.
