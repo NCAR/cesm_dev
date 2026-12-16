@@ -77,3 +77,5 @@ ERROR: AH listed more than once in /glade/campaign/cesm/cesmdata/cseg/runs/cesm2
  ---------------------------------------------------
 2026-12-16 14:21:54: xmlchange success <command> ./xmlchange PROJECT=CESM0024  </command>
  ---------------------------------------------------
+2026-12-16 14:21:57: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=12:00:00 --subgroup case.run  </command>
+ ---------------------------------------------------
