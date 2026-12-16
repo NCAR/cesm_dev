@@ -48,6 +48,8 @@
 "ocean_model_rho2", "so",      "so",      "${CASE}.mom6.h.rho2%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model_rho2", "agessc",  "agessc",  "${CASE}.mom6.h.rho2%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model_rho2", "e",       "e",       "${CASE}.mom6.h.rho2%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_rho2", "dye001",  "dye001",  "${CASE}.mom6.h.rho2%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_rho2", "dye002",  "dye002",  "${CASE}.mom6.h.rho2%4yr-%2mo", "all", "mean", "none", 2
 
 # "${CASE}.mom6.h.native%4yr-%2mo"
 "ocean_model", "soga",         "soga",         "${CASE}.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
@@ -164,6 +166,8 @@
 "ocean_model", "heat_content_frunoff_glc","heat_content_frunoff_glc","${CASE}.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "surface_stokes_x","sduo",         "${CASE}.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "surface_stokes_y","sdvo",         "${CASE}.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "dye001",       "dye001",       "${CASE}.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "dye002",       "dye002",       "${CASE}.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
 
 # "${CASE}.mom6.h.z%4yr-%2mo"
 "ocean_model_z", "uo",           "uo",           "${CASE}.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
@@ -197,6 +201,8 @@
 "ocean_model_z", "S_advection_xy","S_advection_xy","${CASE}.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model_z", "osalttend",    "osalttend",    "${CASE}.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model_z", "rsdoabsorb",   "rsdoabsorb",   "${CASE}.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "dye001",       "dye001",       "${CASE}.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "dye002",       "dye002",       "${CASE}.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
 
 # "${CASE}.mom6.h.sfc%4yr-%2mo"
 "ocean_model", "tos",          "tos",          "${CASE}.mom6.h.sfc%4yr-%2mo", "all", "mean", "none", 2
