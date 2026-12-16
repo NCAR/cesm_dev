@@ -41,7 +41,7 @@ SKEB_GM_COEF = 0.5
 MEKE_FRCOEFF = 0.25
 
 USE_KH_BG_2D = True
-KH_BG_2D_FILENAME = "/glade/work/gmarques/mom6_input/KH_background_2d_tx2_3v3_SO3000_261215.nc"
+KH_BG_2D_FILENAME = "../../../../../../../../../../glade/work/gmarques/mom6_input/KH_background_2d_tx2_3v3_SO3000_261215.nc"
 KH_BG_2D_VARNAME = "Kh"
 AH = 1.0E12
 
