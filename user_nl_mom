@@ -1,6 +1,8 @@
 MEKE_IC_override_pointer = "rpointer.ocn.0101-01-01-00000"
 
 ATM_ALT_CO2_OPT = "constant"
+USE_KH_BG_2D = False 
+TAPER_LEITHY = False 
 
 KPP%
 KPP_NONSOLAR_BUOY_FLUX_BUG = False
@@ -35,8 +37,8 @@ MARBL_TRACERS_IC_FILE = "/glade/derecho/scratch/hannay/archive/b.e30_alpha09d_m.
 AH = 2.0E+12
 LEITH_BI_CONST = 90.0
 LEITHY_CK = 0.88
-SKEB_GM_COEF = 0.67
-MEKE_GMCOEFF= 0.33
+MEKE_GMCOEFF= 0.5
+SKEB_GM_COEF = 0.5
 MEKE_FRCOEFF = 0.25
 
 ! dye tracers in the rho2, native and z streams (replaces SourceMods/src.mom/diag_table.unresolved of 441;

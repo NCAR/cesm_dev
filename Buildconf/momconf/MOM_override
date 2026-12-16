@@ -4,6 +4,8 @@
         within CASEROOT.*/
 MEKE_IC_override_pointer = "rpointer.ocn.0101-01-01-00000"
 ATM_ALT_CO2_OPT = "constant"
+#override USE_KH_BG_2D = False
+#override TAPER_LEITHY = False
 USE_REGIONAL_DYES = True
 NUM_DYE_TRACERS = 2
 DYE_SOURCE_MINLON = -200.0, -62.0
@@ -21,8 +23,8 @@ NL_VSTRESS = True
 #override AH = 2.0E+12
 #override LEITH_BI_CONST = 90.0
 #override LEITHY_CK = 0.88
-#override SKEB_GM_COEF = 0.67
-#override MEKE_GMCOEFF = 0.33
+#override MEKE_GMCOEFF = 0.5
+#override SKEB_GM_COEF = 0.5
 #override MEKE_FRCOEFF = 0.25
 
 KPP%
