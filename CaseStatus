@@ -58,3 +58,5 @@ ERROR: USE_KH_BG_2D listed more than once in /glade/campaign/cesm/cesmdata/cseg/
  ---------------------------------------------------
 2026-12-16 14:19:30: xmlchange success <command> ./xmlchange JOB_PRIORITY=special --force  </command>
  ---------------------------------------------------
+2026-12-16 14:19:33: xmlchange success <command> ./xmlchange PROJECT=CESM0024,RESUBMIT=25,STOP_N=4,STOP_OPTION=nyears  </command>
+ ---------------------------------------------------
