@@ -1,7 +1,7 @@
 MEKE_IC_override_pointer = "rpointer.ocn.0101-01-01-00000"
 
 ATM_ALT_CO2_OPT = "constant"
-USE_KH_BG_2D = False 
+
 TAPER_LEITHY = False 
 
 KPP%
