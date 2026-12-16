@@ -27,7 +27,7 @@ ALE_COORDINATE_CONFIG = "HYBRID_MAP:/glade/work/gmarques/mom6_input/hm4.nc,map,s
 ! (new parameters in SourceMods/src.mom/MOM_CVMix_conv.F90)
 CVMix_CONVECTION%
 CONV_VANISHED_THICKNESS = 0.01
-CONV_N2_MIN_SPACING = 0.1
+
 %CVMix_CONVECTION
 
 ! MARBL IC's
