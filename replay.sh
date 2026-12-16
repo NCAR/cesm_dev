@@ -64,3 +64,9 @@ cd "${CASEDIR}"
 
 ./case.build
 
+./pelayout
+
+./pelayout
+
+./case.submit
+
