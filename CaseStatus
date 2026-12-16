@@ -51,3 +51,6 @@ ERROR: USE_KH_BG_2D listed more than once in /glade/campaign/cesm/cesmdata/cseg/
  ---------------------------------------------------
 2026-12-16 14:17:41: case.build starting 
  ---------------------------------------------------
+2026-12-16 14:17:48: case.build error 
+ERROR: USE_KH_BG_2D listed more than once in /glade/campaign/cesm/cesmdata/cseg/runs/cesm2_0/b.e30_alpha12a.B1850_LTso.ne30_t233_wgx3.445/user_nl_mom
+ ---------------------------------------------------
