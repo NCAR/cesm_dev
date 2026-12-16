@@ -64,3 +64,5 @@ ERROR: USE_KH_BG_2D listed more than once in /glade/campaign/cesm/cesmdata/cseg/
  ---------------------------------------------------
 2026-12-16 14:19:37: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=12:00:00 --subgroup case.run  </command>
  ---------------------------------------------------
+2026-12-16 14:19:49: case.build starting 
+ ---------------------------------------------------
