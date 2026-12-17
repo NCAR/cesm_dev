@@ -127,3 +127,5 @@ ERROR: AH listed more than once in /glade/campaign/cesm/cesmdata/cseg/runs/cesm2
  ---------------------------------------------------
 2026-12-17 05:54:22: case.submit success case.run:8570741.desched1, case.st_archive:8570742.desched1
  ---------------------------------------------------
+2026-12-17 06:10:31: case.run starting 8570741.desched1
+ ---------------------------------------------------
