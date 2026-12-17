@@ -99,3 +99,5 @@ ERROR: AH listed more than once in /glade/campaign/cesm/cesmdata/cseg/runs/cesm2
  ---------------------------------------------------
 2026-12-16 22:14:43: case.run success 8563611.desched1
  ---------------------------------------------------
+2026-12-16 22:14:46:   Timing files created for run 8563611.desched1.261216-150433
+ ---------------------------------------------------
