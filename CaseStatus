@@ -211,3 +211,5 @@ ERROR: AH listed more than once in /glade/campaign/cesm/cesmdata/cseg/runs/cesm2
  ---------------------------------------------------
 2026-12-18 18:55:56: st_archive starting 8586835.desched1
  ---------------------------------------------------
+2026-12-18 18:57:56: st_archive success 8586835.desched1
+ ---------------------------------------------------
