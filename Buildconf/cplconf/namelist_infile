@@ -1,3 +1,5 @@
 &comp_inparm 
 
+coldair_outbreak_mod = .false.
+
 / 
