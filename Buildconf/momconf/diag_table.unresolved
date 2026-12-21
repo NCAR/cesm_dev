@@ -30,9 +30,6 @@
 "${CASE}.mom6.h.Yucatan_Channel%4yr-%2mo",             1,  "months", 1, "days",   "time", 1, "months"
 "${CASE}.mom6.h.bgc.native%4yr-%2mo",                  1,  "months", 1, "days",   "time", 1, "months"
 "${CASE}.mom6.h.bgc.z%4yr-%2mo",                       1,  "months", 1, "days",   "time", 1, "months"
-"${CASE}.mom6.h.bgc.daily%4yr-%2mo",                   1,  "days",   1, "days",   "time", 1, "months"
-"${CASE}.mom6.h.bgc.native_annual%4yr",                1,  "years",  1, "days",   "time", 1, "years"
-"${CASE}.mom6.h.bgc.z_annual%4yr",                     1,  "years",  1, "days",   "time", 1, "years"
 
 ### Section-2: Fields List
 #=========================
@@ -417,76 +414,16 @@
 "ocean_model", "SEAICE_DUST_FLUX_CPL","SEAICE_DUST_FLUX_CPL","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "ATM_BLACK_CARBON_FLUX_CPL","ATM_BLACK_CARBON_FLUX_CPL","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "SEAICE_BLACK_CARBON_FLUX_CPL","SEAICE_BLACK_CARBON_FLUX_CPL","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "T_mean_150m",  "T_mean_150m",  "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "FRACR_CAT_1",  "FRACR_CAT_1",  "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "QSW_CAT_1",    "QSW_CAT_1",    "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "FRACR_CAT_2",  "FRACR_CAT_2",  "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "QSW_CAT_2",    "QSW_CAT_2",    "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "FRACR_CAT_3",  "FRACR_CAT_3",  "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "QSW_CAT_3",    "QSW_CAT_3",    "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "FRACR_CAT_4",  "FRACR_CAT_4",  "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "QSW_CAT_4",    "QSW_CAT_4",    "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "FRACR_CAT_5",  "FRACR_CAT_5",  "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "QSW_CAT_5",    "QSW_CAT_5",    "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "FRACR_CAT_6",  "FRACR_CAT_6",  "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "QSW_CAT_6",    "QSW_CAT_6",    "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "Jint_100m_ALK","Jint_100m_ALK","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "ALK_RIV_FLUX", "ALK_RIV_FLUX", "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "STF_SALT_ALK", "STF_SALT_ALK", "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "Jint_100m_DIC","Jint_100m_DIC","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "DIC_RIV_FLUX", "DIC_RIV_FLUX", "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "DIC_SURF",     "DIC_SURF",     "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "DIC_zint",     "DIC_zint",     "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "STF_SALT_DIC", "STF_SALT_DIC", "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "DOC_RIV_FLUX", "DOC_RIV_FLUX", "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "DOC_zint",     "DOC_zint",     "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "DOCr_RIV_FLUX","DOCr_RIV_FLUX","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "DOCr_zint",    "DOCr_zint",    "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "DON_RIV_FLUX", "DON_RIV_FLUX", "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "DONr_RIV_FLUX","DONr_RIV_FLUX","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "DOP_RIV_FLUX", "DOP_RIV_FLUX", "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "DOPr_RIV_FLUX","DOPr_RIV_FLUX","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "Fe_RIV_FLUX",  "Fe_RIV_FLUX",  "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "Fe_SURF",      "Fe_SURF",      "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "NH4_SURF",     "NH4_SURF",     "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "NO3_RIV_FLUX", "NO3_RIV_FLUX", "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "NO3_SURF",     "NO3_SURF",     "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "O2_SURF",      "O2_SURF",      "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "PO4_RIV_FLUX", "PO4_RIV_FLUX", "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "SiO3_RIV_FLUX","SiO3_RIV_FLUX","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "SiO3_SURF",    "SiO3_SURF",    "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "coccoC_zint_100m","coccoC_zint_100m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "coccoC_SURF",  "coccoC_SURF",  "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "coccoCaCO3_zint_100m","coccoCaCO3_zint_100m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "coccoCaCO3_SURF","coccoCaCO3_SURF","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "coccoChl_SURF","coccoChl_SURF","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "diatC_zint_100m","diatC_zint_100m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "diatC_SURF",   "diatC_SURF",   "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "diatChl_SURF", "diatChl_SURF", "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "diazC_zint_100m","diazC_zint_100m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "diazC_SURF",   "diazC_SURF",   "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "diazChl_SURF", "diazChl_SURF", "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "mesozooC_SURF","mesozooC_SURF","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "mesozooC_zint_150m","mesozooC_zint_150m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "microzooC_SURF","microzooC_SURF","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "microzooC_zint_150m","microzooC_zint_150m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "spC_zint_100m","spC_zint_100m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "spC_SURF",     "spC_SURF",     "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "spChl_SURF",   "spChl_SURF",   "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "ATM_ALT_CO2",  "ATM_ALT_CO2",  "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "ATM_CO2",      "ATM_CO2",      "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "CaCO3_FLUX_100m","CaCO3_FLUX_100m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "CaCO3_PROD_zint","CaCO3_PROD_zint","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "CaCO3_form_zint","CaCO3_form_zint","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "DENITRIF_zint","DENITRIF_zint","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "DOP_uptake_TOT_zint","DOP_uptake_TOT_zint","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "DUST_FLUX",    "DUST_FLUX",    "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "DpCO2",        "DpCO2",        "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "DpCO2_ALT_CO2","DpCO2_ALT_CO2","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "ECOSYS_ATM_PRESS","ECOSYS_ATM_PRESS","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "ECOSYS_IFRAC", "ECOSYS_IFRAC", "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "ECOSYS_XKW",   "ECOSYS_XKW",   "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "FG_ALT_CO2",   "FG_ALT_CO2",   "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "FG_CO2",       "FG_CO2",       "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "IRON_FLUX",    "IRON_FLUX",    "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "NHx_SURFACE_EMIS","NHx_SURFACE_EMIS","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
@@ -495,21 +432,11 @@
 "ocean_model", "Nfix_zint",    "Nfix_zint",    "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "O2_ZMIN",      "O2_ZMIN",      "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "O2_ZMIN_DEPTH","O2_ZMIN_DEPTH","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "PH",           "PH",           "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "PH_ALT_CO2",   "PH_ALT_CO2",   "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "PO4_uptake_TOT_zint","PO4_uptake_TOT_zint","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "POC_FLUX_100m","POC_FLUX_100m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "POC_PROD_zint","POC_PROD_zint","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "PON_FLUX_100m","PON_FLUX_100m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "POP_FLUX_100m","POP_FLUX_100m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "P_iron_FLUX_100m","P_iron_FLUX_100m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "SedDenitrif",  "SedDenitrif",  "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "SiO2_FLUX_100m","SiO2_FLUX_100m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "bSiToFloor",   "bSiToFloor",   "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "bSi_form_zint","bSi_form_zint","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "calcToFloor",  "calcToFloor",  "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "calcToSed",    "calcToSed",    "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "calcToSed_ALT_CO2","calcToSed_ALT_CO2","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "cocco_C_lim_Cweight_avg_100m","cocco_C_lim_Cweight_avg_100m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "cocco_Fe_lim_Cweight_avg_100m","cocco_Fe_lim_Cweight_avg_100m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "cocco_N_lim_Cweight_avg_100m","cocco_N_lim_Cweight_avg_100m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
@@ -524,33 +451,14 @@
 "ocean_model", "diaz_Nfix_zint","diaz_Nfix_zint","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "diaz_P_lim_Cweight_avg_100m","diaz_P_lim_Cweight_avg_100m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "diaz_light_lim_Cweight_avg_100m","diaz_light_lim_Cweight_avg_100m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "mesozoo_loss_nonlinear_zint_150m","mesozoo_loss_nonlinear_zint_150m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "mesozoo_loss_zint_150m","mesozoo_loss_zint_150m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "microzoo_loss_nonlinear_zint_150m","microzoo_loss_nonlinear_zint_150m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "microzoo_loss_zint_150m","microzoo_loss_zint_150m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "pCO2SURF",     "pCO2SURF",     "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "pfeToFloor",   "pfeToFloor",   "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "pfeToSed",     "pfeToSed",     "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "photoC_NO3_TOT_zint","photoC_NO3_TOT_zint","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "photoC_TOT_surf","photoC_TOT_surf","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "photoC_TOT_zint","photoC_TOT_zint","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "photoC_TOT_zint_100m","photoC_TOT_zint_100m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "photoC_cocco_zint","photoC_cocco_zint","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "photoC_cocco_zint_100m","photoC_cocco_zint_100m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "photoC_diat_zint","photoC_diat_zint","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "photoC_diat_zint_100m","photoC_diat_zint_100m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "photoC_diaz_zint","photoC_diaz_zint","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "photoC_diaz_zint_100m","photoC_diaz_zint_100m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "photoC_sp_zint","photoC_sp_zint","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "photoC_sp_zint_100m","photoC_sp_zint_100m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "photoFe_TOT_zint","photoFe_TOT_zint","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "photoNH4_TOT_zint","photoNH4_TOT_zint","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "photoNO3_TOT_zint","photoNO3_TOT_zint","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "pocToFloor",   "pocToFloor",   "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "pocToSed",     "pocToSed",     "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "ponToFloor",   "ponToFloor",   "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "ponToSed",     "ponToSed",     "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "popToFloor",   "popToFloor",   "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "sp_Fe_lim_Cweight_avg_100m","sp_Fe_lim_Cweight_avg_100m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "sp_N_lim_Cweight_avg_100m","sp_N_lim_Cweight_avg_100m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "sp_P_lim_Cweight_avg_100m","sp_P_lim_Cweight_avg_100m","${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
@@ -561,106 +469,31 @@
 "ocean_model", "geolon",       "geolon",       "${CASE}.mom6.h.bgc.native%4yr-%2mo", "all", "mean", "none", 2
 
 # "${CASE}.mom6.h.bgc.z%4yr-%2mo"
-"ocean_model_z", "BOT_FLUX_TO_TEND","BOT_FLUX_TO_TEND","${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "ALK",          "ALK",          "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "ALK_ALT_CO2",  "ALK_ALT_CO2",  "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "DIC",          "DIC",          "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "DIC_ALT_CO2",  "DIC_ALT_CO2",  "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "DOC",          "DOC",          "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "DOCr",         "DOCr",         "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "DON",          "DON",          "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "DONr",         "DONr",         "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "DOP",          "DOP",          "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "DOPr",         "DOPr",         "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "Fe",           "Fe",           "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "Lig",          "Lig",          "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "NH4",          "NH4",          "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "NO3",          "NO3",          "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "O2",           "O2",           "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "PO4",          "PO4",          "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "SiO3",         "SiO3",         "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "coccoC",       "coccoC",       "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "coccoCaCO3",   "coccoCaCO3",   "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "coccoChl",     "coccoChl",     "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "coccoFe",      "coccoFe",      "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "coccoN",       "coccoN",       "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "coccoP",       "coccoP",       "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "diatC",        "diatC",        "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "diatChl",      "diatChl",      "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "diatFe",       "diatFe",       "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "diatN",        "diatN",        "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "diatP",        "diatP",        "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "diatSi",       "diatSi",       "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "diazC",        "diazC",        "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "diazChl",      "diazChl",      "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "diazFe",       "diazFe",       "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "diazN",        "diazN",        "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "diazP",        "diazP",        "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "mesozooC",     "mesozooC",     "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "microzooC",    "microzooC",    "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "spC",          "spC",          "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "spChl",        "spChl",        "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "spFe",         "spFe",         "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "spN",          "spN",          "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "spP",          "spP",          "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "AOU",          "AOU",          "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "CaCO3_FLUX_IN","CaCO3_FLUX_IN","${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "DENITRIF",     "DENITRIF",     "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "POC_FLUX_IN",  "POC_FLUX_IN",  "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "graze_auto_TOT","graze_auto_TOT","${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "pH_3D",        "pH_3D",        "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "photoC_TOT",   "photoC_TOT",   "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "geolat",       "geolat",       "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "geolon",       "geolon",       "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "volcello",     "volcello",     "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "h",            "h",            "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
-
-# "${CASE}.mom6.h.bgc.daily%4yr-%2mo"
-"ocean_model", "O2_SURF",      "O2_SURF",      "${CASE}.mom6.h.bgc.daily%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "coccoC_SURF",  "coccoC_SURF",  "${CASE}.mom6.h.bgc.daily%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "coccoChl_SURF","coccoChl_SURF","${CASE}.mom6.h.bgc.daily%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "diatC_SURF",   "diatC_SURF",   "${CASE}.mom6.h.bgc.daily%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "diatChl_SURF", "diatChl_SURF", "${CASE}.mom6.h.bgc.daily%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "diazC_SURF",   "diazC_SURF",   "${CASE}.mom6.h.bgc.daily%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "diazChl_SURF", "diazChl_SURF", "${CASE}.mom6.h.bgc.daily%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "spC_SURF",     "spC_SURF",     "${CASE}.mom6.h.bgc.daily%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "spChl_SURF",   "spChl_SURF",   "${CASE}.mom6.h.bgc.daily%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "CO3_surf",     "CO3_surf",     "${CASE}.mom6.h.bgc.daily%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "O2_ZMIN",      "O2_ZMIN",      "${CASE}.mom6.h.bgc.daily%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "PH",           "PH",           "${CASE}.mom6.h.bgc.daily%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "co3_sat_arag_surf","co3_sat_arag_surf","${CASE}.mom6.h.bgc.daily%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "photoC_TOT_zint","photoC_TOT_zint","${CASE}.mom6.h.bgc.daily%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "pocToFloor",   "pocToFloor",   "${CASE}.mom6.h.bgc.daily%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "geolat",       "geolat",       "${CASE}.mom6.h.bgc.daily%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "geolon",       "geolon",       "${CASE}.mom6.h.bgc.daily%4yr-%2mo", "all", "mean", "none", 2
-
-# "${CASE}.mom6.h.bgc.native_annual%4yr"
-"ocean_model", "Jint_DOCr",    "Jint_DOCr",    "${CASE}.mom6.h.bgc.native_annual%4yr", "all", "mean", "none", 2
-"ocean_model", "DON_zint",     "DON_zint",     "${CASE}.mom6.h.bgc.native_annual%4yr", "all", "mean", "none", 2
-"ocean_model", "Jint_DONr",    "Jint_DONr",    "${CASE}.mom6.h.bgc.native_annual%4yr", "all", "mean", "none", 2
-"ocean_model", "DONr_zint",    "DONr_zint",    "${CASE}.mom6.h.bgc.native_annual%4yr", "all", "mean", "none", 2
-"ocean_model", "DOP_zint",     "DOP_zint",     "${CASE}.mom6.h.bgc.native_annual%4yr", "all", "mean", "none", 2
-"ocean_model", "Jint_DOPr",    "Jint_DOPr",    "${CASE}.mom6.h.bgc.native_annual%4yr", "all", "mean", "none", 2
-"ocean_model", "DOPr_zint",    "DOPr_zint",    "${CASE}.mom6.h.bgc.native_annual%4yr", "all", "mean", "none", 2
-"ocean_model", "DOC_prod_zint","DOC_prod_zint","${CASE}.mom6.h.bgc.native_annual%4yr", "all", "mean", "none", 2
-"ocean_model", "DOC_remin_zint","DOC_remin_zint","${CASE}.mom6.h.bgc.native_annual%4yr", "all", "mean", "none", 2
-"ocean_model", "DOCr_remin_zint","DOCr_remin_zint","${CASE}.mom6.h.bgc.native_annual%4yr", "all", "mean", "none", 2
-"ocean_model", "DON_prod_zint","DON_prod_zint","${CASE}.mom6.h.bgc.native_annual%4yr", "all", "mean", "none", 2
-"ocean_model", "DONr_remin_zint","DONr_remin_zint","${CASE}.mom6.h.bgc.native_annual%4yr", "all", "mean", "none", 2
-"ocean_model", "DOP_prod_zint","DOP_prod_zint","${CASE}.mom6.h.bgc.native_annual%4yr", "all", "mean", "none", 2
-"ocean_model", "DOPr_remin_zint","DOPr_remin_zint","${CASE}.mom6.h.bgc.native_annual%4yr", "all", "mean", "none", 2
-"ocean_model", "POC_REMIN_DOCr_zint","POC_REMIN_DOCr_zint","${CASE}.mom6.h.bgc.native_annual%4yr", "all", "mean", "none", 2
-"ocean_model", "PON_REMIN_DONr_zint","PON_REMIN_DONr_zint","${CASE}.mom6.h.bgc.native_annual%4yr", "all", "mean", "none", 2
-"ocean_model", "POP_REMIN_DOPr_zint","POP_REMIN_DOPr_zint","${CASE}.mom6.h.bgc.native_annual%4yr", "all", "mean", "none", 2
-"ocean_model", "geolat",       "geolat",       "${CASE}.mom6.h.bgc.native_annual%4yr", "all", "mean", "none", 2
-"ocean_model", "geolon",       "geolon",       "${CASE}.mom6.h.bgc.native_annual%4yr", "all", "mean", "none", 2
-
-# "${CASE}.mom6.h.bgc.z_annual%4yr"
-"ocean_model_z", "FEREDSEDFLUX","FEREDSEDFLUX","${CASE}.mom6.h.bgc.z_annual%4yr", "all", "mean", "none", 2
-"ocean_model_z", "FESEDFLUX",   "FESEDFLUX",   "${CASE}.mom6.h.bgc.z_annual%4yr", "all", "mean", "none", 2
-"ocean_model_z", "FEVENTFLUX",  "FEVENTFLUX",  "${CASE}.mom6.h.bgc.z_annual%4yr", "all", "mean", "none", 2
-"ocean_model_z", "geolat",      "geolat",      "${CASE}.mom6.h.bgc.z_annual%4yr", "all", "mean", "none", 2
-"ocean_model_z", "geolon",      "geolon",      "${CASE}.mom6.h.bgc.z_annual%4yr", "all", "mean", "none", 2
-"ocean_model_z", "volcello",    "volcello",    "${CASE}.mom6.h.bgc.z_annual%4yr", "all", "mean", "none", 2
-"ocean_model_z", "h",           "h",           "${CASE}.mom6.h.bgc.z_annual%4yr", "all", "mean", "none", 2
+"ocean_model_z", "ALK",        "ALK",        "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "DIC",        "DIC",        "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "DOC",        "DOC",        "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "DOCr",       "DOCr",       "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "Fe",         "Fe",         "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "NH4",        "NH4",        "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "NO3",        "NO3",        "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "O2",         "O2",         "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "PO4",        "PO4",        "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "SiO3",       "SiO3",       "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "coccoC",     "coccoC",     "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "coccoCaCO3", "coccoCaCO3", "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "coccoChl",   "coccoChl",   "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "diatC",      "diatC",      "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "diatChl",    "diatChl",    "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "diazC",      "diazC",      "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "diazChl",    "diazChl",    "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "mesozooC",   "mesozooC",   "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "microzooC",  "microzooC",  "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "spC",        "spC",        "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "spChl",      "spChl",      "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "DENITRIF",   "DENITRIF",   "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "POC_FLUX_IN","POC_FLUX_IN","${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "geolat",     "geolat",     "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "geolon",     "geolon",     "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "volcello",   "volcello",   "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "h",          "h",          "${CASE}.mom6.h.bgc.z%4yr-%2mo", "all", "mean", "none", 2
 
