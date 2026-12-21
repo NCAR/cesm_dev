@@ -30,7 +30,7 @@
  nlevsno = 12
  nsegspc = 35
  o3_veg_stress_method = 'unset'
- paramfile = '/glade/campaign/cesm/cesmdata/inputdata/lnd/clm2/paramdata/ctsm60-cam70_params.c260518.nc'
+ paramfile = '/glade/work/wwieder/clm6_bug_fixes/paramfiles/clm6bugRecal0012.nc'
  run_zero_weight_urban = .false.
  snicar_dust_optics = 'sahara'
  snicar_numrad_snw = 5
