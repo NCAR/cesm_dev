@@ -44,3 +44,5 @@
  ---------------------------------------------------
 2026-12-21 15:21:56: xmlchange success <command> ./xmlchange PROJECT=CESM0024  </command>
  ---------------------------------------------------
+2026-12-21 15:21:58: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=12:00:00 --subgroup case.run  </command>
+ ---------------------------------------------------
