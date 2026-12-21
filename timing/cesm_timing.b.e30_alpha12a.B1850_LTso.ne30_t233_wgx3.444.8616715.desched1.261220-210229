@@ -1,0 +1,88 @@
+---------------- TIMING PROFILE ---------------------
+  Case        : b.e30_alpha12a.B1850_LTso.ne30_t233_wgx3.444
+  LID         : 8616715.desched1.261220-210229
+  Machine     : derecho
+  Caseroot    : /glade/campaign/cesm/cesmdata/cseg/runs/cesm2_0/b.e30_alpha12a.B1850_LTso.ne30_t233_wgx3.444
+  Timeroot    : /glade/campaign/cesm/cesmdata/cseg/runs/cesm2_0/b.e30_alpha12a.B1850_LTso.ne30_t233_wgx3.444/Tools
+  User        : hannay
+  Curr Date   : Mon Dec 21 04:32:09 2026
+  Driver      : CMEPS
+  grid        : a%ne30np4.pg3_l%ne30np4.pg3_oi%tx2_3v3_r%r05_g%gris4_w%wgx3v7_z%null_m%tx2_3v3
+  compset     : 1850_CAM70%LT_CLM60%BGC-CROP_CICE_MOM6%MARBL-BIO_MOSART_DGLC%NOEVOLVE_WW3_SESP
+  run type    : hybrid, continue_run = TRUE (inittype = FALSE)
+  stop option : nyears, stop_n = 4
+  run length  : 1460 days (1460.0 for ocean)
+
+  component       comp_pes    root_pe   tasks  x threads instances (stride) 
+  ---------        ------     -------   ------   ------  ---------  ------  
+  cpl = cpl        5400        0        5400   x 1       1      (1     ) 
+  atm = cam        5400        0        5400   x 1       1      (1     ) 
+  lnd = clm        2624        0        2624   x 1       1      (1     ) 
+  ice = cice       2776        2624     2776   x 1       1      (1     ) 
+  ocn = mom        2560        5504     2560   x 1       1      (1     ) 
+  rof = mosart     2624        0        2624   x 1       1      (1     ) 
+  glc = dglc       104         5400     104    x 1       1      (1     ) 
+  wav = ww3        104         5400     104    x 1       1      (1     ) 
+  esp = sesp       1           0        1      x 1       1      (1     ) 
+
+  total pes active           : 8064 
+  mpi tasks per node         : 128 
+  pe count for cost estimate : 8064 
+
+  Overall Metrics: 
+    Model Cost:           14833.36   pe-hrs/simulated_year 
+    Model Throughput:        13.05   simulated_years/day 
+
+    Init Time   :     324.868 seconds 
+    Run Time    :   26488.148 seconds       18.143 seconds/day 
+    Final Time  :      54.711 seconds 
+
+
+Runs Time in total seconds, seconds/model-day, and model-years/wall-day 
+CPL Run Time represents time in CPL pes alone, not including time associated with data exchange with other components 
+
+    TOT Run Time:   26488.148 seconds       18.143 seconds/mday        13.05 myears/wday 
+    CPL Run Time:    4118.434 seconds        2.821 seconds/mday        83.92 myears/wday 
+    ATM Run Time:    9589.468 seconds        6.568 seconds/mday        36.04 myears/wday 
+    LND Run Time:    1240.632 seconds        0.850 seconds/mday       278.57 myears/wday 
+    ICE Run Time:    7049.148 seconds        4.828 seconds/mday        49.03 myears/wday 
+    OCN Run Time:   24071.055 seconds       16.487 seconds/mday        14.36 myears/wday 
+    ROF Run Time:     665.947 seconds        0.456 seconds/mday       518.96 myears/wday 
+    GLC Run Time:       0.614 seconds        0.000 seconds/mday    563233.38 myears/wday 
+    WAV Run Time:    3246.747 seconds        2.224 seconds/mday       106.44 myears/wday 
+    ESP Run Time:       0.000 seconds        0.000 seconds/mday         0.00 myears/wday 
+    CPL COMM Time:   8319.046 seconds        5.698 seconds/mday        41.54 myears/wday 
+   NOTE: min:max driver timers (seconds/day):   
+                            CPL (pes 0 to 5399) 
+                                                ATM (pes 0 to 5399) 
+                                                LND (pes 0 to 2623) 
+                                                                   ICE (pes 2624 to 5399) 
+                                                                                       OCN (pes 5504 to 8063) 
+                                                ROF (pes 0 to 2623) 
+                                                                                       GLC (pes 5400 to 5503) 
+                                                                                       WAV (pes 5400 to 5503) 
+                                                ESP (pes 0 to 0) 
+
+
+
+More info on coupler timing:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
