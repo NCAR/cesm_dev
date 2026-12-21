@@ -34,3 +34,5 @@
  ---------------------------------------------------
 2026-12-21 15:21:39: xmlchange success <command> ./xmlchange OCN_DIAG_MODE=production  </command>
  ---------------------------------------------------
+2026-12-21 15:21:42: xmlchange success <command> ./xmlchange MARBL_DIAG_MODE=minimal  </command>
+ ---------------------------------------------------
