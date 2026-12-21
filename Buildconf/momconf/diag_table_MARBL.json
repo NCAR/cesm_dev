@@ -1,0 +1,367 @@
+{
+   "Files": {
+      "medium": {
+         "name": {
+            "$OCN_DIAG_MODE == \"spinup\"": "h.bgc.native_annual",
+            "$TEST == True": "h.bgc.native",
+            "else": "h.bgc.native"
+         },
+         "output_freq_units": {
+            "$OCN_DIAG_MODE == \"spinup\"": "years",
+            "$TEST == True": "days",
+            "False == True": "hours",
+            "else": "months"
+         },
+         "packing": "= 1 if $TEST or $MARBL_DIAG_MODE == 'test_suite' else 2",
+         "fields": {
+            "$OCN_DIAG_MODE != \"none\"": {
+               "module": "ocean_model",
+               "lists": [
+                  [
+                     "ATM_FINE_DUST_FLUX_CPL",
+                     "ATM_COARSE_DUST_FLUX_CPL",
+                     "SEAICE_DUST_FLUX_CPL",
+                     "ATM_BLACK_CARBON_FLUX_CPL",
+                     "SEAICE_BLACK_CARBON_FLUX_CPL",
+                     "T_mean_150m",
+                     "FRACR_CAT_1",
+                     "QSW_CAT_1",
+                     "FRACR_CAT_2",
+                     "QSW_CAT_2",
+                     "FRACR_CAT_3",
+                     "QSW_CAT_3",
+                     "FRACR_CAT_4",
+                     "QSW_CAT_4",
+                     "FRACR_CAT_5",
+                     "QSW_CAT_5",
+                     "FRACR_CAT_6",
+                     "QSW_CAT_6",
+                     "Jint_100m_ALK",
+                     "ALK_RIV_FLUX",
+                     "STF_SALT_ALK",
+                     "Jint_100m_DIC",
+                     "DIC_RIV_FLUX",
+                     "DIC_SURF",
+                     "DIC_zint",
+                     "STF_SALT_DIC",
+                     "DOC_RIV_FLUX",
+                     "DOC_zint",
+                     "DOCr_RIV_FLUX",
+                     "DOCr_zint",
+                     "DON_RIV_FLUX",
+                     "DONr_RIV_FLUX",
+                     "DOP_RIV_FLUX",
+                     "DOPr_RIV_FLUX",
+                     "Fe_RIV_FLUX",
+                     "Fe_SURF",
+                     "NH4_SURF",
+                     "NO3_RIV_FLUX",
+                     "NO3_SURF",
+                     "O2_SURF",
+                     "PO4_RIV_FLUX",
+                     "SiO3_RIV_FLUX",
+                     "SiO3_SURF",
+                     "coccoC_zint_100m",
+                     "coccoC_SURF",
+                     "coccoCaCO3_zint_100m",
+                     "coccoCaCO3_SURF",
+                     "coccoChl_SURF",
+                     "diatC_zint_100m",
+                     "diatC_SURF",
+                     "diatChl_SURF",
+                     "diazC_zint_100m",
+                     "diazC_SURF",
+                     "diazChl_SURF",
+                     "mesozooC_SURF",
+                     "mesozooC_zint_150m",
+                     "microzooC_SURF",
+                     "microzooC_zint_150m",
+                     "spC_zint_100m",
+                     "spC_SURF",
+                     "spChl_SURF",
+                     "ATM_ALT_CO2",
+                     "ATM_CO2",
+                     "CaCO3_FLUX_100m",
+                     "CaCO3_PROD_zint",
+                     "CaCO3_form_zint",
+                     "DENITRIF_zint",
+                     "DOP_uptake_TOT_zint",
+                     "DUST_FLUX",
+                     "DpCO2",
+                     "DpCO2_ALT_CO2",
+                     "ECOSYS_ATM_PRESS",
+                     "ECOSYS_IFRAC",
+                     "ECOSYS_XKW",
+                     "FG_ALT_CO2",
+                     "FG_CO2",
+                     "IRON_FLUX",
+                     "NHx_SURFACE_EMIS",
+                     "NHy_FLUX",
+                     "NOx_FLUX",
+                     "Nfix_zint",
+                     "O2_ZMIN",
+                     "O2_ZMIN_DEPTH",
+                     "PH",
+                     "PH_ALT_CO2",
+                     "PO4_uptake_TOT_zint",
+                     "POC_FLUX_100m",
+                     "POC_PROD_zint",
+                     "PON_FLUX_100m",
+                     "POP_FLUX_100m",
+                     "P_iron_FLUX_100m",
+                     "SedDenitrif",
+                     "SiO2_FLUX_100m",
+                     "bSiToFloor",
+                     "bSi_form_zint",
+                     "calcToFloor",
+                     "calcToSed",
+                     "calcToSed_ALT_CO2",
+                     "cocco_C_lim_Cweight_avg_100m",
+                     "cocco_Fe_lim_Cweight_avg_100m",
+                     "cocco_N_lim_Cweight_avg_100m",
+                     "cocco_P_lim_Cweight_avg_100m",
+                     "cocco_light_lim_Cweight_avg_100m",
+                     "diat_Fe_lim_Cweight_avg_100m",
+                     "diat_N_lim_Cweight_avg_100m",
+                     "diat_P_lim_Cweight_avg_100m",
+                     "diat_SiO3_lim_Cweight_avg_100m",
+                     "diat_light_lim_Cweight_avg_100m",
+                     "diaz_Fe_lim_Cweight_avg_100m",
+                     "diaz_Nfix_zint",
+                     "diaz_P_lim_Cweight_avg_100m",
+                     "diaz_light_lim_Cweight_avg_100m",
+                     "mesozoo_loss_nonlinear_zint_150m",
+                     "mesozoo_loss_zint_150m",
+                     "microzoo_loss_nonlinear_zint_150m",
+                     "microzoo_loss_zint_150m",
+                     "pCO2SURF",
+                     "pfeToFloor",
+                     "pfeToSed",
+                     "photoC_NO3_TOT_zint",
+                     "photoC_TOT_surf",
+                     "photoC_TOT_zint",
+                     "photoC_TOT_zint_100m",
+                     "photoC_cocco_zint",
+                     "photoC_cocco_zint_100m",
+                     "photoC_diat_zint",
+                     "photoC_diat_zint_100m",
+                     "photoC_diaz_zint",
+                     "photoC_diaz_zint_100m",
+                     "photoC_sp_zint",
+                     "photoC_sp_zint_100m",
+                     "photoFe_TOT_zint",
+                     "photoNH4_TOT_zint",
+                     "photoNO3_TOT_zint",
+                     "pocToFloor",
+                     "pocToSed",
+                     "ponToFloor",
+                     "ponToSed",
+                     "popToFloor",
+                     "sp_Fe_lim_Cweight_avg_100m",
+                     "sp_N_lim_Cweight_avg_100m",
+                     "sp_P_lim_Cweight_avg_100m",
+                     "sp_light_lim_Cweight_avg_100m",
+                     "x_graze_mesozoo_zint",
+                     "x_graze_microzoo_zint"
+                  ],
+                  [
+                     "geolat",
+                     "geolon"
+                  ]
+               ]
+            }
+         }
+      },
+      "medium_z": {
+         "name": {
+            "$OCN_DIAG_MODE == \"spinup\"": "h.bgc.z_annual",
+            "$TEST == True": "h.bgc.z",
+            "False == True": "h.bgc.z_nstep",
+            "else": "h.bgc.z"
+         },
+         "output_freq_units": {
+            "$OCN_DIAG_MODE == \"spinup\"": "years",
+            "$TEST == True": "days",
+            "False == True": "hours",
+            "else": "months"
+         },
+         "packing": "= 1 if $TEST or $MARBL_DIAG_MODE == 'test_suite' else 2",
+         "fields": {
+            "$OCN_DIAG_MODE != \"none\"": {
+               "module": "ocean_model_z",
+               "lists": [
+                  [
+                     "BOT_FLUX_TO_TEND",
+                     "ALK",
+                     "ALK_ALT_CO2",
+                     "DIC",
+                     "DIC_ALT_CO2",
+                     "DOC",
+                     "DOCr",
+                     "DON",
+                     "DONr",
+                     "DOP",
+                     "DOPr",
+                     "Fe",
+                     "Lig",
+                     "NH4",
+                     "NO3",
+                     "O2",
+                     "PO4",
+                     "SiO3",
+                     "coccoC",
+                     "coccoCaCO3",
+                     "coccoChl",
+                     "coccoFe",
+                     "coccoN",
+                     "coccoP",
+                     "diatC",
+                     "diatChl",
+                     "diatFe",
+                     "diatN",
+                     "diatP",
+                     "diatSi",
+                     "diazC",
+                     "diazChl",
+                     "diazFe",
+                     "diazN",
+                     "diazP",
+                     "mesozooC",
+                     "microzooC",
+                     "spC",
+                     "spChl",
+                     "spFe",
+                     "spN",
+                     "spP",
+                     "AOU",
+                     "CaCO3_FLUX_IN",
+                     "DENITRIF",
+                     "POC_FLUX_IN",
+                     "graze_auto_TOT",
+                     "pH_3D",
+                     "photoC_TOT"
+                  ],
+                  [
+                     "geolat",
+                     "geolon"
+                  ],
+                  [
+                     "volcello",
+                     "h"
+                  ]
+               ]
+            }
+         }
+      },
+      "high": {
+         "name": {
+            "$OCN_DIAG_MODE == \"spinup\"": "h.bgc.daily5",
+            "else": "h.bgc.daily"
+         },
+         "output_freq": {
+            "$OCN_DIAG_MODE == \"spinup\"": 5,
+            "else": 1
+         },
+         "output_freq_units": "days",
+         "new_file_freq_units": {
+            "$OCN_DIAG_MODE == \"spinup\"": "years",
+            "else": "months"
+         },
+         "packing": "= 1 if $TEST or $MARBL_DIAG_MODE == 'test_suite' else 2",
+         "fields": {
+            "$OCN_DIAG_MODE != \"none\"": {
+               "module": "ocean_model",
+               "lists": [
+                  [
+                     "O2_SURF",
+                     "coccoC_SURF",
+                     "coccoChl_SURF",
+                     "diatC_SURF",
+                     "diatChl_SURF",
+                     "diazC_SURF",
+                     "diazChl_SURF",
+                     "spC_SURF",
+                     "spChl_SURF",
+                     "CO3_surf",
+                     "O2_ZMIN",
+                     "PH",
+                     "co3_sat_arag_surf",
+                     "photoC_TOT_zint",
+                     "pocToFloor"
+                  ],
+                  [
+                     "geolat",
+                     "geolon"
+                  ]
+               ]
+            }
+         }
+      },
+      "low": {
+         "name": {
+            "$OCN_DIAG_MODE == \"spinup\"": "h.bgc.native_annual2",
+            "else": "h.bgc.native_annual"
+         },
+         "output_freq_units": "years",
+         "packing": "= 1 if $TEST or $MARBL_DIAG_MODE == 'test_suite' else 2",
+         "fields": {
+            "$OCN_DIAG_MODE != \"none\"": {
+               "module": "ocean_model",
+               "lists": [
+                  [
+                     "Jint_DOCr",
+                     "DON_zint",
+                     "Jint_DONr",
+                     "DONr_zint",
+                     "DOP_zint",
+                     "Jint_DOPr",
+                     "DOPr_zint",
+                     "DOC_prod_zint",
+                     "DOC_remin_zint",
+                     "DOCr_remin_zint",
+                     "DON_prod_zint",
+                     "DONr_remin_zint",
+                     "DOP_prod_zint",
+                     "DOPr_remin_zint",
+                     "POC_REMIN_DOCr_zint",
+                     "PON_REMIN_DONr_zint",
+                     "POP_REMIN_DOPr_zint"
+                  ],
+                  [
+                     "geolat",
+                     "geolon"
+                  ]
+               ]
+            }
+         }
+      },
+      "low_z": {
+         "name": {
+            "$OCN_DIAG_MODE == \"spinup\"": "h.bgc.z_annual2",
+            "else": "h.bgc.z_annual"
+         },
+         "output_freq_units": "years",
+         "packing": "= 1 if $TEST or $MARBL_DIAG_MODE == 'test_suite' else 2",
+         "fields": {
+            "$OCN_DIAG_MODE != \"none\"": {
+               "module": "ocean_model_z",
+               "lists": [
+                  [
+                     "FEREDSEDFLUX",
+                     "FESEDFLUX",
+                     "FEVENTFLUX"
+                  ],
+                  [
+                     "geolat",
+                     "geolon"
+                  ],
+                  [
+                     "volcello",
+                     "h"
+                  ]
+               ]
+            }
+         }
+      }
+   }
+}
