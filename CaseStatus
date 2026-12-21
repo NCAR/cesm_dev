@@ -72,3 +72,5 @@
  ---------------------------------------------------
 2026-12-21 15:52:24: xmlchange success <command> ./xmlchange JOB_PRIORITY=regular  </command>
  ---------------------------------------------------
+2026-12-21 15:52:26: xmlchange success <command> ./xmlchange PROJECT=CESM0024,RESUBMIT=4,STOP_N=4,STOP_OPTION=nyears  </command>
+ ---------------------------------------------------

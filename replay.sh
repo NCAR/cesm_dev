@@ -66,3 +66,5 @@ cd "${CASEDIR}"
 
 ./xmlchange JOB_PRIORITY=regular
 
+./xmlchange PROJECT=CESM0024,RESUBMIT=4,STOP_N=4,STOP_OPTION=nyears
+
