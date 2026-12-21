@@ -337,7 +337,7 @@
       sets model restart write date with REST_OPTION and REST_N
     </desc>
     </entry>
-    <entry id="DRV_RESTART_POINTER" value="rpointer.cpl">
+    <entry id="DRV_RESTART_POINTER" value="rpointer.cpl.0101-01-01-00000">
       <type>char</type>
       <desc>
       Name of the restart pointer file, this can be used to restart from an
@@ -640,7 +640,7 @@
       <type>char</type>
       <desc>rof2ocn runoff mapping file</desc>
     </entry>
-    <entry id="ROF2OCN_ICE_RMAPNAME" value="cpl/gridmaps/r05/map_r05_to_tx2_3v3_nnsm_e100r100sh_e250r250nh_merged_modified_260317.nc">
+    <entry id="ROF2OCN_ICE_RMAPNAME" value="/glade/work/gmarques/cesm/tx2_3/runoff_mapping/iceberg/map_r05_to_tx2_3v3_nnsm_e100r100sh_e250r250nh_merged_modified_icbant_deep1000ramp65to60r3250_261210.nc">
       <type>char</type>
       <desc>rof2ocn runoff mapping file</desc>
     </entry>

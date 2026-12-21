@@ -29,26 +29,26 @@ SEAICE_BLACK_CARBON_FLUX_CPL : medium_average
 #
 # temperature and salinity
 #
-T_mean_150m: medium_average
+T_mean_150m: never_average
 #
 # Bottom Flux to Tendency Conversion
 #
-BOT_FLUX_TO_TEND : medium_average
+BOT_FLUX_TO_TEND : never_average
 #
 # per-category forcings
 #
-FRACR_CAT_1: medium_average
-QSW_CAT_1: medium_average
-FRACR_CAT_2: medium_average
-QSW_CAT_2: medium_average
-FRACR_CAT_3: medium_average
-QSW_CAT_3: medium_average
-FRACR_CAT_4: medium_average
-QSW_CAT_4: medium_average
-FRACR_CAT_5: medium_average
-QSW_CAT_5: medium_average
-FRACR_CAT_6: medium_average
-QSW_CAT_6: medium_average
+FRACR_CAT_1: never_average
+QSW_CAT_1: never_average
+FRACR_CAT_2: never_average
+QSW_CAT_2: never_average
+FRACR_CAT_3: never_average
+QSW_CAT_3: never_average
+FRACR_CAT_4: never_average
+QSW_CAT_4: never_average
+FRACR_CAT_5: never_average
+QSW_CAT_5: never_average
+FRACR_CAT_6: never_average
+QSW_CAT_6: never_average
 #
 # Diagnostics for tracer ALK
 #
@@ -58,7 +58,7 @@ STF_ALK : never_average
 J_ALK : never_average
 Jint_ALK : never_average
 ALK_zint_100m : never_average
-ALK_RIV_FLUX : medium_average
+ALK_RIV_FLUX : never_average
 STF_SALT_ALK : medium_average
 ALK_adx : never_average
 ALK_ady : never_average
@@ -69,7 +69,7 @@ ALK_tendency : never_average
 #
 # Diagnostics for tracer ALK_ALT_CO2
 #
-ALK_ALT_CO2 : medium_average
+ALK_ALT_CO2 : never_average
 Jint_100m_ALK_ALT_CO2 : never_average
 STF_ALK_ALT_CO2 : never_average
 J_ALK_ALT_CO2 : never_average
@@ -90,9 +90,8 @@ STF_DIC : never_average
 J_DIC : never_average
 Jint_DIC : never_average
 DIC_zint_100m : never_average
-DIC_RIV_FLUX : medium_average
-DIC_SURF : medium_average
-DIC_zint : medium_average
+DIC_RIV_FLUX : never_average
+DIC_zint : never_average
 STF_SALT_DIC : medium_average
 DIC_adx : never_average
 DIC_ady : never_average
@@ -103,7 +102,7 @@ DIC_tendency : never_average
 #
 # Diagnostics for tracer DIC_ALT_CO2
 #
-DIC_ALT_CO2 : medium_average
+DIC_ALT_CO2 : never_average
 Jint_100m_DIC_ALT_CO2 : never_average
 STF_DIC_ALT_CO2 : never_average
 J_DIC_ALT_CO2 : never_average
@@ -125,8 +124,8 @@ STF_DOC : never_average
 J_DOC : never_average
 Jint_DOC : never_average
 DOC_zint_100m : never_average
-DOC_RIV_FLUX : medium_average
-DOC_zint : medium_average
+DOC_RIV_FLUX : never_average
+DOC_zint : never_average
 DOC_adx : never_average
 DOC_ady : never_average
 DOC_dfx : never_average
@@ -140,10 +139,10 @@ DOCr : medium_average
 Jint_100m_DOCr : never_average
 STF_DOCr : never_average
 J_DOCr : never_average
-Jint_DOCr : low_average
+Jint_DOCr : never_average
 DOCr_zint_100m : never_average
-DOCr_RIV_FLUX : medium_average
-DOCr_zint : medium_average
+DOCr_RIV_FLUX : never_average
+DOCr_zint : never_average
 DOCr_adx : never_average
 DOCr_ady : never_average
 DOCr_dfx : never_average
@@ -153,14 +152,14 @@ DOCr_tendency : never_average
 #
 # Diagnostics for tracer DON
 #
-DON : medium_average
+DON : never_average
 Jint_100m_DON : never_average
 STF_DON : never_average
 J_DON : never_average
 Jint_DON : never_average
 DON_zint_100m : never_average
-DON_RIV_FLUX : medium_average
-DON_zint : low_average
+DON_RIV_FLUX : never_average
+DON_zint : never_average
 DON_adx : never_average
 DON_ady : never_average
 DON_dfx : never_average
@@ -170,14 +169,14 @@ DON_tendency : never_average
 #
 # Diagnostics for tracer DONr
 #
-DONr : medium_average
+DONr : never_average
 Jint_100m_DONr : never_average
 STF_DONr : never_average
 J_DONr : never_average
-Jint_DONr : low_average
+Jint_DONr : never_average
 DONr_zint_100m : never_average
-DONr_RIV_FLUX : medium_average
-DONr_zint : low_average
+DONr_RIV_FLUX : never_average
+DONr_zint : never_average
 DONr_adx : never_average
 DONr_ady : never_average
 DONr_dfx : never_average
@@ -187,14 +186,14 @@ DONr_tendency : never_average
 #
 # Diagnostics for tracer DOP
 #
-DOP : medium_average
+DOP : never_average
 Jint_100m_DOP : never_average
 STF_DOP : never_average
 J_DOP : never_average
 Jint_DOP : never_average
 DOP_zint_100m : never_average
-DOP_RIV_FLUX : medium_average
-DOP_zint : low_average
+DOP_RIV_FLUX : never_average
+DOP_zint : never_average
 DOP_adx : never_average
 DOP_ady : never_average
 DOP_dfx : never_average
@@ -204,14 +203,14 @@ DOP_tendency : never_average
 #
 # Diagnostics for tracer DOPr
 #
-DOPr : medium_average
+DOPr : never_average
 Jint_100m_DOPr : never_average
 STF_DOPr : never_average
 J_DOPr : never_average
-Jint_DOPr : low_average
+Jint_DOPr : never_average
 DOPr_zint_100m : never_average
-DOPr_RIV_FLUX : medium_average
-DOPr_zint : low_average
+DOPr_RIV_FLUX : never_average
+DOPr_zint : never_average
 DOPr_adx : never_average
 DOPr_ady : never_average
 DOPr_dfx : never_average
@@ -227,8 +226,7 @@ STF_Fe : never_average
 J_Fe : never_average
 Jint_Fe : never_average
 Fe_zint_100m : never_average
-Fe_RIV_FLUX : medium_average
-Fe_SURF : medium_average
+Fe_RIV_FLUX : never_average
 Fe_adx : never_average
 Fe_ady : never_average
 Fe_dfx : never_average
@@ -238,7 +236,7 @@ Fe_tendency : never_average
 #
 # Diagnostics for tracer Lig
 #
-Lig : medium_average
+Lig : never_average
 Jint_100m_Lig : never_average
 STF_Lig : never_average
 J_Lig : never_average
@@ -259,7 +257,6 @@ STF_NH4 : never_average
 J_NH4 : never_average
 Jint_NH4 : never_average
 NH4_zint_100m : never_average
-NH4_SURF : medium_average
 NH4_adx : never_average
 NH4_ady : never_average
 NH4_dfx : never_average
@@ -275,8 +272,7 @@ STF_NO3 : never_average
 J_NO3 : never_average
 Jint_NO3 : never_average
 NO3_zint_100m : never_average
-NO3_RIV_FLUX : medium_average
-NO3_SURF : medium_average
+NO3_RIV_FLUX : never_average
 NO3_adx : never_average
 NO3_ady : never_average
 NO3_dfx : never_average
@@ -292,7 +288,6 @@ STF_O2 : never_average
 J_O2 : never_average
 Jint_O2 : never_average
 O2_zint_100m : never_average
-O2_SURF : medium_average, high_average
 O2_adx : never_average
 O2_ady : never_average
 O2_dfx : never_average
@@ -308,7 +303,7 @@ STF_PO4 : never_average
 J_PO4 : never_average
 Jint_PO4 : never_average
 PO4_zint_100m : never_average
-PO4_RIV_FLUX : medium_average
+PO4_RIV_FLUX : never_average
 PO4_adx : never_average
 PO4_ady : never_average
 PO4_dfx : never_average
@@ -324,8 +319,7 @@ STF_SiO3 : never_average
 J_SiO3 : never_average
 Jint_SiO3 : never_average
 SiO3_zint_100m : never_average
-SiO3_RIV_FLUX : medium_average
-SiO3_SURF : medium_average
+SiO3_RIV_FLUX : never_average
 SiO3_adx : never_average
 SiO3_ady : never_average
 SiO3_dfx : never_average
@@ -340,8 +334,7 @@ Jint_100m_coccoC : never_average
 STF_coccoC : never_average
 J_coccoC : never_average
 Jint_coccoC : never_average
-coccoC_zint_100m : medium_average
-coccoC_SURF : high_average, medium_average
+coccoC_zint_100m : never_average
 coccoC_adx : never_average
 coccoC_ady : never_average
 coccoC_dfx : never_average
@@ -356,8 +349,7 @@ Jint_100m_coccoCaCO3 : never_average
 STF_coccoCaCO3 : never_average
 J_coccoCaCO3 : never_average
 Jint_coccoCaCO3 : never_average
-coccoCaCO3_zint_100m : medium_average
-coccoCaCO3_SURF : medium_average
+coccoCaCO3_zint_100m : never_average
 coccoCaCO3_adx : never_average
 coccoCaCO3_ady : never_average
 coccoCaCO3_dfx : never_average
@@ -373,7 +365,6 @@ STF_coccoChl : never_average
 J_coccoChl : never_average
 Jint_coccoChl : never_average
 coccoChl_zint_100m : never_average
-coccoChl_SURF : high_average, medium_average
 coccoChl_adx : never_average
 coccoChl_ady : never_average
 coccoChl_dfx : never_average
@@ -383,7 +374,7 @@ coccoChl_tendency : never_average
 #
 # Diagnostics for tracer coccoFe
 #
-coccoFe : medium_average
+coccoFe : never_average
 Jint_100m_coccoFe : never_average
 STF_coccoFe : never_average
 J_coccoFe : never_average
@@ -398,7 +389,7 @@ coccoFe_tendency : never_average
 #
 # Diagnostics for tracer coccoN
 #
-coccoN : medium_average
+coccoN : never_average
 Jint_100m_coccoN : never_average
 STF_coccoN : never_average
 J_coccoN : never_average
@@ -413,7 +404,7 @@ coccoN_tendency : never_average
 #
 # Diagnostics for tracer coccoP
 #
-coccoP : medium_average
+coccoP : never_average
 Jint_100m_coccoP : never_average
 STF_coccoP : never_average
 J_coccoP : never_average
@@ -433,8 +424,7 @@ Jint_100m_diatC : never_average
 STF_diatC : never_average
 J_diatC : never_average
 Jint_diatC : never_average
-diatC_zint_100m : medium_average
-diatC_SURF : high_average, medium_average
+diatC_zint_100m : never_average
 diatC_adx : never_average
 diatC_ady : never_average
 diatC_dfx : never_average
@@ -450,7 +440,6 @@ STF_diatChl : never_average
 J_diatChl : never_average
 Jint_diatChl : never_average
 diatChl_zint_100m : never_average
-diatChl_SURF : high_average, medium_average
 diatChl_adx : never_average
 diatChl_ady : never_average
 diatChl_dfx : never_average
@@ -460,7 +449,7 @@ diatChl_tendency : never_average
 #
 # Diagnostics for tracer diatFe
 #
-diatFe : medium_average
+diatFe : never_average
 Jint_100m_diatFe : never_average
 STF_diatFe : never_average
 J_diatFe : never_average
@@ -475,7 +464,7 @@ diatFe_tendency : never_average
 #
 # Diagnostics for tracer diatN
 #
-diatN : medium_average
+diatN : never_average
 Jint_100m_diatN : never_average
 STF_diatN : never_average
 J_diatN : never_average
@@ -490,7 +479,7 @@ diatN_tendency : never_average
 #
 # Diagnostics for tracer diatP
 #
-diatP : medium_average
+diatP : never_average
 Jint_100m_diatP : never_average
 STF_diatP : never_average
 J_diatP : never_average
@@ -505,7 +494,7 @@ diatP_tendency : never_average
 #
 # Diagnostics for tracer diatSi
 #
-diatSi : medium_average
+diatSi : never_average
 Jint_100m_diatSi : never_average
 STF_diatSi : never_average
 J_diatSi : never_average
@@ -525,8 +514,7 @@ Jint_100m_diazC : never_average
 STF_diazC : never_average
 J_diazC : never_average
 Jint_diazC : never_average
-diazC_zint_100m : medium_average
-diazC_SURF : high_average, medium_average
+diazC_zint_100m : never_average
 diazC_adx : never_average
 diazC_ady : never_average
 diazC_dfx : never_average
@@ -542,7 +530,6 @@ STF_diazChl : never_average
 J_diazChl : never_average
 Jint_diazChl : never_average
 diazChl_zint_100m : never_average
-diazChl_SURF : high_average, medium_average
 diazChl_adx : never_average
 diazChl_ady : never_average
 diazChl_dfx : never_average
@@ -552,7 +539,7 @@ diazChl_tendency : never_average
 #
 # Diagnostics for tracer diazFe
 #
-diazFe : medium_average
+diazFe : never_average
 Jint_100m_diazFe : never_average
 STF_diazFe : never_average
 J_diazFe : never_average
@@ -567,7 +554,7 @@ diazFe_tendency : never_average
 #
 # Diagnostics for tracer diazN
 #
-diazN : medium_average
+diazN : never_average
 Jint_100m_diazN : never_average
 STF_diazN : never_average
 J_diazN : never_average
@@ -582,7 +569,7 @@ diazN_tendency : never_average
 #
 # Diagnostics for tracer diazP
 #
-diazP : medium_average
+diazP : never_average
 Jint_100m_diazP : never_average
 STF_diazP : never_average
 J_diazP : never_average
@@ -603,8 +590,6 @@ STF_mesozooC : never_average
 J_mesozooC : never_average
 Jint_mesozooC : never_average
 mesozooC_zint_100m : never_average
-mesozooC_SURF : medium_average
-mesozooC_zint_150m : medium_average
 mesozooC_adx : never_average
 mesozooC_ady : never_average
 mesozooC_dfx : never_average
@@ -620,8 +605,6 @@ STF_microzooC : never_average
 J_microzooC : never_average
 Jint_microzooC : never_average
 microzooC_zint_100m : never_average
-microzooC_SURF : medium_average
-microzooC_zint_150m : medium_average
 microzooC_adx : never_average
 microzooC_ady : never_average
 microzooC_dfx : never_average
@@ -636,8 +619,7 @@ Jint_100m_spC : never_average
 STF_spC : never_average
 J_spC : never_average
 Jint_spC : never_average
-spC_zint_100m : medium_average
-spC_SURF : high_average, medium_average
+spC_zint_100m : never_average
 spC_adx : never_average
 spC_ady : never_average
 spC_dfx : never_average
@@ -653,7 +635,6 @@ STF_spChl : never_average
 J_spChl : never_average
 Jint_spChl : never_average
 spChl_zint_100m : never_average
-spChl_SURF : high_average, medium_average
 spChl_adx : never_average
 spChl_ady : never_average
 spChl_dfx : never_average
@@ -663,7 +644,7 @@ spChl_tendency : never_average
 #
 # Diagnostics for tracer spFe
 #
-spFe : medium_average
+spFe : never_average
 Jint_100m_spFe : never_average
 STF_spFe : never_average
 J_spFe : never_average
@@ -678,7 +659,7 @@ spFe_tendency : never_average
 #
 # Diagnostics for tracer spN
 #
-spN : medium_average
+spN : never_average
 Jint_100m_spN : never_average
 STF_spN : never_average
 J_spN : never_average
@@ -693,7 +674,7 @@ spN_tendency : never_average
 #
 # Diagnostics for tracer spP
 #
-spP : medium_average
+spP : never_average
 Jint_100m_spP : never_average
 STF_spP : never_average
 J_spP : never_average
@@ -712,19 +693,19 @@ spP_tendency : never_average
 #
 ALK_ALT_CO2_RESTORE_TEND : never_average
 ALK_RESTORE_TEND : never_average
-AOU : medium_average
-ATM_ALT_CO2 : medium_average
-ATM_CO2 : medium_average
+AOU : never_average
+ATM_ALT_CO2 : never_average
+ATM_CO2 : never_average
 CO2STAR : never_average
 CO2STAR_ALT_CO2 : never_average
 CO3 : never_average
 CO3_ALT_CO2 : never_average
-CO3_surf : high_average
+CO3_surf : never_average
 CaCO3_ALT_CO2_FLUX_IN : never_average
 CaCO3_ALT_CO2_PROD : never_average
 CaCO3_ALT_CO2_REMIN : never_average
 CaCO3_FLUX_100m : medium_average
-CaCO3_FLUX_IN : medium_average
+CaCO3_FLUX_IN : never_average
 CaCO3_PROD : never_average
 CaCO3_PROD_zint : medium_average
 CaCO3_PROD_zint_100m : never_average
@@ -732,7 +713,7 @@ CaCO3_REMIN : never_average
 CaCO3_REMIN_zint : never_average
 CaCO3_REMIN_zint_100m : never_average
 CaCO3_form : never_average
-CaCO3_form_zint : medium_average
+CaCO3_form_zint : never_average
 CaCO3_form_zint_100m : never_average
 DCO2STAR : never_average
 DCO2STAR_ALT_CO2 : never_average
@@ -742,23 +723,23 @@ DIC_ALT_CO2_RESTORE_TEND : never_average
 DIC_RESTORE_TEND : never_average
 DOC_RESTORE_TEND : never_average
 DOC_prod : never_average
-DOC_prod_zint : low_average
+DOC_prod_zint : never_average
 DOC_prod_zint_100m : never_average
 DOC_remin : never_average
-DOC_remin_zint : low_average
+DOC_remin_zint : never_average
 DOC_remin_zint_100m : never_average
 DOCr_RESTORE_TEND : never_average
 DOCr_remin : never_average
-DOCr_remin_zint : low_average
+DOCr_remin_zint : never_average
 DOCr_remin_zint_100m : never_average
 DON_RESTORE_TEND : never_average
 DON_loss_N_bal : never_average
 DON_prod : never_average
-DON_prod_zint : low_average
+DON_prod_zint : never_average
 DON_remin : never_average
 DONr_RESTORE_TEND : never_average
 DONr_remin : never_average
-DONr_remin_zint : low_average
+DONr_remin_zint : never_average
 DOP_RESTORE_TEND : never_average
 DOP_cocco_uptake : never_average
 DOP_cocco_uptake_zint : never_average
@@ -768,25 +749,25 @@ DOP_diaz_uptake : never_average
 DOP_diaz_uptake_zint : never_average
 DOP_loss_P_bal : never_average
 DOP_prod : never_average
-DOP_prod_zint : low_average
+DOP_prod_zint : never_average
 DOP_remin : never_average
 DOP_sp_uptake : never_average
 DOP_sp_uptake_zint : never_average
 DOP_uptake_TOT : never_average
-DOP_uptake_TOT_zint : medium_average
+DOP_uptake_TOT_zint : never_average
 DOPr_RESTORE_TEND : never_average
 DOPr_remin : never_average
-DOPr_remin_zint : low_average
+DOPr_remin_zint : never_average
 DUST_FLUX : medium_average
 DpCO2 : medium_average
-DpCO2_ALT_CO2 : medium_average
-ECOSYS_ATM_PRESS : medium_average
+DpCO2_ALT_CO2 : never_average
+ECOSYS_ATM_PRESS : never_average
 ECOSYS_IFRAC : medium_average
-ECOSYS_XKW : medium_average
-FEREDSEDFLUX : low_average
-FESEDFLUX : low_average
-FEVENTFLUX : low_average
-FG_ALT_CO2 : medium_average
+ECOSYS_XKW : never_average
+FEREDSEDFLUX : never_average
+FESEDFLUX : never_average
+FEVENTFLUX : never_average
+FG_ALT_CO2 : never_average
 FG_CO2 : medium_average
 Fe_RESTORE_TEND : never_average
 Fe_scavenge : never_average
@@ -821,12 +802,12 @@ O2SAT : never_average
 O2_CONSUMPTION : never_average
 O2_PRODUCTION : never_average
 O2_RESTORE_TEND : never_average
-O2_ZMIN : medium_average, high_average
+O2_ZMIN : medium_average
 O2_ZMIN_DEPTH : medium_average
 OtherRemin : never_average
 PAR_avg : never_average
-PH : medium_average, high_average
-PH_ALT_CO2 : medium_average
+PH : never_average
+PH_ALT_CO2 : never_average
 PO4_RESTORE_TEND : never_average
 PO4_cocco_uptake : never_average
 PO4_cocco_uptake_zint : never_average
@@ -837,7 +818,7 @@ PO4_diaz_uptake_zint : never_average
 PO4_sp_uptake : never_average
 PO4_sp_uptake_zint : never_average
 PO4_uptake_TOT : never_average
-PO4_uptake_TOT_zint : medium_average
+PO4_uptake_TOT_zint : never_average
 POC_FLUX_100m : medium_average
 POC_FLUX_IN : medium_average
 POC_PROD : never_average
@@ -847,21 +828,21 @@ POC_REMIN_DIC : never_average
 POC_REMIN_DIC_zint : never_average
 POC_REMIN_DIC_zint_100m : never_average
 POC_REMIN_DOCr : never_average
-POC_REMIN_DOCr_zint : low_average
+POC_REMIN_DOCr_zint : never_average
 POC_REMIN_DOCr_zint_100m : never_average
 POC_hFLUX_IN : never_average
 POC_sFLUX_IN : never_average
-PON_FLUX_100m : medium_average
+PON_FLUX_100m : never_average
 PON_FLUX_IN : never_average
 PON_PROD : never_average
 PON_REMIN_DONr : never_average
-PON_REMIN_DONr_zint : low_average
+PON_REMIN_DONr_zint : never_average
 PON_REMIN_NH4 : never_average
-POP_FLUX_100m : medium_average
+POP_FLUX_100m : never_average
 POP_FLUX_IN : never_average
 POP_PROD : never_average
 POP_REMIN_DOPr : never_average
-POP_REMIN_DOPr_zint : low_average
+POP_REMIN_DOPr_zint : never_average
 POP_REMIN_PO4 : never_average
 PV_CO2 : never_average
 PV_O2 : never_average
@@ -871,21 +852,21 @@ P_iron_PROD : never_average
 P_iron_REMIN : never_average
 SCHMIDT_CO2 : never_average
 SCHMIDT_O2 : never_average
-SedDenitrif : medium_average
+SedDenitrif : never_average
 SiO2_FLUX_100m : medium_average
 SiO2_FLUX_IN : never_average
 SiO2_PROD : never_average
 SiO2_REMIN : never_average
 SiO3_RESTORE_TEND : never_average
-bSiToFloor : medium_average
+bSiToFloor : never_average
 bSi_form : never_average
-bSi_form_zint : medium_average
+bSi_form_zint : never_average
 bsiToSed : never_average
-calcToFloor : medium_average
+calcToFloor : never_average
 calcToSed : medium_average
-calcToSed_ALT_CO2 : medium_average
+calcToSed_ALT_CO2 : never_average
 co3_sat_arag : never_average
-co3_sat_arag_surf : high_average
+co3_sat_arag_surf : never_average
 co3_sat_calc : never_average
 coccoC_RESTORE_TEND : never_average
 coccoCaCO3_RESTORE_TEND : never_average
@@ -984,7 +965,7 @@ diaz_loss_zint_100m : never_average
 dustToSed : never_average
 dust_FLUX_IN : never_average
 dust_REMIN : never_average
-graze_auto_TOT : medium_average
+graze_auto_TOT : never_average
 graze_cocco : never_average
 graze_cocco_doc : never_average
 graze_cocco_doc_zint : never_average
@@ -1090,13 +1071,13 @@ mesozoo_loss_basal_zint_100m : never_average
 mesozoo_loss_doc : never_average
 mesozoo_loss_doc_zint : never_average
 mesozoo_loss_doc_zint_100m : never_average
-mesozoo_loss_nonlinear_zint_150m : medium_average
+mesozoo_loss_nonlinear_zint_150m : never_average
 mesozoo_loss_poc : never_average
 mesozoo_loss_poc_zint : never_average
 mesozoo_loss_poc_zint_100m : never_average
 mesozoo_loss_zint : never_average
 mesozoo_loss_zint_100m : never_average
-mesozoo_loss_zint_150m : medium_average
+mesozoo_loss_zint_150m : never_average
 microzooC_RESTORE_TEND : never_average
 microzoo_loss : never_average
 microzoo_loss_basal : never_average
@@ -1105,21 +1086,21 @@ microzoo_loss_basal_zint_100m : never_average
 microzoo_loss_doc : never_average
 microzoo_loss_doc_zint : never_average
 microzoo_loss_doc_zint_100m : never_average
-microzoo_loss_nonlinear_zint_150m : medium_average
+microzoo_loss_nonlinear_zint_150m : never_average
 microzoo_loss_poc : never_average
 microzoo_loss_poc_zint : never_average
 microzoo_loss_poc_zint_100m : never_average
 microzoo_loss_zint : never_average
 microzoo_loss_zint_100m : never_average
-microzoo_loss_zint_150m : medium_average
+microzoo_loss_zint_150m : never_average
 pCO2SURF : medium_average
 pCO2SURF_ALT_CO2 : never_average
-pH_3D : medium_average
+pH_3D : never_average
 pH_3D_ALT_CO2 : never_average
-pfeToFloor : medium_average
-pfeToSed : medium_average
+pfeToFloor : never_average
+pfeToSed : never_average
 photoC_NO3_TOT : never_average
-photoC_NO3_TOT_zint : medium_average
+photoC_NO3_TOT_zint : never_average
 photoC_NO3_TOT_zint_100m : never_average
 photoC_NO3_cocco : never_average
 photoC_NO3_cocco_zint : never_average
@@ -1129,24 +1110,24 @@ photoC_NO3_diaz : never_average
 photoC_NO3_diaz_zint : never_average
 photoC_NO3_sp : never_average
 photoC_NO3_sp_zint : never_average
-photoC_TOT : medium_average
-photoC_TOT_surf : medium_average
-photoC_TOT_zint : medium_average, high_average
+photoC_TOT : never_average
+photoC_TOT_surf : never_average
+photoC_TOT_zint : medium_average
 photoC_TOT_zint_100m : medium_average
 photoC_cocco : never_average
 photoC_cocco_zint : medium_average
-photoC_cocco_zint_100m : medium_average
+photoC_cocco_zint_100m : never_average
 photoC_diat : never_average
 photoC_diat_zint : medium_average
-photoC_diat_zint_100m : medium_average
+photoC_diat_zint_100m : never_average
 photoC_diaz : never_average
 photoC_diaz_zint : medium_average
-photoC_diaz_zint_100m : medium_average
+photoC_diaz_zint_100m : never_average
 photoC_sp : never_average
 photoC_sp_zint : medium_average
-photoC_sp_zint_100m : medium_average
+photoC_sp_zint_100m : never_average
 photoFe_TOT : never_average
-photoFe_TOT_zint : medium_average
+photoFe_TOT_zint : never_average
 photoFe_cocco : never_average
 photoFe_cocco_zint : never_average
 photoFe_diat : never_average
@@ -1156,7 +1137,7 @@ photoFe_diaz_zint : never_average
 photoFe_sp : never_average
 photoFe_sp_zint : never_average
 photoNH4_TOT : never_average
-photoNH4_TOT_zint : medium_average
+photoNH4_TOT_zint : never_average
 photoNH4_cocco : never_average
 photoNH4_cocco_zint : never_average
 photoNH4_diat : never_average
@@ -1166,7 +1147,7 @@ photoNH4_diaz_zint : never_average
 photoNH4_sp : never_average
 photoNH4_sp_zint : never_average
 photoNO3_TOT : never_average
-photoNO3_TOT_zint : medium_average
+photoNO3_TOT_zint : never_average
 photoNO3_cocco : never_average
 photoNO3_cocco_zint : never_average
 photoNO3_diat : never_average
@@ -1175,11 +1156,11 @@ photoNO3_diaz : never_average
 photoNO3_diaz_zint : never_average
 photoNO3_sp : never_average
 photoNO3_sp_zint : never_average
-pocToFloor : medium_average, high_average
+pocToFloor : never_average
 pocToSed : medium_average
-ponToFloor : medium_average
-ponToSed : medium_average
-popToFloor : medium_average
+ponToFloor : never_average
+ponToSed : never_average
+popToFloor : never_average
 popToSed : never_average
 spC_RESTORE_TEND : never_average
 spChl_RESTORE_TEND : never_average
