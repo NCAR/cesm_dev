@@ -98,3 +98,7 @@
  ---------------------------------------------------
 2026-12-22 11:15:55: model execution success 8639848.desched1
  ---------------------------------------------------
+2026-12-22 11:15:58: case.run error 
+ERROR: Model did not complete - see /glade/derecho/scratch/hannay/b.e30_alpha12a_clmaudit.B1850_LTso.ne30_t233_wgx3.449/run/med.log.8639848.desched1.261222-041249 
+ 
+ ---------------------------------------------------
