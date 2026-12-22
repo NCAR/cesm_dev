@@ -419,3 +419,5 @@ ERROR: AH listed more than once in /glade/campaign/cesm/cesmdata/cseg/runs/cesm2
  ---------------------------------------------------
 2026-12-22 06:46:28: model execution starting 8640585.desched1
  ---------------------------------------------------
+2026-12-22 10:36:19: xmlchange success <command> ./xmlchange RESUBMIT=17  </command>
+ ---------------------------------------------------
