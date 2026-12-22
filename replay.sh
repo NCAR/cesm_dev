@@ -72,3 +72,5 @@ cd "${CASEDIR}"
 
 ./xmlchange RESUBMIT=18
 
+./case.submit
+
