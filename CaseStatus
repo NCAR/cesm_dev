@@ -40,3 +40,5 @@
  ---------------------------------------------------
 2026-12-22 18:21:29: xmlchange success <command> ./xmlchange PROJECT=CESM0024,RESUBMIT=25,STOP_N=4,STOP_OPTION=nyears  </command>
  ---------------------------------------------------
+2026-12-22 18:21:31: xmlchange success <command> ./xmlchange PROJECT=CESM0024  </command>
+ ---------------------------------------------------
