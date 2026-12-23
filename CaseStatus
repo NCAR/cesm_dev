@@ -146,3 +146,5 @@ ERROR: Model did not complete - see /glade/derecho/scratch/hannay/b.e30_alpha12a
  ---------------------------------------------------
 2026-12-23 06:22:49: model execution starting 8661283.desched1
  ---------------------------------------------------
+2026-12-23 08:21:13: xmlchange success <command> ./xmlchange JOB_PRIORITY=regular  </command>
+ ---------------------------------------------------
