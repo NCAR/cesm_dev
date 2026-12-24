@@ -531,3 +531,5 @@ ERROR: Model did not complete - see /glade/derecho/scratch/hannay/b.e30_alpha12a
  ---------------------------------------------------
 2026-12-24 03:37:43: st_archive success 8673585.desched1
  ---------------------------------------------------
+2026-12-24 03:37:46: case.submit starting case.run:8679506.desched1, case.st_archive:8679507.desched1
+ ---------------------------------------------------
