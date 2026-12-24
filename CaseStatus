@@ -100,3 +100,5 @@ ERROR: /glade/work/hannay/cesm_tags/cesm3_0_alpha12b/components/cdeps/cime_confi
  ---------------------------------------------------
 2026-12-24 16:15:55: case.submit success case.run:8688210.desched1, case.st_archive:8688211.desched1
  ---------------------------------------------------
+2026-12-24 16:27:03: case.run starting 8688210.desched1
+ ---------------------------------------------------
