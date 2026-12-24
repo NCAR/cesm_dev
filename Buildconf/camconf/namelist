@@ -107,6 +107,8 @@ ncdata = '/glade/campaign/cesm/cesmdata/inputdata/cesm2_init/b.e30_beta06.B1850C
 
 
 
- zmconv_tiedke_add = 1.0
+zmconv_tiedtke_add = 1.0
+
+
 
 / 

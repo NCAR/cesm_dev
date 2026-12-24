@@ -62,3 +62,5 @@ out=
 err=CAM build-namelist - ERROR: Invalid namelist variable in '-infile' /glade/campaign/cesm/cesmdata/cseg/runs/cesm2_0/b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455/Buildconf/camconf/namelist.
  ERROR: in _validate_pair (package Build::NamelistDefinition): Variable name zmconv_tiedke_add not found in /glade/work/hannay/cesm_tags/cesm3_0_alpha12b/components/cam/bld/namelist_files/namelist_definition.xml
  ---------------------------------------------------
+2026-12-24 15:24:45: xmlchange success <command> ./xmlchange ROF2OCN_ICE_RMAPNAME=/glade/work/gmarques/cesm/tx2_3/runoff_mapping/iceberg/map_r05_to_tx2_3v3_nnsm_e100r100sh_e250r250nh_merged_modified_icbant_deep1000ramp65to60r3250_261210.nc  </command>
+ ---------------------------------------------------

@@ -42,185 +42,118 @@
 "ocean_model_rho2", "vhGM",    "vhGM",    "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.rho2%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model_rho2", "vhml",    "vhml",    "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.rho2%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model_rho2", "umo",     "umo",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.rho2%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_rho2", "uhGM",    "uhGM",    "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.rho2%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_rho2", "uhml",    "uhml",    "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.rho2%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model_rho2", "thetao",  "thetao",  "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.rho2%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model_rho2", "so",      "so",      "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.rho2%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model_rho2", "agessc",  "agessc",  "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.rho2%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model_rho2", "e",       "e",       "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.rho2%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_rho2", "dye001",  "dye001",  "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.rho2%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_rho2", "dye002",  "dye002",  "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.rho2%4yr-%2mo", "all", "mean", "none", 2
 
 # "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo"
-"ocean_model", "soga",         "soga",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "thetaoga",     "thetaoga",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "uh",           "uh",           "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "vh",           "vh",           "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "vhbt",         "vhbt",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "uhbt",         "uhbt",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "rsdo",         "rsdo",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "agessc",       "agessc",       "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "T_ady_2d",     "T_ady_2d",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "T_adx_2d",     "T_adx_2d",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "T_diffy_2d",   "T_diffy_2d",   "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "T_diffx_2d",   "T_diffx_2d",   "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "T_hbd_diffx_2d","T_hbd_diffx_2d","b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "T_hbd_diffy_2d","T_hbd_diffy_2d","b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "diftrelo",     "diftrelo",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "diftrblo",     "diftrblo",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "difmxybo",     "difmxybo",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "difmxylo",     "difmxylo",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "volcello",     "volcello",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "vmo",          "vmo",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "vhGM",         "vhGM",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "vhml",         "vhml",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "umo",          "umo",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "uhGM",         "uhGM",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "uhml",         "uhml",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "uo",           "uo",           "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "vo",           "vo",           "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "h",            "h",            "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "e",            "e",            "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "thetao",       "thetao",       "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "so",           "so",           "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "KE",           "KE",           "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "MEKE",         "MEKE",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "rhopot0",      "rhopot0",      "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "rhopot2",      "rhopot2",      "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "difvho",       "difvho",       "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "difvso",       "difvso",       "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "Kv_u",         "Kv_u",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "Kv_v",         "Kv_v",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "taux_bot",     "taux_bot",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "tauy_bot",     "tauy_bot",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "KPP_OBLdepth", "oml",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "KPP_OBLdepth", "oml_min",      "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "min", "none", 2
-"ocean_model", "KPP_OBLdepth", "oml_max",      "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "max", "none", 2
-"ocean_model", "tauuo",        "tauuo",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "tauvo",        "tauvo",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "friver",       "friver",       "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "prsn",         "prsn",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "prlq",         "prlq",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "evs",          "evs",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "hfsso",        "hfsso",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "rlntds",       "rlntds",       "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "hfsnthermds",  "hfsnthermds",  "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "sfdsi",        "sfdsi",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "rsntds",       "rsntds",       "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "hfds",         "hfds",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "ustar",        "ustar",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "hfsifrazil",   "hfsifrazil",   "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "wfo",          "wfo",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "ficeberg",     "ficeberg",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "fsitherm",     "fsitherm",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "hflso",        "hflso",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "pso",          "pso",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "seaice_melt_heat","seaice_melt_heat","b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "Heat_PmE",     "Heat_PmE",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "heat_content_lrunoff","hfrunoffds",   "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "heat_content_frunoff","heat_content_frunoff","b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "heat_content_lprec","hfrainds",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "heat_content_fprec","heat_content_fprec","b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "heat_content_cond","heat_content_cond","b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "heat_content_evap","hfevapds",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "tos",          "tos",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "tos",          "tos_min",      "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "min", "none", 2
-"ocean_model", "tos",          "tos_max",      "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "max", "none", 2
+"ocean_model", "tossq",        "tossq",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "sos",          "sos",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "sos",          "sos_min",      "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "min", "none", 2
-"ocean_model", "sos",          "sos_max",      "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "max", "none", 2
+"ocean_model", "sossq",        "sossq",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "zos",          "zos",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "zossq",        "zossq",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "SSU",          "uos",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "SSV",          "vos",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "opottempmint", "opottempmint", "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "somint",       "somint",       "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "Rd_dx",        "Rd_dx",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "speed",        "speed",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "mlotst",       "mlotst",       "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "mlotst",       "mlotst_min",   "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "min", "none", 2
 "ocean_model", "mlotst",       "mlotst_max",   "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "max", "none", 2
-"ocean_model", "tosga",        "tosga",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "sosga",        "sosga",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "SSH",          "SSH",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "mass_wt",      "mass_wt",      "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "KPP_OBLdepth", "oml",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "T_ady_2d",     "T_ady_2d",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "t20d",         "t20d",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "dispkexyfo",   "dispkexyfo",   "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "hfibthermds",  "hfibthermds",  "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "masso",        "masso",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "mlotstsq",     "mlotstsq",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "pbo",          "pbo",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "S_adx_2d",     "S_adx_2d",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "S_ady_2d",     "S_ady_2d",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "sob",          "sob",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "sossq",        "sossq",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "t17d",         "t17d",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "t20d",         "t20d",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "tnkebto",      "tnkebto",      "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "pbo",          "pbo",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "sob",          "sob",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "tob",          "tob",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "tossq",        "tossq",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "t17d",         "t17d",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "volo",         "volo",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "zos",          "zos",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "zossq",        "zossq",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "BS_coeff_h",   "BS_coeff_h",   "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "skeb_amp",     "skeb_amp",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "soga",         "soga",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "thetaoga",     "thetaoga",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "tosga",        "tosga",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "sosga",        "sosga",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "SSH",          "SSH",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "T_diffy_2d",   "T_diffy_2d",   "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "T_hbd_diffy_2d","T_hbd_diffy_2d","b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "tauuo",        "tauuo",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "tauvo",        "tauvo",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "ficeberg",     "ficeberg",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "friver",       "friver",       "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "fsitherm",     "fsitherm",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "hfds",         "hfds",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "hflso",        "hflso",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "hfsnthermds",  "hfsnthermds",  "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "rsntds",       "rsntds",       "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "sfdsi",        "sfdsi",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "pso",          "pso",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "wfo",          "wfo",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "seaice_melt_heat","seaice_melt_heat","b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "Heat_PmE",     "Heat_PmE",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "heat_content_lrunoff","hfrunoffds",   "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "heat_content_lprec","hfrainds",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "heat_content_evap","hfevapds",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "frunoff_glc",  "frunoff_glc",  "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "lrunoff_glc",  "flandice",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "heat_content_frunoff_glc","heat_content_frunoff_glc","b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "surface_stokes_x","sduo",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "surface_stokes_y","sdvo",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "dye001",       "dye001",       "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "dye002",       "dye002",       "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.native%4yr-%2mo", "all", "mean", "none", 2
 
 # "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo"
-"ocean_model_z", "uo",           "uo",           "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "vo",           "vo",           "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "h",            "h",            "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "thetao",       "thetao",       "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "so",           "so",           "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "agessc",       "agessc",       "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "rhopot0",      "rhopot0",      "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "obvfsq",       "obvfsq",       "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "rhopot2",      "rhopot2",      "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "difvho",       "difvho",       "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "difvso",       "difvso",       "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "Kv_u",         "Kv_u",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "Kv_v",         "Kv_v",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "volcello",     "volcello",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "vmo",          "vmo",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "vhGM",         "vhGM",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "vhml",         "vhml",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "umo",          "umo",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "uhGM",         "uhGM",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "uhml",         "uhml",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "diftrelo",     "diftrelo",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "diftrblo",     "diftrblo",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "difmxybo",     "difmxybo",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "difmxylo",     "difmxylo",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "opottempdiff", "opottempdiff", "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "T_advection_xy","T_advection_xy","b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "opottemptend", "opottemptend", "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "osaltdiff",    "osaltdiff",    "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "S_advection_xy","S_advection_xy","b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "osalttend",    "osalttend",    "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model_z", "rsdoabsorb",   "rsdoabsorb",   "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "uo",          "uo",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "vo",          "vo",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "h",           "h",           "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "thetao",      "thetao",      "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "so",          "so",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "agessc",      "agessc",      "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "obvfsq",      "obvfsq",      "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "difvho",      "difvho",      "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "difvso",      "difvso",      "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "volcello",    "volcello",    "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "vmo",         "vmo",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "vhGM",        "vhGM",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "vhml",        "vhml",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "umo",         "umo",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "opottempdiff","opottempdiff","b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "opottemptend","opottemptend","b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "osaltdiff",   "osaltdiff",   "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "osalttend",   "osalttend",   "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "rsdo",        "rsdo",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "rsdoabsorb",  "rsdoabsorb",  "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "BS_coeff_h",  "BS_coeff_h",  "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "diftrelo",    "diftrelo",    "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "diftrblo",    "diftrblo",    "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "difmxybo",    "difmxybo",    "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "difmxylo",    "difmxylo",    "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "dye001",      "dye001",      "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model_z", "dye002",      "dye002",      "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.z%4yr-%2mo", "all", "mean", "none", 2
 
 # "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.sfc%4yr-%2mo"
 "ocean_model", "tos",          "tos",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.sfc%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "tos",          "tos_min",      "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.sfc%4yr-%2mo", "all", "min", "none", 2
-"ocean_model", "tos",          "tos_max",      "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.sfc%4yr-%2mo", "all", "max", "none", 2
+"ocean_model", "tossq",        "tossq",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.sfc%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "sos",          "sos",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.sfc%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "sos",          "sos_min",      "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.sfc%4yr-%2mo", "all", "min", "none", 2
-"ocean_model", "sos",          "sos_max",      "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.sfc%4yr-%2mo", "all", "max", "none", 2
+"ocean_model", "sossq",        "sossq",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.sfc%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "zos",          "zos",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.sfc%4yr-%2mo", "all", "mean", "none", 2
+"ocean_model", "zossq",        "zossq",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.sfc%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "SSU",          "uos",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.sfc%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "SSV",          "vos",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.sfc%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "opottempmint", "opottempmint", "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.sfc%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "somint",       "somint",       "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.sfc%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "Rd_dx",        "Rd_dx",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.sfc%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "speed",        "speed",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.sfc%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "mlotst",       "mlotst",       "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.sfc%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "mlotst",       "mlotst_min",   "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.sfc%4yr-%2mo", "all", "min", "none", 2
 "ocean_model", "mlotst",       "mlotst_max",   "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.sfc%4yr-%2mo", "all", "max", "none", 2
-"ocean_model", "zos",          "zos",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.sfc%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "zossq",        "zossq",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.sfc%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "KPP_OBLdepth", "oml",          "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.sfc%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "KPP_OBLdepth", "oml_min",      "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.sfc%4yr-%2mo", "all", "min", "none", 2
-"ocean_model", "KPP_OBLdepth", "oml_max",      "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.sfc%4yr-%2mo", "all", "max", "none", 2
-"ocean_model", "tossq",        "tossq",        "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.sfc%4yr-%2mo", "all", "mean", "none", 2
-"ocean_model", "T_adx_2d",     "T_adx_2d",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.sfc%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "T_ady_2d",     "T_ady_2d",     "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.sfc%4yr-%2mo", "all", "mean", "none", 2
 "ocean_model", "t20d",         "t20d",         "b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455.mom6.h.sfc%4yr-%2mo", "all", "mean", "none", 2
 
