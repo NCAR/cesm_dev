@@ -66,3 +66,5 @@ err=CAM build-namelist - ERROR: Invalid namelist variable in '-infile' /glade/ca
  ---------------------------------------------------
 2026-12-24 15:24:48: xmlchange success <command> ./xmlchange JOB_PRIORITY=special --force  </command>
  ---------------------------------------------------
+2026-12-24 15:24:50: xmlchange success <command> ./xmlchange JOB_PRIORITY=regular  </command>
+ ---------------------------------------------------
