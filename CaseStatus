@@ -56,3 +56,9 @@ err=CAM build-namelist - ERROR: Invalid namelist variable in '-infile' /glade/ca
  ---------------------------------------------------
 2026-12-24 15:22:33: case.submit starting 
  ---------------------------------------------------
+2026-12-24 15:22:35: case.submit error 
+ERROR: Command /glade/work/hannay/cesm_tags/cesm3_0_alpha12b/components/cam/bld/build-namelist -ntasks 5400 -csmdata /glade/campaign/cesm/cesmdata/inputdata -infile /glade/campaign/cesm/cesmdata/cseg/runs/cesm2_0/b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455/Buildconf/camconf/namelist -start_ymd 00010101 -ignore_ic_year -use_case 1850_cam_lt -inputdata /glade/campaign/cesm/cesmdata/cseg/runs/cesm2_0/b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455/Buildconf/cam.input_data_list -namelist " &atmexp /"  -cmeps failed rc=255
+out=
+err=CAM build-namelist - ERROR: Invalid namelist variable in '-infile' /glade/campaign/cesm/cesmdata/cseg/runs/cesm2_0/b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455/Buildconf/camconf/namelist.
+ ERROR: in _validate_pair (package Build::NamelistDefinition): Variable name zmconv_tiedke_add not found in /glade/work/hannay/cesm_tags/cesm3_0_alpha12b/components/cam/bld/namelist_files/namelist_definition.xml
+ ---------------------------------------------------
