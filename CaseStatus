@@ -81,3 +81,5 @@ err=CAM build-namelist - ERROR: Invalid namelist variable in '-infile' /glade/ca
 2026-12-24 15:38:22: case.build error 
 ERROR: /glade/work/hannay/cesm_tags/cesm3_0_alpha12b/components/cdeps/cime_config/buildlib FAILED, cat /glade/derecho/scratch/hannay/b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.455/bld/CDEPS.bldlog.261224-152806
  ---------------------------------------------------
+2026-12-24 15:38:27: xmlchange success <command> ./xmlchange JOB_PRIORITY=special --force  </command>
+ ---------------------------------------------------
