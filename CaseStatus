@@ -72,3 +72,5 @@ err=CAM build-namelist - ERROR: Invalid namelist variable in '-infile' /glade/ca
  ---------------------------------------------------
 2026-12-24 15:24:54: xmlchange success <command> ./xmlchange PROJECT=CESM0024  </command>
  ---------------------------------------------------
+2026-12-24 15:24:56: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=12:00:00 --subgroup case.run  </command>
+ ---------------------------------------------------
