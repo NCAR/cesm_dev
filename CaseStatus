@@ -38,3 +38,5 @@
  ---------------------------------------------------
 2026-12-23 20:12:59: xmlchange success <command> ./xmlchange JOB_PRIORITY=special --force  </command>
  ---------------------------------------------------
+2026-12-23 20:13:02: xmlchange success <command> ./xmlchange JOB_PRIORITY=regular  </command>
+ ---------------------------------------------------
