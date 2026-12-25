@@ -1,0 +1,929 @@
+********
+IMPORTANT: Large deviations between Connector times on different PETs
+are typically indicators of load imbalance in the system. The following
+Connectors in this profile may indicate a load imbalance:
+	 - [OCN-TO-MED] RunPhase1
+	 - [ICE-TO-MED] RunPhase1
+	 - [MED-TO-OCN] RunPhase1
+	 - [MED-TO-WAV] RunPhase1
+********
+
+Region                                                                                  PETs   PEs    Count    Mean (s)    Min (s)     Min PET Max (s)     Max PET
+  [ESMF]                                                                                8064   8064   1        27244.2482  27244.2070  7994    27244.2949  5632   
+    [ensemble] RunPhase1                                                                8064   8064   1        26838.7012  26837.4785  7247    26839.2871  3713   
+      [ESM0001] RunPhase1                                                               8064   8064   1        26838.7010  26837.4785  7767    26839.2871  3713   
+        [OCN] RunPhase1                                                                 2560   2560   35040    24185.6401  24157.8281  8063    24216.4414  5523   
+        [ATM] RunPhase1                                                                 5400   5400   70080    9069.2793   9038.3330   5393    9147.9072   1712   
+          CAM_run2                                                                      5400   5400   70080    4071.2683   3820.4045   4302    4236.4561   3854   
+            phys_run2                                                                   5400   5400   70080    3788.4316   3482.6321   4400    3978.6167   3861   
+              ac_physics                                                                5400   5400   70080    3786.0012   3480.4971   4400    3975.8853   3861   
+                macrop_tend                                                             5400   5400   210240   905.4790    803.6916    4288    965.4732    471    
+                radiation                                                               5400   5400   70080    706.9647    619.4160    5399    781.1403    824    
+                microp_aero_run                                                         5400   5400   210240   615.8115    505.4612    3758    824.1543    4283   
+                microp_tend                                                             5400   5400   210240   418.4319    376.4813    4267    473.2257    4622   
+                adv_tracer_src_snk                                                      5400   5400   70080    305.2577    285.5988    4305    329.9507    3170   
+                aerosol_wet_processes                                                   5400   5400   70080    280.3928    257.7763    4292    335.7492    3170   
+                gw_tend                                                                 5400   5400   70080    263.1479    232.2070    4081    309.0664    2885   
+                aero_drydep                                                             5400   5400   70080    192.9355    184.2612    5397    214.5997    1927   
+                vertical_diffusion_tend                                                 5400   5400   70080    32.7916     30.4025     5399    35.8166     476    
+                clubb_emissions_tend                                                    5400   5400   70080    12.8398     6.5382      1713    18.5000     3766   
+                bc_history_write                                                        5400   5400   70080    10.4240     8.4106      5392    14.3745     880    
+                tphysac_init                                                            5400   5400   70080    8.3964      4.2396      1713    14.7980     3177   
+                tropopause                                                              5400   5400   70080    7.5890      6.4478      4303    15.4802     3173   
+                bc_cld_diag_history_write                                               5400   5400   70080    5.3330      4.3866      5392    7.1137      880    
+                diag_surf                                                               5400   5400   70080    2.3409      1.5294      1360    5.5458      707    
+                rayleigh_friction                                                       5400   5400   70080    1.3970      1.3150      5396    1.5135      435    
+                carma_timestep_tend                                                     5400   5400   140160   1.1914      1.0858      5393    1.3950      815    
+                iondrag                                                                 5400   5400   70080    1.0363      0.9821      5397    1.1838      3979   
+                qneg3                                                                   5400   5400   140160   0.1679      0.1480      1481    0.2544      1947   
+              lightning_no_prod                                                         5400   5400   70080    0.9050      0.5485      1963    2.1072      707    
+              physpkg_st2                                                               5400   5400   70080    0.8808      0.6764      3366    1.3451      290    
+              carma_accumulate_stats                                                    5400   5400   70080    0.0179      0.0134      1873    0.0280      4861   
+            stepon_run2                                                                 5400   5400   70080    282.3331    127.8785    3373    546.2503    5394   
+              p_d_coupling                                                              5400   5400   70080    281.9536    127.5768    3373    545.9346    5394   
+                phys2dyn                                                                5400   5400   70080    164.9247    70.1217     3373    424.9691    5394   
+                p_d_coupling:bndry_exchange                                             5400   5400   70080    81.7944     27.7488     3373    310.8793    3725   
+                pd_copy                                                                 5400   5400   70080    10.3486     7.6063      4392    14.1812     483    
+            ionosphere_run2                                                             5400   5400   70080    0.0413      0.0227      4042    0.1084      2752   
+          CAM_run3                                                                      5400   5400   70080    3764.4167   3567.1641   3861    4036.1672   4301   
+            stepon_run3                                                                 5400   5400   70080    3764.1498   3566.9070   3861    4035.9675   4301   
+              dyn_run                                                                   5400   5400   70080    3737.7185   3541.2637   3861    4010.1797   4301   
+                prim_advec_tracers_fvm                                                  5400   5400   140160   1689.0278   1580.0807   3494    1775.5472   4788   
+                prim_advance_exp                                                        5400   5400   420480   1343.5510   1185.0845   3860    1711.2393   4294   
+                prim_advec_tracers_remap                                                5400   5400   420480   479.0245    393.1396    4079    572.7144    2868   
+                vertical_remap                                                          5400   5400   140160   143.7678    126.1573    3421    159.6241    1181   
+                applyCAMforc                                                            5400   5400   140160   11.7149     7.9681      4761    17.3154     1075   
+              comp_adv_tends1                                                           5400   5400   70080    14.4254     5.9960      5392    25.9579     4744   
+              comp_adv_tends2                                                           5400   5400   70080    11.4613     5.8051      4574    14.6444     1543   
+          CAM_run1                                                                      5400   5400   70080    817.2373    767.7524    1537    881.4957    3633   
+            phys_run1                                                                   5400   5400   70080    747.1533    698.6908    1541    814.9531    3633   
+              physpkg_st1                                                               5400   5400   70080    594.4416    546.8720    1539    638.7035    3620   
+                ctem_diags_calc                                                         5400   5400   70080    225.3554    180.1949    3953    279.6093    1721   
+                advance_trcdata                                                         5400   5400   3153600  139.0027    136.0230    5393    154.2439    1741   
+                chk_en_gmean                                                            5400   5400   70080    116.3478    70.3607     1524    155.7359    4596   
+                gmean_arr                                                               5400   5400   350400   92.2635     37.9271     1724    137.5057    3957   
+              bc_physics                                                                5400   5400   70080    152.3385    128.7579    997     192.9825    3633   
+                moist_convection                                                        5400   5400   70080    125.8492    106.2910    997     166.3119    3633   
+                bc_init                                                                 5400   5400   70080    11.4827     4.0492      5397    12.9630     2478   
+                energy_fixer                                                            5400   5400   70080    6.7288      4.7155      5399    8.0131      238    
+                dry_adjustment                                                          5400   5400   70080    4.3245      3.1465      3545    7.0496      1741   
+                cam_export                                                              5400   5400   70080    1.7135      1.4456      746     3.3456      2302   
+                diag_export                                                             5400   5400   70080    0.6089      0.4970      5395    0.7607      1542   
+                diag_physvar_ic                                                         5400   5400   70080    0.1365      0.0875      2166    0.3648      732    
+            stepon_run1                                                                 5400   5400   70080    69.7707     54.9811     4597    119.7660    4606   
+              d_p_coupling                                                              5400   5400   70080    68.1774     53.5427     4597    118.3474    4606   
+                dyn2phys                                                                5400   5400   70080    13.7971     9.4939      4633    18.7566     5042   
+                dpcopy                                                                  5400   5400   70080    10.3906     6.0717      3692    15.2825     1643   
+                derived_phys                                                            5400   5400   70080    8.6967      7.2253      4609    10.9476     672    
+          CAM_run4                                                                      5400   5400   70080    351.3112    344.4455    1536    382.3038    3713   
+            wshist                                                                      5400   5400   70080    342.6365    335.8400    1536    374.0429    3713   
+              dump_field                                                                5400   5400   13192    274.3739    270.4369    1672    308.3681    1      
+                fill_halo_and_extend_panel initbuffer                                   5400   5400   46120    0.3717      0.2402      5398    0.9166      1      
+                get_decomp                                                              5400   5400   180      0.0403      0.0259      2520    0.0542      385    
+              h_normalize                                                               5400   5400   48896    0.0820      0.0546      5397    0.1128      4970   
+              h_zero                                                                    5400   5400   49316    0.0487      0.0309      4138    0.0693      2582   
+              h_global                                                                  5400   5400   49316    0.0073      0.0053      64      0.0105      264    
+            cam_run4_wrapup                                                             5400   5400   70080    4.1130      3.5664      1       4.1992      2822   
+            cam_write_restart                                                           5400   5400   1        3.7704      3.7645      3084    3.7968      2203   
+              get_decomp                                                                5400   5400   133      0.0967      0.0687      3888    0.1174      5390   
+                newdecomp                                                               5400   5400   5        0.0913      0.0485      3872    0.1168      5390   
+                get_filemap                                                             5400   5400   5        0.0050      0.0001      61      0.0227      2329   
+          CAM_import                                                                    5400   5400   70080    31.0603     29.4827     5384    37.2151     2417   
+          CAM_export                                                                    5400   5400   70080    9.7927      7.9662      5397    11.0881     133    
+            ndepdyn_strd_adv_total                                                      5400   5400   70080    3.7740      3.1985      5397    4.3934      2967   
+              ndepdyn_strd_adv_tint                                                     5400   5400   70080    2.1528      1.7117      5397    2.5386      2967   
+              ndepdyn_strd_adv_readLBUB                                                 5400   5400   70080    1.3227      1.2017      1784    1.4773      2967   
+                ndepdyn_readLBUB_UB_readpio                                             5400   5400   48       0.9648      0.7986      3617    1.0407      5394   
+                ndepdyn_readLBUB_setup                                                  5400   5400   70080    0.0367      0.0255      5396    0.0563      4108   
+                ndepdyn_readLBUB_fbound                                                 5400   5400   48       0.0349      0.0001      1261    0.1455      2985   
+                ndepdyn_readLBUB_filemgt                                                5400   5400   70080    0.0148      0.0117      1773    0.0290      2388   
+          CAM_adv_timestep                                                              5400   5400   70080    0.1489      0.1065      4607    0.2243      3177   
+        [OCN-TO-MED] RunPhase1                                                          7960   7960   35040    4220.5905   8.5650      6746    6375.5864   53     
+        [ICE] RunPhase1                                                                 2776   2776   70080    5994.0122   4461.7861   4146    7538.9204   3384   
+          cice_run_total                                                                2776   2776   70080    5973.1871   4440.2632   4146    7517.1802   3384   
+            cice_run_import                                                             2776   2776   70080    41.1024     29.5225     5393    50.2255     2639   
+              cice_imp_halo                                                             2776   2776   140160   17.2495     11.6247     4896    33.3601     2639   
+              cice_imp_t2u                                                              2776   2776   70080    14.7545     6.5438      5374    24.8963     2692   
+              cice_imp_ocn                                                              2776   2776   70080    0.4302      0.3343      5057    0.5955      4539   
+              cice_imp_atm                                                              2776   2776   70080    0.3133      0.2370      4856    0.4875      4539   
+            cice_run_export                                                             2776   2776   70080    40.2385     34.8377     5396    53.1351     2751   
+        [ICE-TO-MED] RunPhase1                                                          5400   5400   70080    2424.0270   19.8586     1023    6583.7061   250    
+        [MED-TO-OCN] RunPhase1                                                          7960   7960   35040    836.4071    8.3685      5397    2599.3464   8063   
+        [MED] med_phases_post_lnd                                                       5400   5400   70080    1221.8792   29.1883     412     6594.2290   126    
+          MED:(med_phases_post_lnd)                                                     5400   5400   70080    1213.0592   20.7558     412     6585.1655   126    
+            MED: (med_map_mod:med_map_field_packed)                                     5400   5400   70080    1199.7071   7.8928      412     6572.0522   126    
+              MED: (med_map_mod:med_map_field_packed) map                               5400   5400   70080    1192.7163   1.5640      410     6564.7539   126    
+              MED: (med_map_mod:med_map_field_packed) copy from src                     5400   5400   70080    1.2907      0.9475      4935    2.6453      3902   
+              MED: (med_map_mod:med_map_field_packed) copy to dest                      5400   5400   70080    0.9072      0.7242      836     2.1621      3902   
+            MED:(med_phases_prep_rof_mod: med_phases_prep_rof_accum)                    5400   5400   70080    7.9606      7.3925      5396    10.0219     3902   
+            MED: (med_phases_prep_glc_accum)                                            5400   5400   70080    4.6072      4.2778      5396    6.0136      3902   
+            MED:(med_phases_history_write_comp_aux)                                     5400   5400   70080    0.0387      0.0222      1737    0.1096      3902   
+            MED:(med_phases_history_write_inst_comp)                                    5400   5400   70080    0.0366      0.0254      5087    0.0890      3957   
+            MED:(med_phases_history_write_comp_avg)                                     5400   5400   70080    0.0310      0.0193      3539    0.0874      3902   
+        [MED] med_phases_post_atm                                                       5400   5400   70080    929.6435    890.0272    4625    1241.1866   2305   
+          MED:(med_phases_post_atm)                                                     5400   5400   70080    920.1892    880.9269    4625    1232.0331   2305   
+            MED:(med_phases_history_write_comp_aux)                                     5400   5400   70080    808.0289    799.8956    135     1117.1326   4225   
+            MED:(med_phases_post_atm) map_atm2ice                                       5400   5400   70080    41.1518     9.8125      2146    92.4613     3304   
+              MED: (med_map_mod:med_map_field_packed)                                   5400   5400   70080    41.0804     9.7547      2146    92.3945     3304   
+                MED: (med_map_mod:med_map_field_packed) map                             5400   5400   140160   20.0991     0.4989      2135    64.6815     3304   
+                MED: (med_map_mod:med_map_uv_cart3d)                                    5400   5400   70080    13.1964     2.1147      2146    54.7113     3977   
+                MED: (med_map_mod:med_map_field_packed) copy to dest                    5400   5400   140160   1.2375      0.9339      2146    1.5401      3802   
+                MED: (med_map_mod:med_map_field_packed) copy from src                   5400   5400   140160   0.8428      0.7010      2128    1.2608      3517   
+            MED:(med_phases_post_atm) map_atm2ocn                                       5400   5400   70080    30.7731     10.8660     3193    64.1659     1478   
+              MED: (med_map_mod:med_map_field_packed)                                   5400   5400   70080    30.6328     10.7441     3193    64.0267     1478   
+                MED: (med_map_mod:med_map_field_packed) map                             5400   5400   140160   20.0875     0.7885      3306    53.1073     1478   
+                MED: (med_map_mod:med_map_field_packed) copy from src                   5400   5400   140160   1.5485      1.3088      3011    1.9469      4656   
+                MED: (med_map_mod:med_map_field_packed) copy to dest                    5400   5400   140160   1.1029      0.9035      2128    1.3734      2350   
+            MED:(med_phases_post_atm) map_atm2lnd                                       5400   5400   70080    28.3521     6.0124      3635    112.6278    5394   
+              MED: (med_map_mod:med_map_field_packed)                                   5400   5400   70080    28.2805     5.9492      3635    112.5680    5394   
+                MED: (med_map_mod:med_map_field_packed) map                             5400   5400   70080    22.9083     0.9037      3635    107.5909    5394   
+                MED: (med_map_mod:med_map_field_packed) copy to dest                    5400   5400   70080    1.0334      0.7786      5345    1.3590      992    
+                MED: (med_map_mod:med_map_field_packed) copy from src                   5400   5400   70080    0.7837      0.6142      2115    1.2926      1051   
+            MED:(med_phases_post_atm) map_atm2wav                                       5400   5400   70080    10.8094     3.7764      2052    67.7617     4865   
+              MED: (med_map_mod:med_map_field_packed)                                   5400   5400   70080    10.7522     3.7254      2052    67.7116     4865   
+                MED: (med_map_mod:med_map_field_packed) map                             5400   5400   70080    7.0581      0.2272      2172    64.1836     4865   
+                MED: (med_map_mod:med_map_field_packed) copy to dest                    5400   5400   70080    0.2118      0.1708      4625    0.2777      2287   
+                MED: (med_map_mod:med_map_field_packed) copy from src                   5400   5400   70080    0.1646      0.1301      3045    0.2179      4276   
+            MED:(med_phases_history_write_inst_comp)                                    5400   5400   70080    0.0447      0.0303      4576    0.0953      4462   
+            MED:(med_phases_history_write_comp_avg)                                     5400   5400   70080    0.0397      0.0241      3560    0.1160      259    
+        [MED] med_phases_post_rof                                                       5400   5400   11680    560.8153    554.4479    2465    791.3615    1      
+          MED:(med_phases_post_rof)                                                     5400   5400   11680    559.2391    552.9533    2465    789.7954    1      
+            MED:(med_phases_post_rof) map_rof2ocn                                       5400   5400   11680    342.3259    4.8627      178     393.8712    12     
+              MED: (med_map_mod:med_map_field_packed)                                   5400   5400   11680    342.3133    4.8532      178     393.8571    12     
+                MED: (med_map_mod:med_map_field_packed) map                             5400   5400   35040    340.9144    3.5393      5143    392.5308    12     
+                MED: (med_map_mod:med_map_field_packed) copy to dest                    5400   5400   35040    0.1039      0.0633      3107    0.4256      934    
+                MED: (med_map_mod:med_map_field_packed) copy from src                   5400   5400   35040    0.0838      0.0604      1506    0.2288      934    
+            MED:(med_phases_history_write_comp_aux)                                     5400   5400   11680    181.0666    123.5174    12      726.1954    3969   
+            MED:(med_phases_post_rof) map_rof2lnd                                       5400   5400   11680    13.9825     9.2415      2889    22.5289     5125   
+              MED: (med_map_mod:med_map_field_packed)                                   5400   5400   11680    13.9653     9.2296      2889    22.5151     5125   
+                MED: (med_map_mod:med_map_field_packed) map                             5400   5400   11680    13.3107     8.6075      2889    21.8959     5125   
+                MED: (med_map_mod:med_map_field_packed) copy from src                   5400   5400   11680    0.0552      0.0427      3605    0.0808      384    
+                MED: (med_map_mod:med_map_field_packed) copy to dest                    5400   5400   11680    0.0365      0.0273      3234    0.0558      4018   
+            MED:(med_phases_post_rof_mod: med_phases_post_rof_remove_negative_runoff)   5400   5400   23360    10.3472     8.6094      2650    34.9856     279    
+            MED:(med_phases_post_rof) map_rof2ice                                       5400   5400   11680    0.1829      0.0817      5184    0.8396      837    
+              MED: (med_map_mod:med_map_field_packed)                                   5400   5400   11680    0.1723      0.0733      5184    0.8240      837    
+            MED:(med_phases_history_write_inst_comp)                                    5400   5400   11680    0.0074      0.0047      1876    0.0210      740    
+            MED:(med_phases_history_write_comp_avg)                                     5400   5400   11680    0.0057      0.0034      4371    0.0211      423    
+        [MED] med_phases_post_ice                                                       5400   5400   70080    449.1649    48.4685     3725    1242.5037   5318   
+          MED:(med_phases_post_ice)                                                     5400   5400   70080    441.3136    39.7814     3725    1234.6235   5318   
+            MED: (med_fraction_set)                                                     5400   5400   70080    412.6111    5.5050      3018    1214.6118   5318   
+              MED: (med_fraction_set) fbfrac(compocn)                                   5400   5400   70080    387.6369    3.0921      3122    1170.5253   5319   
+              MED: (med_fraction_set) fbfrac(compatm)                                   5400   5400   70080    24.3172     0.4833      2989    538.0259    2816   
+            MED:(med_phases_post_ice) map_ice2ocn                                       5400   5400   70080    20.4197     8.3505      2272    316.7300    3012   
+              MED: (med_map_mod:med_map_field_packed)                                   5400   5400   70080    20.3386     8.2646      2272    316.6503    3012   
+                MED: (med_map_mod:med_map_field_packed) map                             5400   5400   70080    13.2846     1.5837      2272    310.7916    3012   
+                MED: (med_map_mod:med_map_field_packed) copy to dest                    5400   5400   70080    1.1681      0.8400      3264    1.5097      4023   
+                MED: (med_map_mod:med_map_field_packed) copy from src                   5400   5400   70080    1.0565      0.7288      110     1.5640      4029   
+            MED:(med_phases_post_ice) map_ice2wav                                       5400   5400   70080    7.4532      4.1397      2062    44.9078     3266   
+              MED: (med_map_mod:med_map_field_packed)                                   5400   5400   70080    7.3819      4.0856      2062    44.8511     3266   
+                MED: (med_map_mod:med_map_field_packed) map                             5400   5400   70080    3.0390      0.2509      2162    40.9053     3266   
+                MED: (med_map_mod:med_map_field_packed) copy from src                   5400   5400   70080    0.2669      0.1902      3270    0.3357      4177   
+                MED: (med_map_mod:med_map_field_packed) copy to dest                    5400   5400   70080    0.2153      0.1684      1712    0.2774      2625   
+            MED:(med_phases_history_write_inst_comp)                                    5400   5400   70080    0.0389      0.0256      3055    0.0571      2220   
+            MED:(med_phases_history_write_comp_aux)                                     5400   5400   70080    0.0375      0.0248      2158    0.0542      3902   
+            MED:(med_phases_history_write_comp_avg)                                     5400   5400   70080    0.0299      0.0198      5298    0.0419      3902   
+        [MED-TO-WAV] RunPhase1                                                          5504   5504   70080    434.1783    6.6691      5387    22678.8516  5455   
+        [LND] RunPhase1                                                                 2624   2624   70080    908.4464    648.6324    386     1258.0964   184    
+          ctsm_run                                                                      2624   2624   70080    773.1312    516.8840    386     1132.0665   184    
+            ecosysdyn                                                                   2624   2624   70080    234.7610    97.1117     386     418.3435    896    
+              CNZero                                                                    2624   2624   70080    62.2913     12.5183     386     158.6325    900    
+                CNZero-soilbgc-cflux                                                    2624   2624   70080    24.9218     4.9734      386     99.3885     183    
+                CNZero-vegbgc-cflux                                                     2624   2624   70080    21.2910     4.1932      386     48.2121     908    
+                CNZero-soilbgc-nflux                                                    2624   2624   70080    10.1170     1.9680      386     24.6176     904    
+                CNZero-vegbgc-nflux                                                     2624   2624   70080    5.6289      1.1849      386     12.7491     910    
+              SoilBiogeochem                                                            2624   2624   70080    29.7396     9.4990      386     54.6753     683    
+                DecompRate                                                              2624   2624   70080    13.2691     2.9838      123     24.9827     679    
+                SoilBiogeochemPotential                                                 2624   2624   70080    5.5816      1.9018      386     13.4151     177    
+              SoilBiogeochemLittVertTransp                                              2624   2624   70080    28.4743     13.4045     1639    49.3416     896    
+              CNDecompAlloc                                                             2624   2624   70080    28.0575     12.8252     386     45.7048     672    
+                soilbiogeochemcompetition                                               2624   2624   70080    18.6282     8.3222      386     30.0770     683    
+                CNPhenology_phase1                                                      2624   2624   70080    6.2909      2.4968      386     11.0712     672    
+                calc_plant_nutrient_competition                                         2624   2624   70080    0.9520      0.6023      2426    2.3389      775    
+                cnalloc                                                                 2624   2624   70080    0.9335      0.4198      386     2.0620      907    
+                calc_plant_nutrient_demand                                              2624   2624   70080    0.5487      0.3011      321     1.2081      775    
+                CNFUNInit                                                               2624   2624   70080    0.1933      0.1541      2270    0.3196      2311   
+              CNUpdate1                                                                 2624   2624   70080    22.5960     10.2233     386     53.8081     186    
+              CNUpdate2                                                                 2624   2624   70080    17.2432     10.1931     386     27.9131     896    
+              CNUpdate3                                                                 2624   2624   70080    11.0278     6.2506      386     20.2689     896    
+              CNGapMortality                                                            2624   2624   70080    8.3392      4.5745      386     13.0159     896    
+              CNFire                                                                    2624   2624   70080    6.9234      4.6028      2422    11.4181     896    
+              SoilBiogeochemDecomp                                                      2624   2624   70080    4.1421      1.8406      386     9.6128      683    
+              CNPrecisionControl                                                        2624   2624   280320   3.8487      2.2169      386     5.9425      733    
+              CNPhenology                                                               2624   2624   70080    3.6694      1.8509      386     6.4327      683    
+              SoilBiogeochemStateUpdate1                                                2624   2624   70080    2.1505      1.1722      388     4.4366      1104   
+              CNMResp                                                                   2624   2624   70080    1.4497      0.6114      386     3.2721      1257   
+              CNWoodProducts                                                            2624   2624   70080    1.3090      0.9519      2226    2.3455      593    
+              CNFLivFixation                                                            2624   2624   70080    0.7335      0.4512      1639    1.1410      903    
+              CNGResp                                                                   2624   2624   70080    0.2719      0.1544      379     0.7213      870    
+              CNUpdate0                                                                 2624   2624   70080    0.0725      0.0336      508     0.2283      683    
+              CNDeposition                                                              2624   2624   70080    0.0681      0.0333      2255    0.1280      750    
+            bgp_fluxes                                                                  2624   2624   70080    93.0695     46.3426     2421    150.0255    638    
+              canflux                                                                   2624   2624   70080    90.0476     43.3169     2415    147.2722    638    
+                can_iter                                                                2624   2624   70080    82.3218     38.3292     2421    137.1578    638    
+                LUNA                                                                    2624   2624   1460     0.0412      0.0198      1997    0.0695      1051   
+              bgflux                                                                    2624   2624   70080    1.8391      0.9874      1301    3.3303      2002   
+              uflux                                                                     2624   2624   70080    0.4793      0.1676      2435    2.1834      900    
+              bgplake                                                                   2624   2624   70080    0.4254      0.0651      592     1.2304      1096   
+            bgc_interp                                                                  2624   2624   70080    83.9158     76.4761     191     87.8837     330    
+              lnfmdyn_strd_adv_total                                                    2624   2624   70080    82.2046     74.6974     184     86.1114     330    
+                lnfmdyn_strd_adv_readLBUB                                               2624   2624   70080    81.2794     73.7349     184     85.1961     324    
+                  lnfmdyn_readLBUB_UB_readpio                                           2624   2624   17520    80.7657     73.2463     184     84.6227     324    
+                  lnfmdyn_readLBUB_fbound                                               2624   2624   17520    0.1266      0.0936      1833    0.1949      55     
+                  lnfmdyn_readLBUB_setup                                                2624   2624   70080    0.0219      0.0128      1230    0.0312      2156   
+                  lnfmdyn_readLBUB_filemgt                                              2624   2624   70080    0.0129      0.0102      2538    0.3130      0      
+                lnfmdyn_strd_adv_tint                                                   2624   2624   70080    0.7457      0.6591      938     0.9733      1402   
+              hdmdyn_strd_adv_total                                                     2624   2624   70080    1.2293      1.0826      2112    1.5376      688    
+                hdmdyn_strd_adv_tint                                                    2624   2624   70080    0.8677      0.7543      123     1.1042      1262   
+                hdmdyn_strd_adv_readLBUB                                                2624   2624   70080    0.1647      0.1300      335     0.2316      2621   
+                  hdmdyn_readLBUB_setup                                                 2624   2624   70080    0.0231      0.0140      296     0.0356      2621   
+                  hdmdyn_readLBUB_filemgt                                               2624   2624   70080    0.0124      0.0097      1352    0.0208      1077   
+            clm_drv_io                                                                  2624   2624   70080    58.4181     58.2030     184     58.6895     386    
+              clm_drv_io_htapes                                                         2624   2624   70080    55.4120     55.1925     905     55.6918     386    
+                hist_htapes_wrapup_define                                               2624   2624   96       11.9463     11.6008     184     12.3313     2247   
+                hist_htapes_wrapup_write                                                2624   2624   96       8.7676      8.7648      0       8.7677      1697   
+                hist_htapes_wrapup_tconst                                               2624   2624   96       0.8795      0.6446      2433    1.0031      0      
+              clm_drv_io_wrest                                                          2624   2624   1        2.9458      2.9437      533     2.9475      0      
+            hbuf                                                                        2624   2624   70080    49.3791     41.0716     388     63.6648     192    
+            bgc                                                                         2624   2624   70080    35.4653     12.8224     386     63.0125     662    
+            ch4                                                                         2624   2624   70080    28.3919     15.1545     386     47.0219     662    
+            interpMonthlyVeg                                                            2624   2624   70080    27.2541     27.2193     866     27.4560     166    
+              readMonthlyVeg                                                            2624   2624   48       27.0765     27.0729     2331    27.0774     0      
+            EcosysDynPostDrainage                                                       2624   2624   70080    26.4904     15.9965     388     48.4619     183    
+              CNsum                                                                     2624   2624   140160   23.0743     13.9106     388     43.4829     183    
+                CNvegCflux_summary                                                      2624   2624   70080    7.5449      5.4321      2246    12.5494     676    
+              SoilBiogeochemPrecisionControl                                            2624   2624   70080    0.8432      0.3480      1639    1.5887      679    
+              NUpdate3                                                                  2624   2624   70080    0.8172      0.4617      388     1.5774      685    
+              CNPrecisionControl                                                        2624   2624   70080    0.7521      0.3630      386     1.0599      676    
+              SoilBiogeochemNLeaching                                                   2624   2624   70080    0.4747      0.2656      124     0.7968      183    
+            hydro_without_drainage                                                      2624   2624   70080    20.3011     8.7367      1026    61.6379     1183   
+            soiltemperature                                                             2624   2624   70080    16.4157     7.6883      1640    37.2765     192    
+              SoilTempBandDiag                                                          2624   2624   70080    6.1330      2.9805      1640    13.1954     192    
+              SoilThermProp                                                             2624   2624   70080    3.7041      1.6028      1639    7.1351      447    
+              PhaseChange                                                               2624   2624   70080    1.5010      0.6757      1639    3.8086      192    
+              PhaseChangeH2osfc                                                         2624   2624   70080    0.0895      0.0485      1098    0.2177      1920   
+            dyn_subgrid                                                                 2624   2624   70080    15.5344     11.5848     387     23.0426     191    
+              dyn_cnbal_patch                                                           2624   2624   70080    5.7213      4.1585      386     8.3560      688    
+              dyn_cnbal_col                                                             2624   2624   70080    2.8305      1.8583      1639    4.7736      191    
+              CNUpdateDynPatch                                                          2624   2624   70080    1.4214      0.6907      126     2.4790      910    
+              SoilBiogeochemPrecisionControl                                            2624   2624   70080    0.8439      0.3693      1639    1.8740      688    
+            begcnbal_grc                                                                2624   2624   70080    13.2484     8.1805      1639    24.1786     184    
+              CNsum                                                                     2624   2624   70080    10.5468     5.7828      1639    20.6685     184    
+            surfalb                                                                     2624   2624   35040    10.8368     1.9596      1231    57.2488     2193   
+            accum                                                                       2624   2624   70080    7.2428      5.3416      2233    10.2768     732    
+            begcnbal_col                                                                2624   2624   70080    5.5148      2.6214      1639    10.9185     688    
+              CNsum                                                                     2624   2624   70080    5.2111      2.4493      1639    10.3247     688    
+            cnbalchk                                                                    2624   2624   70080    3.8403      3.5421      1636    4.7037      179    
+            cninit                                                                      2624   2624   70080    3.8311      1.9763      272     6.8469      191    
+            depvel                                                                      2624   2624   70080    3.7629      2.3648      387     6.3602      934    
+            bgp1                                                                        2624   2624   70080    3.3677      2.1139      386     5.3232      191    
+            decomp_vert                                                                 2624   2624   70080    3.2403      2.1844      327     4.8412      677    
+            CTSMForce2DStreamBase_strd_adv_total                                        2624   2624   140160   2.9124      2.6111      1327    3.3526      761    
+              CTSMForce2DStreamBase_strd_adv_tint                                       2624   2624   140160   2.1537      1.8924      1009    2.4864      761    
+              CTSMForce2DStreamBase_strd_adv_readLBUB                                   2624   2624   140160   0.3140      0.2656      1339    0.4141      272    
+                CTSMForce2DStreamBase_readLBUB_setup                                    2624   2624   140160   0.0495      0.0408      2498    0.0685      1503   
+                CTSMForce2DStreamBase_readLBUB_filemgt                                  2624   2624   140160   0.0251      0.0212      2378    0.0333      292    
+            surfrad                                                                     2624   2624   70080    2.8650      2.0170      386     4.2950      191    
+            hdmdyn_strd_adv_total                                                       2624   2624   70080    2.6991      2.3236      65      3.4238      2159   
+              hdmdyn_strd_adv_tint                                                      2624   2624   70080    2.4379      2.0908      65      3.1394      1031   
+              hdmdyn_strd_adv_readLBUB                                                  2624   2624   70080    0.1217      0.0962      2551    0.1645      640    
+                hdmdyn_readLBUB_setup                                                   2624   2624   70080    0.0223      0.0167      272     0.0349      1503   
+                hdmdyn_readLBUB_filemgt                                                 2624   2624   70080    0.0120      0.0091      1871    0.0199      1950   
+            lnd2atm                                                                     2624   2624   70080    1.9968      1.3857      2242    3.0739      732    
+            hydro2_drainage                                                             2624   2624   70080    1.9848      1.0049      388     4.4890      191    
+            hydro1                                                                      2624   2624   70080    1.8278      1.3247      1636    2.5097      479    
+            begwbal                                                                     2624   2624   140160   1.5909      0.9571      1636    2.7621      178    
+            lakeTemp                                                                    2624   2624   70080    1.5758      0.4123      1640    5.9498      1920   
+            bgp2                                                                        2624   2624   70080    1.5186      0.8650      235     3.1496      896    
+              bgp2_loop_3                                                               2624   2624   70080    0.5946      0.3203      386     1.2385      677    
+              bgp2_loop_2                                                               2624   2624   70080    0.2037      0.1003      239     0.5508      688    
+              bgp2_loop_1                                                               2624   2624   70080    0.1982      0.0996      235     0.5083      564    
+              bgp2_loop_4                                                               2624   2624   70080    0.1754      0.0868      1098    0.3658      192    
+            hylake                                                                      2624   2624   70080    1.2951      0.5903      1640    2.9455      752    
+            drvinit                                                                     2624   2624   70080    1.1945      0.8068      1636    1.8225      178    
+            balchk                                                                      2624   2624   70080    0.8475      0.5197      388     1.5148      183    
+            snow_init                                                                   2624   2624   70080    0.4753      0.0527      1103    2.0229      2197   
+            patch2col                                                                   2624   2624   70080    0.3823      0.1482      235     0.9440      192    
+            lnd2glc                                                                     2624   2624   70080    0.1462      0.0774      1103    0.3140      186    
+            urbalb                                                                      746    746    35040    0.2872      0.2029      217     0.4875      732    
+            endTSdynveg                                                                 2624   2624   70080    0.0231      0.0161      2557    0.0380      731    
+            cropcaldyn_strd_adv_total                                                   2624   2624   16       0.0041      0.0037      1665    0.0048      2575   
+              cropcaldyn_strd_adv_tint                                                  2624   2624   16       0.0040      0.0036      1665    0.0047      2575   
+              cropcaldyn_strd_adv_readLBUB                                              2624   2624   16       0.0000      0.0000      976     0.0001      1175   
+                cropcaldyn_readLBUB_setup                                               2624   2624   16       0.0000      0.0000      1665    0.0000      2263   
+                cropcaldyn_readLBUB_filemgt                                             2624   2624   16       0.0000      0.0000      1442    0.0000      143    
+        [ROF-TO-MED] RunPhase1                                                          5400   5400   11680    354.0101    1.9577      0       671.4820    5376   
+        [ROF] RunPhase1                                                                 2624   2624   11680    637.4865    586.7874    2353    663.6326    2521   
+          mosartr_tot                                                                   2624   2624   11680    634.7172    584.1370    2353    660.8587    2521   
+            mosartr_subcycling                                                          2624   2624   11680    404.3552    8.0167      2465    648.3953    2195   
+              mosartr_euler                                                             2624   2624   11680    404.2648    7.9228      2465    648.3062    2195   
+                mosartr_SMeroutUp                                                       2624   2624   175200   399.1529    3.1670      2465    643.2567    2195   
+                mosartr_chanroute                                                       2624   2624   175200   2.9475      2.2893      2043    3.7826      2468   
+                mosartr_subnetwork                                                      2624   2624   175200   1.5236      1.2289      139     1.9754      490    
+                mosartr_hillslope                                                       2624   2624   35040    0.1161      0.0890      334     0.2253      416    
+            mosartr_SMdirect                                                            2624   2624   11680    219.9282    0.9245      2621    631.3547    2465   
+            mosartr_htapes                                                              2624   2624   11680    9.6207      9.4793      64      9.8393      444    
+            mosartr_hbuf                                                                2624   2624   11680    0.2314      0.1261      832     0.3941      2372   
+            mosartr_budgetcheck                                                         2624   2624   1460     0.1824      0.0160      1775    8.9493      448    
+            mosartr_rest                                                                2624   2624   1        0.1600      0.1582      769     0.1614      0      
+            mosartr_budgetset                                                           2624   2624   1460     0.0547      0.0072      1936    0.2206      368    
+            mosartr_flood                                                               2624   2624   11680    0.0179      0.0111      1827    0.0370      2597   
+            mosartr_irrig                                                               2624   2624   11680    0.0157      0.0109      2192    0.0234      2069   
+          lc_rof_export                                                                 2624   2624   11680    0.3480      0.2324      2536    0.4643      367    
+          lc_mosart_import                                                              2624   2624   11680    0.2348      0.1864      2547    0.2924      350    
+        [MED] med_phases_aofluxes_run                                                   5400   5400   70080    307.1040    11.7972     3196    369.9419    143    
+          MED: (med_phases_aofluxes_run)                                                5400   5400   70080    299.4247    5.2512      3196    362.3917    143    
+            MED:(med_aofluxes_update)                                                   5400   5400   70080    299.2241    5.1044      2547    362.1872    143    
+          MED:(med_aofluxes_init)                                                       5400   5400   1        0.9511      0.9486      513     0.9525      5097   
+        [MED] med_phases_post_wav                                                       5400   5400   70080    270.5522    82.0158     36      420.3088    2613   
+          MED:(med_phases_post_wav)                                                     5400   5400   70080    263.3797    74.8682     36      413.0017    2613   
+            MED: (med_map_mod:med_map_field_packed)                                     5400   5400   210240   254.4075    57.6533     4865    404.8195    2613   
+              MED: (med_map_mod:med_map_field_packed) map                               5400   5400   140160   243.9436    47.5575     1       394.3689    2613   
+              MED: (med_map_mod:med_map_field_packed) copy to dest                      5400   5400   140160   0.5260      0.4284      73      0.6695      5365   
+              MED: (med_map_mod:med_map_field_packed) copy from src                     5400   5400   140160   0.5236      0.4458      3329    0.6217      4085   
+            MED:(med_phases_history_write_comp_aux)                                     5400   5400   70080    8.3468      7.2879      2563    24.2386     1      
+            MED:(med_phases_history_write_inst_comp)                                    5400   5400   70080    0.0338      0.0248      3450    0.0564      1085   
+            MED:(med_phases_history_write_comp_avg)                                     5400   5400   70080    0.0291      0.0209      3519    0.0413      5236   
+        [MED] med_phases_prep_ocn_accum                                                 5400   5400   70080    171.7501    140.8019    1416    506.1772    5286   
+          MED:(med_phases_prep_ocn_accum)                                               5400   5400   70080    165.2664    133.9374    1416    500.2964    5286   
+            MED: (module_med_merge_mod: med_merge_auto)                                 5400   5400   70080    21.6287     19.2610     72      26.9517     880    
+            MED:(med_phases_prep_ocn_custom)                                            5400   5400   70080    17.0354     16.0772     5387    19.8186     1128   
+        [LND-TO-MED] RunPhase1                                                          5400   5400   70080    141.1310    21.2317     0       524.4157    402    
+        [MED] med_phases_prep_atm                                                       5400   5400   70080    124.9734    77.0803     2163    150.8670    1835   
+          MED:(med_phases_prep_atm)                                                     5400   5400   70080    117.5548    70.5983     2163    142.3142    1835   
+            MED: (med_map_mod:med_map_field_packed)                                     5400   5400   210240   33.3236     14.7489     96      56.0540     1835   
+              MED: (med_map_mod:med_map_field_packed) map                               5400   5400   210240   21.1520     3.6027      2163    43.6586     1835   
+                MED: (med_map_mod:med_map_field_normalized)                             5400   5400   210240   20.6124     3.1087      2163    43.0276     1835   
+              MED: (med_map_mod:med_map_field_packed) copy from src                     5400   5400   210240   1.3590      1.1355      216     1.6943      3742   
+              MED: (med_map_mod:med_map_field_packed) copy to dest                      5400   5400   210240   1.1499      0.9362      2899    1.6528      3742   
+            MED: (module_med_merge_mod: med_merge_auto)                                 5400   5400   70080    15.5407     14.0148     89      17.9271     266    
+        [MED] med_phases_prep_rof                                                       5400   5400   11680    108.3445    90.4938     48      137.8221    3456   
+          MED:(med_phases_prep_rof_mod: med_phases_prep_rof)                            5400   5400   11680    107.1677    89.2007     48      136.5095    3456   
+            MED:(med_phases_prep_rof_mod: med_phases_prep_rof_irrig)                    5400   5400   11680    66.4971     60.6283     5123    68.6813     4390   
+              MED: (med_map_mod:med_map_field_normalized)                               5400   5400   23360    40.8383     33.2014     4396    49.2669     2889   
+            MED: (med_map_mod:med_map_field_packed)                                     5400   5400   11680    37.3642     17.5904     48      67.9510     4942   
+              MED: (med_map_mod:med_map_field_packed) map                               5400   5400   11680    36.8347     17.0151     48      67.4135     4942   
+                MED: (med_map_mod:med_map_field_normalized)                             5400   5400   11680    36.7795     16.9353     48      67.3637     4942   
+              MED: (med_map_mod:med_map_field_packed) copy to dest                      5400   5400   11680    0.0607      0.0447      3424    0.1353      5049   
+              MED: (med_map_mod:med_map_field_packed) copy from src                     5400   5400   11680    0.0380      0.0316      3282    0.0511      4574   
+            MED: (module_med_merge_mod: med_merge_auto)                                 5400   5400   11680    0.4435      0.3675      3305    0.8301      5125   
+        [MED] med_phases_prep_ocn_avg                                                   5400   5400   35040    94.1563     88.8706     5396    108.7616    1128   
+          MED:(med_phases_prep_ocn_avg)                                                 5400   5400   35040    91.0259     85.9350     5396    105.4974    1128   
+        [MED] med_phases_prep_lnd                                                       5400   5400   70080    62.4568     59.0735     5394    68.9118     1456   
+          MED:(med_phases_prep_lnd)                                                     5400   5400   70080    55.6439     52.2476     5394    62.3444     1456   
+            MED:(med_phases_prep_lnd) merge                                             5400   5400   70080    11.6206     10.8062     5393    13.2408     880    
+              MED: (module_med_merge_mod: med_merge_auto)                               5400   5400   70080    11.5312     10.7206     5393    13.1378     880    
+        [WAV] RunPhase1                                                                 104    104    70080    3184.6629   3079.1865   5455    3278.2874   5414   
+        [MED] med_phases_prep_ice                                                       5400   5400   70080    48.5853     45.8095     5394    52.7349     1128   
+          MED:(med_phases_prep_ice)                                                     5400   5400   70080    41.3070     38.8549     5394    45.2910     1128   
+            MED: (module_med_merge_mod: med_merge_auto)                                 5400   5400   70080    11.3404     10.4619     5392    12.4397     880    
+        [MED] med_phases_prep_wav_avg                                                   5400   5400   70080    41.8719     40.1020     5387    47.4951     1128   
+          MED:(med_phases_prep_wav_avg)                                                 5400   5400   70080    35.7819     34.1049     5394    41.2718     1128   
+        [MED-TO-ICE] RunPhase1                                                          5400   5400   70080    41.4550     14.8263     2562    173.0461    5394   
+        [MED] med_phases_post_ocn                                                       5400   5400   35040    40.9239     15.6330     255     95.2206     4880   
+          MED:(med_phases_post_ocn)                                                     5400   5400   35040    34.2675     9.1267      255     88.1201     4880   
+            MED:(med_phases_post_ocn) map_ocn2ice                                       5400   5400   35040    24.2358     6.6073      255     78.3448     209    
+              MED: (med_map_mod:med_map_field_packed)                                   5400   5400   35040    24.1566     6.4933      255     78.2344     209    
+                MED: (med_map_mod:med_map_field_packed) map                             5400   5400   35040    19.7192     2.1995      255     73.9210     209    
+                MED: (med_map_mod:med_map_field_packed) copy from src                   5400   5400   35040    0.7087      0.4062      5393    0.8260      4048   
+                MED: (med_map_mod:med_map_field_packed) copy to dest                    5400   5400   35040    0.3587      0.2322      5394    0.5335      2528   
+            MED:(med_phases_post_ocn) map_ocn2wav                                       5400   5400   35040    9.4846      1.7443      5392    73.1830     4935   
+              MED: (med_map_mod:med_map_field_packed)                                   5400   5400   35040    9.4464      1.7188      5392    73.1462     4935   
+                MED: (med_map_mod:med_map_field_packed) map                             5400   5400   35040    7.6800      0.1660      5396    71.4645     4935   
+                MED: (med_map_mod:med_map_field_packed) copy from src                   5400   5400   35040    0.1455      0.1081      529     0.2048      3566   
+                MED: (med_map_mod:med_map_field_packed) copy to dest                    5400   5400   35040    0.1422      0.1093      5392    0.1983      5048   
+            MED:(med_phases_history_write_comp_aux)                                     5400   5400   35040    0.0246      0.0152      2015    0.0382      4849   
+            MED:(med_phases_history_write_inst_comp)                                    5400   5400   35040    0.0231      0.0155      2381    0.0371      3549   
+            MED:(med_phases_history_write_comp_avg)                                     5400   5400   35040    0.0199      0.0107      2633    0.0307      3110   
+        [MED-TO-LND] RunPhase1                                                          5400   5400   70080    25.5040     15.5917     4587    130.7021    1      
+        [MED] med_phases_prep_wav_accum                                                 5400   5400   70080    24.5297     23.4632     5379    26.2603     1128   
+          MED:(med_phases_prep_wav_accum)                                               5400   5400   70080    18.1688     17.3704     5394    20.0091     1128   
+            MED: (module_med_merge_mod: med_merge_auto)                                 5400   5400   70080    3.8065      3.4902      48      4.0939      4085   
+        [ATM-TO-MED] RunPhase1                                                          5400   5400   70080    21.3384     16.4856     3633    23.5490     824    
+        [MED-TO-GLC] RunPhase1                                                          5504   5504   1460     18.2807     0.1238      3329    964.1290    5400   
+        [WAV-TO-MED] RunPhase1                                                          5504   5504   70080    16.4702     13.1949     4737    55.6402     5445   
+        [MED] med_phases_ocnalb_run                                                     5400   5400   70080    15.9859     10.3851     593     22.7047     5397   
+          MED:(med_phases_ocnalb_run)                                                   5400   5400   70080    9.0368      3.3213      593     16.0401     5397   
+        [MED-TO-ATM] RunPhase1                                                          5400   5400   70080    15.1295     12.4482     4965    17.1219     5048   
+        [GLC-TO-MED] RunPhase1                                                          5504   5504   1460     12.6767     0.6240      5402    16.8538     43     
+        [MED] med_phases_diag_ocn                                                       5400   5400   70080    8.0719      7.6047      3703    8.5612      1974   
+          MED:(med_phases_diag_ocn)                                                     5400   5400   70080    2.2371      2.0687      5395    2.6464      1271   
+        [MED] med_phases_diag_atm                                                       5400   5400   70080    7.5371      7.1111      5110    8.1737      1944   
+          MED:(med_phases_diag_atm)                                                     5400   5400   70080    1.4310      1.2855      1514    1.6013      263    
+        [MED] med_phases_diag_lnd                                                       5400   5400   70080    6.9937      6.3204      5058    8.6185      3902   
+          MED:(med_phases_diag_lnd)                                                     5400   5400   70080    1.3887      1.2191      3656    2.5004      3902   
+        [MED] med_phases_diag_ice_ice2med                                               5400   5400   70080    6.5276      5.9197      5061    8.3734      3902   
+          MED:(med_phases_diag_ice_ice2med)                                             5400   5400   70080    1.7310      1.5246      5045    3.3497      3902   
+        [MED] med_phases_diag_rof                                                       5400   5400   70080    6.1703      5.6394      5061    7.6992      3902   
+          MED:(med_phases_diag_rof)                                                     5400   5400   70080    1.2959      1.1514      2521    2.6155      3902   
+        [MED] med_phases_diag_ice_med2ice                                               5400   5400   70080    5.9745      5.6430      5313    6.3321      3367   
+          MED:(med_phases_diag_ice_med2ice)                                             5400   5400   70080    0.9560      0.8398      897     1.0858      2366   
+        [MED] med_phases_post_glc                                                       5400   5400   1460     5.8073      0.5239      2632    27.5178     425    
+          MED:(med_phases_post_glc)                                                     5400   5400   1460     5.6594      0.3774      5000    27.3641     425    
+            MED: (med_map_mod:med_map_field_packed)                                     5400   5400   1460     2.8615      0.1186      312     11.3851     2757   
+              MED: (med_map_mod:med_map_field_packed) map                               5400   5400   1460     2.7869      0.0493      312     11.3140     2757   
+                MED: (med_map_mod:med_map_field_normalized)                             5400   5400   1460     2.7809      0.0436      312     11.3085     2757   
+              MED: (med_map_mod:med_map_field_packed) copy from src                     5400   5400   1460     0.0062      0.0049      2913    0.0097      1946   
+              MED: (med_map_mod:med_map_field_packed) copy to dest                      5400   5400   1460     0.0025      0.0020      2913    0.0032      913    
+            MED:map_glc2lnd                                                             5400   5400   1460     2.4529      0.1300      5000    18.6894     4986   
+              MED: (med_map_mod:med_map_field_normalized)                               5400   5400   1460     1.1614      0.0292      5000    12.7343     4928   
+              MED:map_glc2lnd glc2lnd                                                   5400   5400   1460     0.4729      0.0537      5000    10.9189     833    
+                MED: (med_map_mod:med_map_field_packed)                                 5400   5400   1460     0.4715      0.0524      5000    10.9173     833    
+            MED:(med_phases_post_glc) glc2lnd                                           5400   5400   1460     0.3276      0.0722      5113    13.1345     5037   
+              MED: (med_map_mod:med_map_field_packed)                                   5400   5400   1460     0.3233      0.0704      5113    13.1328     5037   
+                MED: (med_map_mod:med_map_field_packed) map                             5400   5400   1460     0.2612      0.0112      5000    13.0721     5037   
+                MED: (med_map_mod:med_map_field_packed) copy from src                   5400   5400   1460     0.0047      0.0037      2913    0.0062      5030   
+                MED: (med_map_mod:med_map_field_packed) copy to dest                    5400   5400   1460     0.0030      0.0025      321     0.0047      4154   
+            MED:(med_phases_history_write_inst_comp)                                    5400   5400   1460     0.0007      0.0006      5133    0.0011      1152   
+            MED:(med_phases_history_write_comp_aux)                                     5400   5400   1460     0.0007      0.0005      209     0.0011      4155   
+            MED:(med_phases_history_write_comp_avg)                                     5400   5400   1460     0.0006      0.0004      186     0.0009      39     
+        [MED] med_phases_diag_accum                                                     5400   5400   70080    5.7141      5.2668      5313    6.2715      647    
+          MED:(med_diag_accum)                                                          5400   5400   70080    0.2065      0.1614      369     0.2756      5363   
+        [MED] med_phases_diag_print                                                     5400   5400   70080    5.3634      4.7701      5398    5.6696      1420   
+          MED:(med_diag_sum_main)                                                       5400   5400   48       0.4358      0.0018      5385    0.4611      3      
+          MED:(med_diag_print_summary)                                                  1      1      56       0.0211      0.0211      0       0.0211      0      
+        [MED] med_phases_diag_glc                                                       5400   5400   70080    4.9835      4.5420      5061    5.4571      3398   
+          MED:(med_phases_diag_glc)                                                     5400   5400   70080    0.2786      0.2311      1984    0.5594      3902   
+        [MED-TO-ROF] RunPhase1                                                          5400   5400   11680    4.1533      1.1999      2755    16.2537     2465   
+        [MED] med_phases_restart_write                                                  5400   5400   1460     1.0852      1.0630      3670    1.1363      4229   
+          MED:(med_phases_restart_write)                                                5400   5400   1460     0.9773      0.9623      833     0.9852      4229   
+        [MED] med_phases_prep_glc                                                       5400   5400   1460     0.9743      0.9336      3074    1.0612      384    
+          MED: (med_phases_prep_glc)                                                    5400   5400   1460     0.7854      0.7715      4993    0.8031      992    
+            MED: (med_map_mod:med_map_field_normalized)                                 5400   5400   12       0.0576      0.0184      5143    0.0670      4385   
+            MED: (renormalize_smb)                                                      5400   5400   4        0.0536      0.0304      2044    0.0595      896    
+              MED: (med_map_mod:med_map_field_normalized)                               5400   5400   4        0.0011      0.0001      5000    0.0500      5036   
+        [MED] med_phases_history_write                                                  5400   5400   1460     0.1265      0.1176      3179    0.1815      5039   
+          MED:(med_phases_history_write)                                                5400   5400   1460     0.0013      0.0010      1874    0.0018      1981   
+        [MED] med_phases_profile                                                        5400   5400   1460     0.1156      0.1084      3670    0.3802      0      
+          MED:(med_phases_profile)                                                      5400   5400   1460     0.0157      0.0135      3670    0.2681      0      
+        [GLC] RunPhase1                                                                 104    104    1460     0.5640      0.5172      5498    0.6447      5400   
+          (glc_comp_nuopc):(ModelAdvance)                                               104    104    1460     0.2976      0.2780      5498    0.3870      5400   
+            DGLC_RUN                                                                    104    104    1460     0.2658      0.2486      5498    0.2820      5433   
+    [ensemble] Init 1                                                                   8064   8064   1        346.7406    346.6839    7084    346.7537    2581   
+      [ESM0001] IPDv02p3                                                                8064   8064   1        166.4055    165.9772    6231    166.6057    531    
+        [ATM] IPDv03p3                                                                  5400   5400   1        138.4448    128.4304    1988    147.9212    2625   
+          ndepdyn_strd_adv_total                                                        5400   5400   1        0.0928      0.0906      3840    0.0953      2866   
+            ndepdyn_strd_adv_readLBUB                                                   5400   5400   1        0.0919      0.0898      3287    0.0929      1339   
+              ndepdyn_readLBUB_fbound                                                   5400   5400   1        0.0770      0.0744      2720    0.0788      5025   
+              ndepdyn_readLBUB_LB_readpio                                               5400   5400   1        0.0056      0.0047      4365    0.0061      1342   
+              ndepdyn_readLBUB_UB_readpio                                               5400   5400   1        0.0019      0.0010      3741    0.0024      1141   
+              ndepdyn_readLBUB_setup                                                    5400   5400   1        0.0000      0.0000      4927    0.0000      3849   
+              ndepdyn_readLBUB_filemgt                                                  5400   5400   1        0.0000      0.0000      24      0.0000      0      
+            ndepdyn_strd_adv_tint                                                       5400   5400   1        0.0003      0.0000      2469    0.0026      3843   
+          get_decomp                                                                    5400   5400   184      0.0654      0.0592      472     0.0887      257    
+            newdecomp                                                                   5400   5400   10       0.0643      0.0576      472     0.0870      257    
+            get_filemap                                                                 5400   5400   10       0.0002      0.0001      430     0.0016      5252   
+          shr_reprosum_int                                                              5400   5400   5        0.0076      0.0037      3631    0.0127      1460   
+            repro_sum_allr_minmax                                                       5400   5400   5        0.0041      0.0007      3632    0.0093      5388   
+            repro_sum_finalsum                                                          5400   5400   5        0.0013      0.0000      5391    0.0020      867    
+            repro_sum_allr_i8                                                           5400   5400   5        0.0008      0.0002      5296    0.0020      5390   
+            repro_sum_loopa                                                             5400   5400   5        0.0000      0.0000      4332    0.0001      478    
+            repro_sum_loopb                                                             5400   5400   5        0.0000      0.0000      2982    0.0001      3160   
+          phys_grid_init                                                                5400   5400   1        0.0027      0.0000      2132    0.0063      4726   
+          parallelMin                                                                   5400   5400   1        0.0022      0.0000      643     0.0046      31     
+          gmean_arr                                                                     5400   5400   5        0.0016      0.0008      5160    0.0030      5394   
+            gmean_fixed_repro                                                           5400   5400   5        0.0016      0.0008      5160    0.0030      5394   
+              shr_reprosum_int                                                          5400   5400   5        0.0016      0.0008      5160    0.0030      5394   
+                repro_sum_allr_minmax                                                   5400   5400   5        0.0013      0.0004      1552    0.0027      5387   
+                repro_sum_allr_i8                                                       5400   5400   5        0.0003      0.0002      1       0.0005      1755   
+                repro_sum_finalsum                                                      5400   5400   5        0.0000      0.0000      1924    0.0000      453    
+                repro_sum_loopa                                                         5400   5400   5        0.0000      0.0000      2073    0.0000      1477   
+                repro_sum_loopb                                                         5400   5400   5        0.0000      0.0000      3747    0.0000      1      
+              shr_reprosum_INF_NaN_Chk                                                  5400   5400   5        0.0000      0.0000      2961    0.0001      1520   
+          h_zero                                                                        5400   5400   231      0.0002      0.0001      3906    0.0006      4912   
+          shr_reprosum_INF_NaN_Chk                                                      5400   5400   5        0.0001      0.0000      282     0.0012      3563   
+        [LND] IPDv01p3                                                                  2624   2624   1        21.2029     21.2003     1604    21.2052     245    
+          lc_lnd_init_realize                                                           2624   2624   1        21.2029     21.2003     1604    21.2052     245    
+            clm_init2                                                                   2624   2624   1        19.6386     19.6357     1361    19.6411     2168   
+              clm_init2_part3                                                           2624   2624   1        18.0956     18.0923     1824    18.0983     1931   
+                lnfmdyn_strd_adv_total                                                  2624   2624   1        1.9621      1.9616      0       1.9622      1      
+                  lnfmdyn_strd_adv_readLBUB                                             2624   2624   1        1.9621      1.9616      0       1.9622      1      
+                    lnfmdyn_readLBUB_fbound                                             2624   2624   1        1.9533      1.9527      0       1.9533      2623   
+                    lnfmdyn_readLBUB_LB_readpio                                         2624   2624   1        0.0043      0.0037      1409    0.0049      2093   
+                    lnfmdyn_readLBUB_UB_readpio                                         2624   2624   1        0.0015      0.0010      80      0.0016      2220   
+                    lnfmdyn_readLBUB_setup                                              2624   2624   1        0.0000      0.0000      1981    0.0000      1905   
+                    lnfmdyn_readLBUB_filemgt                                            2624   2624   1        0.0000      0.0000      160     0.0000      0      
+                  lnfmdyn_strd_adv_tint                                                 2624   2624   1        0.0000      0.0000      79      0.0000      790    
+                cropcaldyn_strd_adv_total                                               2624   2624   4        1.5376      1.5357      2483    1.5384      2085   
+                  cropcaldyn_strd_adv_readLBUB                                          2624   2624   4        1.5367      1.5348      2483    1.5375      1396   
+                    cropcaldyn_readLBUB_LB_readpio                                      2624   2624   4        1.0401      1.0386      129     1.0427      176    
+                    cropcaldyn_readLBUB_UB_readpio                                      2624   2624   4        0.3777      0.3756      2406    0.3799      467    
+                    cropcaldyn_readLBUB_fbound                                          2624   2624   4        0.0690      0.0667      77      0.0693      1729   
+                    cropcaldyn_readLBUB_setup                                           2624   2624   4        0.0000      0.0000      1749    0.0000      1669   
+                    cropcaldyn_readLBUB_filemgt                                         2624   2624   4        0.0000      0.0000      241     0.0002      0      
+                  cropcaldyn_strd_adv_tint                                              2624   2624   4        0.0008      0.0007      2397    0.0010      1688   
+                CTSMForce2DStreamBase_strd_adv_total                                    2624   2624   4        1.2727      1.2725      0       1.2729      2475   
+                  CTSMForce2DStreamBase_strd_adv_readLBUB                               2624   2624   4        1.2726      1.2724      0       1.2729      2475   
+                    CTSMForce2DStreamBase_readLBUB_fbound                               2624   2624   2        1.2528      1.2525      0       1.2528      1593   
+                    CTSMForce2DStreamBase_readLBUB_LB_readpio                           2624   2624   2        0.0042      0.0036      1153    0.0052      2478   
+                    CTSMForce2DStreamBase_readLBUB_UB_readpio                           2624   2624   2        0.0018      0.0010      2079    0.0020      1452   
+                    CTSMForce2DStreamBase_readLBUB_setup                                2624   2624   4        0.0000      0.0000      376     0.0000      2079   
+                    CTSMForce2DStreamBase_readLBUB_filemgt                              2624   2624   4        0.0000      0.0000      587     0.0000      0      
+                  CTSMForce2DStreamBase_strd_adv_tint                                   2624   2624   4        0.0000      0.0000      1460    0.0001      1792   
+                hdmdyn_strd_adv_total                                                   2624   2624   2        1.0839      1.0814      569     1.0863      1004   
+                  hdmdyn_strd_adv_readLBUB                                              2624   2624   2        1.0820      1.0805      596     1.0834      2623   
+                    hdmdyn_readLBUB_fbound                                              2624   2624   2        1.0216      1.0196      802     1.0235      1580   
+                    hdmdyn_readLBUB_LB_readpio                                          2624   2624   2        0.0143      0.0136      385     0.0155      130    
+                    hdmdyn_readLBUB_UB_readpio                                          2624   2624   2        0.0064      0.0059      1056    0.0072      297    
+                    hdmdyn_readLBUB_setup                                               2624   2624   2        0.0000      0.0000      2059    0.0003      986    
+                    hdmdyn_readLBUB_filemgt                                             2624   2624   2        0.0000      0.0000      963     0.0001      0      
+                  hdmdyn_strd_adv_tint                                                  2624   2624   2        0.0009      0.0000      1844    0.0024      577    
+                readMonthlyVeg                                                          2624   2624   1        0.1680      0.1680      0       0.1680      2049   
+                prigentrghn_strd_adv_total                                              2624   2624   1        0.0601      0.0592      0       0.0603      2622   
+                  prigentrghn_strd_adv_readLBUB                                         2624   2624   1        0.0600      0.0592      0       0.0603      2622   
+                    prigentrghn_readLBUB_LB_readpio                                     2624   2624   1        0.0369      0.0352      1921    0.0377      9      
+                    prigentrghn_readLBUB_fbound                                         2624   2624   1        0.0151      0.0142      0       0.0153      2623   
+                    prigentrghn_readLBUB_UB_readpio                                     2624   2624   1        0.0021      0.0020      1368    0.0022      1604   
+                    prigentrghn_readLBUB_setup                                          2624   2624   1        0.0000      0.0000      1849    0.0000      1224   
+                    prigentrghn_readLBUB_filemgt                                        2624   2624   1        0.0000      0.0000      381     0.0000      0      
+                  prigentrghn_strd_adv_tint                                             2624   2624   1        0.0000      0.0000      2041    0.0000      2197   
+                ch4_strd_adv_total                                                      2624   2624   1        0.0103      0.0100      0       0.0104      666    
+                  ch4_strd_adv_readLBUB                                                 2624   2624   1        0.0103      0.0100      0       0.0104      666    
+                    ch4_readLBUB_LB_readpio                                             2624   2624   1        0.0049      0.0047      897     0.0050      459    
+                    ch4_readLBUB_fbound                                                 2624   2624   1        0.0021      0.0018      0       0.0023      129    
+                    ch4_readLBUB_UB_readpio                                             2624   2624   1        0.0010      0.0009      459     0.0011      666    
+                    ch4_readLBUB_setup                                                  2624   2624   1        0.0000      0.0000      1544    0.0000      475    
+                    ch4_readLBUB_filemgt                                                2624   2624   1        0.0000      0.0000      1753    0.0000      0      
+                  ch4_strd_adv_tint                                                     2624   2624   1        0.0000      0.0000      563     0.0000      1922   
+                init_accflds                                                            2624   2624   1        0.0011      0.0001      1957    0.0030      55     
+              clm_init2_part1                                                           2624   2624   1        1.2390      1.2363      130     1.2416      964    
+              clm_init2_part2                                                           2624   2624   1        0.3039      0.3012      1833    0.3068      1543   
+                clm_decompInit_clumps                                                   2624   2624   1        0.0190      0.0181      2227    0.0204      1024   
+                clm_decompInit_glcp                                                     2624   2624   1        0.0083      0.0044      2061    0.0142      1167   
+            lc_lnd_set_decomp_and_domain_from_readmesh                                  2624   2624   1        0.9956      0.9936      407     0.9991      2508   
+              lnd_set_decomp_and_domain_from_readmesh: ESMF mesh                        2624   2624   1        0.9324      0.9324      1301    0.9325      1224   
+                lnd_set_lndmask_from_maskmesh                                           2624   2624   1        0.3138      0.3136      2049    0.3139      128    
+              lnd_set_decomp_and_domain_from_readmesh: final                            2624   2624   1        0.0603      0.0597      2498    0.0649      2508   
+                lnd_set_decomp_and_domain_from_readmesh: decomp_init                    2624   2624   1        0.0067      0.0048      2566    0.0072      2049   
+              lnd_set_decomp_and_domain_from_readmesh: setup                            2624   2624   1        0.0020      0.0004      954     0.0033      595    
+            clm_init1                                                                   2624   2624   1        0.5421      0.5391      46      0.5467      1323   
+        [OCN-TO-MED] IPDv05p6b                                                          7960   7960   1        1.3539      0.1323      2108    3.9309      6292   
+        [ICE] IPDv01p3                                                                  2776   2776   1        3.3304      3.3209      5395    3.3359      2768   
+          cice_init2                                                                    2776   2776   1        3.2435      3.2351      3541    3.2637      3433   
+        [MED-TO-GLC] IPDv05p6b                                                          5504   5504   1        1.6300      1.6054      129     2.9730      5405   
+        [MED-TO-WAV] IPDv05p6b                                                          5504   5504   1        1.5468      1.5466      5494    1.5469      1362   
+        [MED-TO-OCN] IPDv05p6b                                                          7960   7960   1        1.0164      0.6388      313     1.8665      5763   
+        [MED-TO-OCN] IPDv05p4                                                           7960   7960   1        0.7667      0.4126      2942    1.6740      5889   
+        [MED] IPDv03p4                                                                  5400   5400   1        0.9914      0.8487      96      0.9970      5119   
+        [OCN-TO-MED] IPDv05p5                                                           7960   7960   1        0.6249      0.2057      96      1.4081      6229   
+        [OCN-TO-MED] IPDv05p4                                                           7960   7960   1        0.5891      0.2087      96      1.2862      6229   
+        [MED-TO-OCN] IPDv05p5                                                           7960   7960   1        0.5846      0.3876      2212    0.9556      6019   
+        [ROF] IPDv01p3                                                                  2624   2624   1        1.6008      1.5966      480     1.6047      1910   
+          mosarti_mosart_init                                                           2624   2624   1        1.2805      1.2761      480     1.2846      1409   
+            mosarti_restart                                                             2624   2624   1        0.2479      0.2458      2048    0.2499      1421   
+            mosarti_histinit                                                            2624   2624   1        0.0009      0.0000      1709    0.0033      2190   
+            mosarti_budgetinit                                                          2624   2624   1        0.0002      0.0000      1831    0.0012      1961   
+          mosarti_decomp                                                                2624   2624   1        0.0351      0.0332      334     0.0364      2599   
+        [OCN-TO-MED] IPDv05p6a                                                          7960   7960   1        0.5051      0.1707      5393    1.0840      6980   
+        [MED-TO-OCN] IPDv05p6a                                                          7960   7960   1        0.4469      0.3605      905     0.6159      7480   
+        [MED-TO-ATM] IPDv05p4                                                           5400   5400   1        0.5994      0.5966      1506    0.7024      96     
+        [WAV-TO-MED] IPDv05p6b                                                          5504   5504   1        0.4014      0.4011      1954    0.4014      1453   
+        [OCN] IPDv03p3                                                                  2560   2560   1        0.7765      0.7734      6231    0.7778      5771   
+        [WAV-TO-MED] IPDv05p5                                                           5504   5504   1        0.3469      0.3419      5478    0.4908      96     
+        [WAV-TO-MED] IPDv05p6a                                                          5504   5504   1        0.3465      0.3109      664     0.3714      3282   
+        [MED-TO-GLC] IPDv05p6a                                                          5504   5504   1        0.3145      0.2993      3806    0.9490      5453   
+        [MED-TO-WAV] IPDv05p5                                                           5504   5504   1        0.2957      0.2952      5469    0.3025      96     
+        [MED-TO-WAV] IPDv05p6a                                                          5504   5504   1        0.2915      0.2907      5427    0.2922      96     
+        [WAV-TO-MED] IPDv05p4                                                           5504   5504   1        0.2730      0.2674      5119    0.4155      96     
+        [MED-TO-LND] IPDv05p4                                                           5400   5400   1        0.2551      0.2287      5320    0.2635      880    
+        [MED-TO-GLC] IPDv05p5                                                           5504   5504   1        0.2399      0.2135      96      1.3877      5476   
+        [MED-TO-LND] IPDv05p6b                                                          5400   5400   1        0.2356      0.2347      605     0.2359      3473   
+        [GLC-TO-MED] IPDv05p6a                                                          5504   5504   1        0.2308      0.1650      643     0.7256      5474   
+        [ICE-TO-MED] IPDv05p4                                                           5400   5400   1        0.2336      0.2301      4909    0.2374      96     
+        [MED-TO-ICE] IPDv05p4                                                           5400   5400   1        0.2325      0.2080      96      0.2352      2814   
+        [MED-TO-ROF] IPDv05p5                                                           5400   5400   1        0.2292      0.0962      96      0.2341      2937   
+        [MED-TO-ATM] IPDv05p6b                                                          5400   5400   1        0.2279      0.1993      96      0.2890      3337   
+        [GLC-TO-MED] IPDv05p5                                                           5504   5504   1        0.2227      0.2034      96      0.9662      5469   
+        [ICE-TO-MED] IPDv05p6b                                                          5400   5400   1        0.2233      0.2233      3973    0.2233      5356   
+        [MED-TO-LND] IPDv05p5                                                           5400   5400   1        0.2205      0.2024      1296    0.2508      4455   
+        [LND-TO-MED] IPDv05p6b                                                          5400   5400   1        0.2152      0.2152      3718    0.2152      3846   
+        [MED-TO-ROF] IPDv05p4                                                           5400   5400   1        0.2111      0.0648      96      0.2172      2942   
+        [MED-TO-ICE] IPDv05p5                                                           5400   5400   1        0.2088      0.1779      96      0.2367      2212   
+        [ICE-TO-MED] IPDv05p5                                                           5400   5400   1        0.2073      0.2015      593     0.2103      3734   
+        [MED-TO-ICE] IPDv05p6b                                                          5400   5400   1        0.1865      0.1865      3337    0.1865      4753   
+        [LND-TO-MED] IPDv05p4                                                           5400   5400   1        0.1819      0.1738      783     0.2065      96     
+        [MED-TO-GLC] IPDv05p4                                                           5504   5504   1        0.1703      0.1261      96      1.8536      5448   
+        [MED-TO-ATM] IPDv05p6a                                                          5400   5400   1        0.1733      0.0008      96      0.1749      4243   
+        [WAV] IPDv01p3                                                                  104    104    1        8.2386      8.2377      5464    8.2393      5414   
+        [LND-TO-MED] IPDv05p5                                                           5400   5400   1        0.1538      0.1477      943     0.2044      96     
+        [GLC-TO-MED] IPDv05p4                                                           5504   5504   1        0.1467      0.1173      96      1.0061      5482   
+        [MED-TO-WAV] IPDv05p4                                                           5504   5504   1        0.1329      0.1323      5448    0.1400      96     
+        [GLC-TO-MED] IPDv05p6b                                                          5504   5504   1        0.1301      0.1154      3074    0.8902      5408   
+        [ATM-TO-MED] IPDv05p4                                                           5400   5400   1        0.1224      0.1207      2791    0.1615      96     
+        [MED-TO-ROF] IPDv05p6b                                                          5400   5400   1        0.1080      0.1080      3755    0.1080      1471   
+        [ROF-TO-MED] IPDv05p6b                                                          5400   5400   1        0.1042      0.1041      3984    0.1042      933    
+        [ATM-TO-MED] IPDv05p6b                                                          5400   5400   1        0.0995      0.0994      96      0.0995      3812   
+        [ROF-TO-MED] IPDv05p5                                                           5400   5400   1        0.0967      0.0921      96      0.0989      5380   
+        [MED-TO-ATM] IPDv05p5                                                           5400   5400   1        0.0951      0.0931      3817    0.1550      96     
+        [ROF-TO-MED] IPDv05p4                                                           5400   5400   1        0.0765      0.0670      96      0.0794      3378   
+        [ICE-TO-MED] IPDv05p6a                                                          5400   5400   1        0.0580      0.0579      4496    0.0580      985    
+        [ROF-TO-MED] IPDv05p6a                                                          5400   5400   1        0.0517      0.0184      96      0.1203      5393   
+        [ATM-TO-MED] IPDv05p5                                                           5400   5400   1        0.0438      0.0370      940     0.0500      943    
+        [MED-TO-ICE] IPDv05p6a                                                          5400   5400   1        0.0434      0.0293      4898    0.0566      529    
+        [LND-TO-MED] IPDv05p6a                                                          5400   5400   1        0.0419      0.0419      1408    0.0419      3957   
+        [MED-TO-LND] IPDv05p6a                                                          5400   5400   1        0.0381      0.0268      648     0.0464      3563   
+        [MED] IPDv03p5                                                                  5400   5400   1        0.0364      0.0345      217     0.0691      96     
+        [GLC] IPDv01p3                                                                  104    104    1        1.1960      1.1951      5473    1.1969      5464   
+          dglc_strdata_init                                                             104    104    1        1.1956      1.1947      5473    1.1966      5464   
+            DGLC_RUN                                                                    104    104    1        0.3124      0.3110      5431    0.3134      5480   
+        [MED-TO-ROF] IPDv05p6a                                                          5400   5400   1        0.0217      0.0141      96      0.0320      5000   
+        [MED] IPDv03p3                                                                  5400   5400   1        0.0141      0.0088      2625    0.0155      1993   
+        [ATM-TO-MED] IPDv05p6a                                                          5400   5400   1        0.0011      0.0003      96      0.0015      4353   
+        [MED] IPDv03p6                                                                  5400   5400   1        0.0008      0.0007      71      0.0013      129    
+        [ATM] IPDv03p6                                                                  5400   5400   1        0.0002      0.0002      1817    0.0004      2242   
+        [OCN] IPDv03p6                                                                  2560   2560   1        0.0004      0.0003      7616    0.0008      7002   
+        [LND] IPDv01p4                                                                  2624   2624   1        0.0004      0.0002      619     0.0019      69     
+        [ICE] IPDv01p4                                                                  2776   2776   1        0.0003      0.0002      4573    0.0016      3447   
+        [ESM0001] IPDv05p4                                                              8064   8064   1        0.0001      0.0001      5781    0.0005      74     
+        [ESM0001] IPDv05p6                                                              8064   8064   1        0.0001      0.0000      880     0.0003      5532   
+        [ROF] IPDv01p4                                                                  2624   2624   1        0.0001      0.0001      100     0.0002      129    
+        [GLC] IPDv01p4                                                                  104    104    1        0.0002      0.0001      5410    0.0003      5472   
+        [WAV] IPDv01p4                                                                  104    104    1        0.0001      0.0001      5470    0.0001      5450   
+      [ESM0001] IPDv02p5                                                                8064   8064   1        141.7910    141.7900    1698    141.7919    2      
+        [MED] IPDv03p7                                                                  5400   5400   3        137.0080    136.9961    1613    137.0674    1681   
+          MED: (med_map_mod: RouteHandles_init)                                         5400   5400   1        127.3679    127.3054    129     127.3728    4098   
+          MED:(med_phases_restart_read)                                                 5400   5400   1        5.5207      5.5178      3501    5.5228      2305   
+          MED: (med_fraction_init)                                                      5400   5400   2        3.9033      3.8969      4433    3.9109      0      
+            MED: (med_map_mod:med_map_routehandles_initfrom_fieldbundle)                5400   5400   4        3.8908      3.8839      1681    3.8981      0      
+          MED:(med_phases_post_rof)                                                     5400   5400   1        0.0350      0.0060      153     0.0434      4182   
+            MED:(med_phases_post_rof) map_rof2ocn                                       5400   5400   1        0.0249      0.0004      4400    0.0300      3997   
+              MED: (med_map_mod:med_map_field_packed)                                   5400   5400   1        0.0249      0.0004      4400    0.0300      3997   
+                MED: (med_map_mod:med_map_field_packed) map                             5400   5400   3        0.0247      0.0003      4400    0.0299      3997   
+                MED: (med_map_mod:med_map_field_packed) copy to dest                    5400   5400   3        0.0000      0.0000      118     0.0000      800    
+                MED: (med_map_mod:med_map_field_packed) copy from src                   5400   5400   3        0.0000      0.0000      1506    0.0000      2486   
+            MED:(med_phases_post_rof_mod: med_phases_post_rof_remove_negative_runoff)   5400   5400   2        0.0059      0.0019      4706    0.0102      879    
+            MED:(med_phases_post_rof) map_rof2lnd                                       5400   5400   1        0.0032      0.0024      502     0.0048      4594   
+              MED: (med_map_mod:med_map_field_packed)                                   5400   5400   1        0.0032      0.0024      502     0.0048      4594   
+                MED: (med_map_mod:med_map_field_packed) map                             5400   5400   1        0.0031      0.0023      502     0.0047      4594   
+                MED: (med_map_mod:med_map_field_packed) copy from src                   5400   5400   1        0.0000      0.0000      4261    0.0000      5395   
+                MED: (med_map_mod:med_map_field_packed) copy to dest                    5400   5400   1        0.0000      0.0000      3055    0.0000      2524   
+            MED:(med_phases_post_rof) map_rof2ice                                       5400   5400   1        0.0000      0.0000      2498    0.0002      777    
+              MED: (med_map_mod:med_map_field_packed)                                   5400   5400   1        0.0000      0.0000      2498    0.0002      777    
+          MED:(med_phases_prep_atm)                                                     5400   5400   1        0.0044      0.0010      4792    0.0084      394    
+            MED: (med_map_mod:med_map_field_packed)                                     5400   5400   3        0.0032      0.0002      153     0.0071      4896   
+              MED: (med_map_mod:med_map_field_packed) map                               5400   5400   3        0.0030      0.0001      153     0.0069      4896   
+                MED: (med_map_mod:med_map_field_normalized)                             5400   5400   3        0.0030      0.0001      153     0.0069      4896   
+              MED: (med_map_mod:med_map_field_packed) copy from src                     5400   5400   3        0.0000      0.0000      1281    0.0001      4209   
+              MED: (med_map_mod:med_map_field_packed) copy to dest                      5400   5400   3        0.0000      0.0000      3240    0.0001      591    
+            MED: (module_med_merge_mod: med_merge_auto)                                 5400   5400   1        0.0004      0.0002      4769    0.0018      2136   
+          MED:(med_phases_post_ocn)                                                     5400   5400   1        0.0037      0.0001      3841    0.0099      5241   
+            MED:(med_phases_post_ocn) map_ocn2ice                                       5400   5400   1        0.0019      0.0001      564     0.0097      3278   
+              MED: (med_map_mod:med_map_field_packed)                                   5400   5400   1        0.0019      0.0001      564     0.0097      3278   
+                MED: (med_map_mod:med_map_field_packed) map                             5400   5400   1        0.0019      0.0000      564     0.0097      3278   
+                MED: (med_map_mod:med_map_field_packed) copy to dest                    5400   5400   1        0.0000      0.0000      2976    0.0000      3087   
+                MED: (med_map_mod:med_map_field_packed) copy from src                   5400   5400   1        0.0000      0.0000      2876    0.0000      3108   
+            MED:(med_phases_post_ocn) map_ocn2wav                                       5400   5400   1        0.0018      0.0000      5387    0.0081      430    
+              MED: (med_map_mod:med_map_field_packed)                                   5400   5400   1        0.0018      0.0000      5387    0.0081      430    
+                MED: (med_map_mod:med_map_field_packed) map                             5400   5400   1        0.0017      0.0000      3961    0.0081      430    
+                MED: (med_map_mod:med_map_field_packed) copy to dest                    5400   5400   1        0.0000      0.0000      81      0.0000      1353   
+                MED: (med_map_mod:med_map_field_packed) copy from src                   5400   5400   1        0.0000      0.0000      5185    0.0000      4239   
+          MED:(med_phases_post_wav)                                                     5400   5400   1        0.0037      0.0001      4895    0.0299      3977   
+            MED: (med_map_mod:med_map_field_packed)                                     5400   5400   3        0.0037      0.0001      4895    0.0299      3977   
+              MED: (med_map_mod:med_map_field_packed) map                               5400   5400   2        0.0035      0.0000      4895    0.0297      3977   
+              MED: (med_map_mod:med_map_field_packed) copy to dest                      5400   5400   2        0.0000      0.0000      2330    0.0001      4685   
+              MED: (med_map_mod:med_map_field_packed) copy from src                     5400   5400   2        0.0000      0.0000      2547    0.0000      2532   
+          MED:(med_phases_post_atm)                                                     5400   5400   1        0.0033      0.0011      2172    0.0052      1921   
+            MED:(med_phases_post_atm) map_atm2ice                                       5400   5400   1        0.0012      0.0003      1509    0.0045      5104   
+              MED: (med_map_mod:med_map_field_packed)                                   5400   5400   1        0.0012      0.0003      1509    0.0045      5104   
+                MED: (med_map_mod:med_map_field_packed) map                             5400   5400   2        0.0006      0.0000      1506    0.0030      3685   
+                MED: (med_map_mod:med_map_uv_cart3d)                                    5400   5400   1        0.0005      0.0001      1505    0.0027      379    
+                MED: (med_map_mod:med_map_field_packed) copy to dest                    5400   5400   2        0.0000      0.0000      2144    0.0000      3116   
+                MED: (med_map_mod:med_map_field_packed) copy from src                   5400   5400   2        0.0000      0.0000      866     0.0000      2640   
+            MED:(med_phases_post_atm) map_atm2lnd                                       5400   5400   1        0.0009      0.0001      1220    0.0038      95     
+              MED: (med_map_mod:med_map_field_packed)                                   5400   5400   1        0.0009      0.0001      1220    0.0038      95     
+                MED: (med_map_mod:med_map_field_packed) map                             5400   5400   1        0.0008      0.0000      1220    0.0037      95     
+                MED: (med_map_mod:med_map_field_packed) copy to dest                    5400   5400   1        0.0000      0.0000      1892    0.0001      5001   
+                MED: (med_map_mod:med_map_field_packed) copy from src                   5400   5400   1        0.0000      0.0000      761     0.0000      121    
+            MED:(med_phases_post_atm) map_atm2ocn                                       5400   5400   1        0.0007      0.0001      4402    0.0029      3679   
+              MED: (med_map_mod:med_map_field_packed)                                   5400   5400   1        0.0007      0.0001      4402    0.0029      3679   
+                MED: (med_map_mod:med_map_field_packed) map                             5400   5400   2        0.0006      0.0000      4400    0.0028      3679   
+                MED: (med_map_mod:med_map_field_packed) copy from src                   5400   5400   2        0.0000      0.0000      5112    0.0001      4864   
+                MED: (med_map_mod:med_map_field_packed) copy to dest                    5400   5400   2        0.0000      0.0000      752     0.0001      2626   
+            MED:(med_phases_post_atm) map_atm2wav                                       5400   5400   1        0.0004      0.0001      2168    0.0031      1300   
+              MED: (med_map_mod:med_map_field_packed)                                   5400   5400   1        0.0004      0.0001      2168    0.0031      1300   
+                MED: (med_map_mod:med_map_field_packed) map                             5400   5400   1        0.0004      0.0000      705     0.0030      1300   
+                MED: (med_map_mod:med_map_field_packed) copy to dest                    5400   5400   1        0.0000      0.0000      1773    0.0001      192    
+                MED: (med_map_mod:med_map_field_packed) copy from src                   5400   5400   1        0.0000      0.0000      3602    0.0000      3475   
+          MED: (med_fraction_set)                                                       5400   5400   2        0.0032      0.0014      2061    0.0063      5208   
+            MED: (med_fraction_set) fbfrac(compatm)                                     5400   5400   2        0.0013      0.0000      2314    0.0045      4643   
+            MED: (med_fraction_set) fbfrac(compocn)                                     5400   5400   2        0.0008      0.0001      4297    0.0040      4457   
+          MED:(med_phases_post_ice)                                                     5400   5400   1        0.0030      0.0009      4733    0.0058      5337   
+            MED: (med_fraction_set)                                                     5400   5400   1        0.0014      0.0000      87      0.0041      2172   
+              MED: (med_fraction_set) fbfrac(compocn)                                   5400   5400   1        0.0009      0.0000      247     0.0033      2172   
+              MED: (med_fraction_set) fbfrac(compatm)                                   5400   5400   1        0.0004      0.0000      2147    0.0032      3845   
+            MED:(med_phases_post_ice) map_ice2ocn                                       5400   5400   1        0.0013      0.0001      3539    0.0033      2200   
+              MED: (med_map_mod:med_map_field_packed)                                   5400   5400   1        0.0013      0.0001      3539    0.0033      2200   
+                MED: (med_map_mod:med_map_field_packed) map                             5400   5400   1        0.0012      0.0000      3580    0.0032      2200   
+                MED: (med_map_mod:med_map_field_packed) copy from src                   5400   5400   1        0.0000      0.0000      4134    0.0001      2      
+                MED: (med_map_mod:med_map_field_packed) copy to dest                    5400   5400   1        0.0000      0.0000      1855    0.0000      3297   
+            MED:(med_phases_post_ice) map_ice2wav                                       5400   5400   1        0.0004      0.0001      5331    0.0028      2091   
+              MED: (med_map_mod:med_map_field_packed)                                   5400   5400   1        0.0004      0.0001      5331    0.0028      2091   
+                MED: (med_map_mod:med_map_field_packed) map                             5400   5400   1        0.0003      0.0000      2057    0.0027      2091   
+                MED: (med_map_mod:med_map_field_packed) copy from src                   5400   5400   1        0.0000      0.0000      1985    0.0000      5203   
+                MED: (med_map_mod:med_map_field_packed) copy to dest                    5400   5400   1        0.0000      0.0000      2654    0.0000      1713   
+          MED:(med_phases_post_lnd)                                                     5400   5400   2        0.0028      0.0003      3968    0.0129      2069   
+            MED: (med_map_mod:med_map_field_packed)                                     5400   5400   2        0.0026      0.0002      1889    0.0129      2069   
+              MED: (med_map_mod:med_map_field_packed) map                               5400   5400   2        0.0019      0.0000      2394    0.0121      2069   
+              MED: (med_map_mod:med_map_field_packed) copy to dest                      5400   5400   2        0.0003      0.0000      241     0.0018      978    
+              MED: (med_map_mod:med_map_field_packed) copy from src                     5400   5400   2        0.0001      0.0000      2609    0.0011      650    
+          MED:(med_phases_ocnalb_run)                                                   5400   5400   2        0.0021      0.0003      4780    0.0049      2462   
+            MED:(med_phases_ocnalb_init)                                                5400   5400   1        0.0004      0.0002      778     0.0020      910    
+          MED:(med_phases_post_glc)                                                     5400   5400   1        0.0019      0.0007      326     0.0110      824    
+            MED: (med_map_mod:med_map_field_packed)                                     5400   5400   1        0.0008      0.0001      62      0.0031      589    
+              MED: (med_map_mod:med_map_field_packed) map                               5400   5400   1        0.0008      0.0000      139     0.0030      589    
+                MED: (med_map_mod:med_map_field_normalized)                             5400   5400   1        0.0008      0.0000      157     0.0030      589    
+              MED: (med_map_mod:med_map_field_packed) copy from src                     5400   5400   1        0.0000      0.0000      1490    0.0000      4272   
+              MED: (med_map_mod:med_map_field_packed) copy to dest                      5400   5400   1        0.0000      0.0000      1572    0.0000      866    
+            MED:map_glc2lnd                                                             5400   5400   1        0.0004      0.0001      5000    0.0080      839    
+              MED: (med_map_mod:med_map_field_normalized)                               5400   5400   1        0.0001      0.0000      4993    0.0048      5012   
+              MED:map_glc2lnd glc2lnd                                                   5400   5400   1        0.0001      0.0000      5000    0.0022      839    
+                MED: (med_map_mod:med_map_field_packed)                                 5400   5400   1        0.0001      0.0000      5000    0.0022      839    
+            MED:(med_phases_post_glc) glc2lnd                                           5400   5400   1        0.0001      0.0000      5000    0.0027      5390   
+              MED: (med_map_mod:med_map_field_packed)                                   5400   5400   1        0.0001      0.0000      5000    0.0027      5390   
+                MED: (med_map_mod:med_map_field_packed) map                             5400   5400   1        0.0001      0.0000      4993    0.0027      5390   
+                MED: (med_map_mod:med_map_field_packed) copy from src                   5400   5400   1        0.0000      0.0000      1370    0.0000      2475   
+                MED: (med_map_mod:med_map_field_packed) copy to dest                    5400   5400   1        0.0000      0.0000      77      0.0000      5166   
+          MED: (med_phases_prep_glc_init)                                               5400   5400   1        0.0009      0.0008      2079    0.0017      5087   
+          MED:(med_phases_post_rof_init)                                                5400   5400   1        0.0005      0.0005      2079    0.0010      2944   
+            MED:(med_phases_post_rof_mod: med_phases_post_rof_create_rof_field_bundle)  5400   5400   1        0.0004      0.0004      2079    0.0009      2944   
+          MED:(med_phases_profile)                                                      5400   5400   1        0.0001      0.0001      2705    0.0008      1433   
+        [ATM] IPDv03p7                                                                  5400   5400   2        4.6742      4.6585      5396    4.6796      4824   
+          phys_run1                                                                     5400   5400   1        4.3846      4.3457      2084    4.3967      4827   
+            physpkg_st1                                                                 5400   5400   1        4.3658      4.3317      2078    4.3758      5386   
+              advance_trcdata                                                           5400   5400   45       4.3107      4.2904      7       4.3172      1174   
+                read_next_trcdata                                                       5400   5400   45       4.3062      4.2854      103     4.3163      5393   
+                interpolate_trcdata                                                     5400   5400   45       0.0042      0.0005      5393    0.0062      2243   
+              chk_en_gmean                                                              5400   5400   1        0.0343      0.0001      2078    0.0444      5386   
+                gmean_arr                                                               5400   5400   1        0.0342      0.0001      2078    0.0444      5386   
+              ctem_diags_calc                                                           5400   5400   1        0.0101      0.0072      4160    0.0127      599    
+                ctem_diags_calc-regrid                                                  5400   5400   1        0.0034      0.0009      4612    0.0064      570    
+                ctem_diags_calc-zonal_mean-uvwt                                         5400   5400   1        0.0025      0.0010      4629    0.0050      596    
+                ctem_diags_calc-output                                                  5400   5400   1        0.0019      0.0001      1662    0.0035      4491   
+                ctem_diags_calc-setarrs                                                 5400   5400   1        0.0018      0.0002      5380    0.0028      4617   
+                ctem_diags_calc-zonal_mean-p                                            5400   5400   1        0.0005      0.0004      3524    0.0007      1681   
+                shr_reprosum_int                                                        5400   5400   1        0.0001      0.0000      2964    0.0001      1529   
+                ctem_diags_calc-calc_dev_flx                                            5400   5400   1        0.0000      0.0000      2501    0.0000      3411   
+                shr_reprosum_INF_NaN_Chk                                                5400   5400   1        0.0000      0.0000      2623    0.0000      2681   
+              gmean_arr                                                                 5400   5400   5        0.0030      0.0004      599     0.0059      4160   
+                gmean_fixed_repro                                                       5400   5400   5        0.0030      0.0004      599     0.0059      4160   
+            bc_physics                                                                  5400   5400   1        0.0188      0.0031      5399    0.0242      4824   
+              moist_convection                                                          5400   5400   1        0.0103      0.0021      5376    0.0158      2643   
+                convect_deep_tend                                                       5400   5400   1        0.0098      0.0020      5376    0.0150      2363   
+              energy_fixer                                                              5400   5400   1        0.0039      0.0001      260     0.0097      774    
+              bc_init                                                                   5400   5400   1        0.0015      0.0001      277     0.0050      1658   
+                qneg3                                                                   5400   5400   1        0.0000      0.0000      4749    0.0001      1204   
+              diag_physvar_ic                                                           5400   5400   1        0.0015      0.0000      264     0.0028      885    
+              dry_adjustment                                                            5400   5400   1        0.0005      0.0000      1794    0.0017      4649   
+                qneg3                                                                   5400   5400   1        0.0000      0.0000      2436    0.0000      410    
+              cam_export                                                                5400   5400   1        0.0002      0.0000      58      0.0014      2944   
+              diag_export                                                               5400   5400   1        0.0000      0.0000      1976    0.0000      2493   
+          stepon_run1                                                                   5400   5400   1        0.0140      0.0057      3623    0.0486      2086   
+            d_p_coupling                                                                5400   5400   1        0.0132      0.0044      1098    0.0484      2104   
+              derived_phys                                                              5400   5400   1        0.0036      0.0003      5382    0.0369      2159   
+                qneg3                                                                   5400   5400   1        0.0002      0.0001      4449    0.0011      4040   
+              dpcopy                                                                    5400   5400   1        0.0023      0.0001      5382    0.0063      2297   
+              dyn2phys                                                                  5400   5400   1        0.0016      0.0002      490     0.0048      178    
+          ndepdyn_strd_adv_total                                                        5400   5400   1        0.0000      0.0000      10      0.0001      1880   
+            ndepdyn_strd_adv_tint                                                       5400   5400   1        0.0000      0.0000      10      0.0001      1880   
+            ndepdyn_strd_adv_readLBUB                                                   5400   5400   1        0.0000      0.0000      2960    0.0000      63     
+              ndepdyn_readLBUB_setup                                                    5400   5400   1        0.0000      0.0000      3104    0.0000      2945   
+              ndepdyn_readLBUB_filemgt                                                  5400   5400   1        0.0000      0.0000      269     0.0000      1036   
+        [ROF-TO-MED] RunPhase1                                                          5400   5400   2        0.0065      0.0003      3161    0.0184      3713   
+        [OCN-TO-MED] RunPhase1                                                          7960   7960   2        0.0031      0.0003      3770    0.0174      817    
+        [ICE-TO-MED] RunPhase1                                                          5400   5400   2        0.0045      0.0013      5269    0.0075      1503   
+        [WAV-TO-MED] RunPhase1                                                          5504   5504   2        0.0040      0.0004      2568    0.0121      1042   
+        [OCN] IPDv03p7                                                                  2560   2560   1        0.0049      0.0020      7307    0.0167      5558   
+        [LND-TO-MED] RunPhase1                                                          5400   5400   2        0.0016      0.0005      0       0.0040      3410   
+        [ATM-TO-MED] RunPhase1                                                          5400   5400   2        0.0015      0.0008      1421    0.0037      1709   
+        [GLC-TO-MED] RunPhase1                                                          5504   5504   2        0.0006      0.0002      3847    0.0156      5483   
+        [MED-TO-ATM] RunPhase1                                                          5400   5400   1        0.0003      0.0002      4484    0.0004      1318   
+        [ICE] IPDv01p5                                                                  2776   2776   1        0.0002      0.0001      3304    0.0004      2967   
+        [LND] IPDv01p5                                                                  2624   2624   1        0.0001      0.0001      2610    0.0005      1910   
+        [ESM0001] IPDv05p8                                                              8064   8064   1        0.0000      0.0000      464     0.0001      6340   
+        [ROF] IPDv01p5                                                                  2624   2624   1        0.0001      0.0001      200     0.0001      129    
+        [WAV] IPDv01p5                                                                  104    104    1        0.0003      0.0001      5418    0.0007      5473   
+        [GLC] IPDv01p5                                                                  104    104    1        0.0001      0.0001      5462    0.0001      5469   
+      [ESM0001] IPDv02p1                                                                8064   8064   1        37.5422     37.3310     7951    37.6417     2588   
+        [OCN] IPDv03p1                                                                  2560   2560   1        30.6621     30.6575     5656    30.6645     6139   
+        [ICE] IPDv01p1                                                                  2776   2776   1        2.9424      2.9180      5043    2.9659      3901   
+          cice_init_total                                                               2776   2776   1        2.9304      2.9067      2717    2.9545      2624   
+            cice_init1                                                                  2776   2776   1        0.2249      0.2055      3061    0.2365      4451   
+        [ATM] IPDv03p1                                                                  5400   5400   1        1.4307      0.0510      2824    2.8308      450    
+        [MED-TO-OCN] IPDv05p3                                                           7960   7960   1        0.5082      0.3426      1936    0.8494      5657   
+        [OCN-TO-MED] IPDv05p3                                                           7960   7960   1        0.1798      0.0582      880     0.4358      5749   
+        [WAV-TO-MED] IPDv05p3                                                           5504   5504   1        0.2530      0.2528      1514    0.2546      880    
+        [MED-TO-LND] IPDv05p3                                                           5400   5400   1        0.1527      0.1524      4407    0.1581      1085   
+        [MED-TO-OCN] IPDv05p2a                                                          7960   7960   1        0.1003      0.0573      3460    0.1855      5906   
+        [MED-TO-ICE] IPDv05p3                                                           5400   5400   1        0.1414      0.1360      1085    0.1464      1936   
+        [MED-TO-OCN] IPDv05p2b                                                          7960   7960   1        0.0950      0.0567      1553    0.1757      7854   
+        [OCN-TO-MED] IPDv05p2b                                                          7960   7960   1        0.0890      0.0415      3857    0.1879      6308   
+        [OCN-TO-MED] IPDv05p2a                                                          7960   7960   1        0.0841      0.0398      1682    0.1758      7711   
+        [LND-TO-MED] IPDv05p3                                                           5400   5400   1        0.1221      0.1217      379     0.1246      323    
+        [MED-TO-ATM] IPDv05p3                                                           5400   5400   1        0.1152      0.1133      4585    0.1168      1313   
+        [OCN-TO-MED] IPDv05p1                                                           7960   7960   1        0.0775      0.0372      4257    0.1597      6593   
+        [ICE-TO-MED] IPDv05p3                                                           5400   5400   1        0.1119      0.1093      323     0.1120      3712   
+        [MED-TO-OCN] IPDv05p1                                                           7960   7960   1        0.0690      0.0596      771     0.0876      6273   
+        [MED] IPDv03p1                                                                  5400   5400   1        0.0885      0.0833      2673    0.1755      2590   
+        [LND] IPDv01p1                                                                  2624   2624   1        0.1338      0.1285      2591    0.1348      1015   
+        [MED-TO-WAV] IPDv05p3                                                           5504   5504   1        0.0572      0.0570      5452    0.0572      5303   
+        [MED-TO-GLC] IPDv05p3                                                           5504   5504   1        0.0565      0.0416      880     0.8134      5465   
+        [MED-TO-GLC] IPDv05p2b                                                          5504   5504   1        0.0477      0.0448      4576    0.1425      5465   
+        [WAV-TO-MED] IPDv05p2a                                                          5504   5504   1        0.0469      0.0460      5466    0.0476      3760   
+        [WAV-TO-MED] IPDv05p2b                                                          5504   5504   1        0.0468      0.0459      1316    0.0475      4785   
+        [GLC-TO-MED] IPDv05p3                                                           5504   5504   1        0.0460      0.0394      3297    0.3743      5445   
+        [MED-TO-GLC] IPDv05p1                                                           5504   5504   1        0.0454      0.0431      5392    0.1384      5408   
+        [ROF] IPDv01p1                                                                  2624   2624   1        0.0950      0.0898      2590    0.1019      1162   
+        [MED-TO-GLC] IPDv05p2a                                                          5504   5504   1        0.0452      0.0421      3540    0.1501      5409   
+        [WAV-TO-MED] IPDv05p1                                                           5504   5504   1        0.0450      0.0397      3540    0.0462      3460   
+        [MED-TO-WAV] IPDv05p2a                                                          5504   5504   1        0.0436      0.0429      3460    0.0443      5067   
+        [MED-TO-WAV] IPDv05p2b                                                          5504   5504   1        0.0425      0.0417      5499    0.0441      4481   
+        [MED-TO-WAV] IPDv05p1                                                           5504   5504   1        0.0415      0.0410      4288    0.0421      5396   
+        [GLC-TO-MED] IPDv05p2b                                                          5504   5504   1        0.0368      0.0337      3857    0.1348      5497   
+        [GLC-TO-MED] IPDv05p2a                                                          5504   5504   1        0.0358      0.0330      145     0.1222      5429   
+        [GLC-TO-MED] IPDv05p1                                                           5504   5504   1        0.0354      0.0327      401     0.1092      5473   
+        [ATM-TO-MED] IPDv05p3                                                           5400   5400   1        0.0266      0.0265      4090    0.0269      379    
+        [MED-TO-LND] IPDv05p2a                                                          5400   5400   1        0.0186      0.0170      228     0.0201      3460   
+        [MED-TO-ICE] IPDv05p2a                                                          5400   5400   1        0.0178      0.0160      5283    0.0197      593    
+        [ICE-TO-MED] IPDv05p2b                                                          5400   5400   1        0.0176      0.0172      4992    0.0187      4481   
+        [MED-TO-ROF] IPDv05p3                                                           5400   5400   1        0.0170      0.0150      880     0.0173      73     
+        [LND-TO-MED] IPDv05p2b                                                          5400   5400   1        0.0162      0.0159      1858    0.0166      3891   
+        [ROF-TO-MED] IPDv05p3                                                           5400   5400   1        0.0153      0.0153      3072    0.0156      3297   
+        [MED-TO-LND] IPDv05p1                                                           5400   5400   1        0.0149      0.0128      2432    0.0160      3549   
+        [ICE-TO-MED] IPDv05p2a                                                          5400   5400   1        0.0148      0.0146      4992    0.0152      880    
+        [MED-TO-LND] IPDv05p2b                                                          5400   5400   1        0.0145      0.0135      1697    0.0158      5376   
+        [MED-TO-ICE] IPDv05p2b                                                          5400   5400   1        0.0130      0.0116      5376    0.0144      640    
+        [LND-TO-MED] IPDv05p2a                                                          5400   5400   1        0.0128      0.0126      5138    0.0131      4992   
+        [ROF-TO-MED] IPDv05p2b                                                          5400   5400   1        0.0116      0.0073      4493    0.0130      577    
+        [ICE-TO-MED] IPDv05p1                                                           5400   5400   1        0.0113      0.0112      3548    0.0113      1765   
+        [MED-TO-ICE] IPDv05p1                                                           5400   5400   1        0.0101      0.0088      3354    0.0117      833    
+        [MED-TO-ROF] IPDv05p2b                                                          5400   5400   1        0.0097      0.0078      4481    0.0101      3729   
+        [LND-TO-MED] IPDv05p1                                                           5400   5400   1        0.0095      0.0094      3172    0.0095      3293   
+        [MED-TO-ROF] IPDv05p2a                                                          5400   5400   1        0.0084      0.0075      880     0.0097      3540   
+        [ROF-TO-MED] IPDv05p2a                                                          5400   5400   1        0.0084      0.0074      4971    0.0099      1682   
+        [ROF-TO-MED] IPDv05p1                                                           5400   5400   1        0.0079      0.0065      208     0.0098      4257   
+        [MED-TO-ROF] IPDv05p1                                                           5400   5400   1        0.0068      0.0065      2554    0.0072      3217   
+        [MED-TO-ATM] IPDv05p2a                                                          5400   5400   1        0.0061      0.0052      1856    0.0083      3460   
+        [MED-TO-ATM] IPDv05p2b                                                          5400   5400   1        0.0058      0.0050      1881    0.0071      3858   
+        [ATM-TO-MED] IPDv05p2b                                                          5400   5400   1        0.0054      0.0050      384     0.0064      4481   
+        [ATM-TO-MED] IPDv05p2a                                                          5400   5400   1        0.0042      0.0038      5067    0.0046      880    
+        [MED-TO-ATM] IPDv05p1                                                           5400   5400   1        0.0020      0.0011      5195    0.0038      2488   
+        [OCN] Init 0                                                                    2560   2560   1        0.0025      0.0004      6461    0.0095      5569   
+        [ESM0001] IPDv05p3                                                              8064   8064   1        0.0008      0.0004      5994    0.0018      4585   
+        [ESM0001] IPDv03p2                                                              8064   8064   1        0.0006      0.0003      6473    0.0012      4585   
+        [ATM-TO-MED] IPDv05p1                                                           5400   5400   1        0.0009      0.0005      2662    0.0010      3072   
+        [MED] Init 0                                                                    5400   5400   1        0.0004      0.0002      2129    0.0052      0      
+        [WAV] IPDv01p1                                                                  104    104    1        0.0188      0.0141      5403    0.0221      5415   
+        [ICE] Init 0                                                                    2776   2776   1        0.0006      0.0001      3595    0.0081      3028   
+        [GLC] IPDv01p1                                                                  104    104    1        0.0136      0.0126      5443    0.0148      5494   
+        [MED-TO-OCN] Init 0                                                             7960   7960   1        0.0001      0.0001      5000    0.0003      6018   
+        [OCN-TO-MED] Init 0                                                             7960   7960   1        0.0001      0.0001      5000    0.0002      2842   
+        [MED-TO-WAV] Init 0                                                             5504   5504   1        0.0001      0.0001      469     0.0002      2590   
+        [WAV-TO-MED] Init 0                                                             5504   5504   1        0.0001      0.0001      1783    0.0002      2842   
+        [MED-TO-GLC] Init 0                                                             5504   5504   1        0.0001      0.0001      464     0.0002      2590   
+        [GLC-TO-MED] Init 0                                                             5504   5504   1        0.0001      0.0001      464     0.0002      2590   
+        [MED-TO-LND] Init 0                                                             5400   5400   1        0.0001      0.0001      476     0.0002      2590   
+        [MED-TO-ICE] Init 0                                                             5400   5400   1        0.0001      0.0001      464     0.0002      2465   
+        [LND-TO-MED] Init 0                                                             5400   5400   1        0.0001      0.0001      491     0.0002      20     
+        [MED-TO-ATM] Init 0                                                             5400   5400   1        0.0001      0.0001      469     0.0002      155    
+        [ICE-TO-MED] Init 0                                                             5400   5400   1        0.0001      0.0001      464     0.0002      2842   
+        [ATM-TO-MED] Init 0                                                             5400   5400   1        0.0001      0.0001      1745    0.0002      2842   
+        [ROF-TO-MED] Init 0                                                             5400   5400   1        0.0001      0.0001      507     0.0002      2590   
+        [MED-TO-ROF] Init 0                                                             5400   5400   1        0.0001      0.0001      3532    0.0002      2590   
+        [ESM0001] IPDv05p2                                                              8064   8064   1        0.0001      0.0001      3184    0.0002      864    
+        [ATM] Init 0                                                                    5400   5400   1        0.0001      0.0001      2482    0.0001      2863   
+        [LND] Init 0                                                                    2624   2624   1        0.0001      0.0001      1001    0.0001      2590   
+        [ROF] Init 0                                                                    2624   2624   1        0.0001      0.0001      2158    0.0001      2590   
+        [ESM0001] IPDv05p1                                                              8064   8064   1        0.0000      0.0000      5411    0.0000      2542   
+        [GLC] Init 0                                                                    104    104    1        0.0001      0.0001      5492    0.0001      5479   
+        [WAV] Init 0                                                                    104    104    1        0.0001      0.0001      5442    0.0001      5459   
+      (ensemble_driver.F90:SetModelServices)                                            8064   8064   1        0.6265      0.6097      6348    0.6441      2842   
+      [ESM0001] Init 0                                                                  8064   8064   1        0.0001      0.0001      3812    0.0001      2590   
+      [ensemble] IPDv05p1                                                               8064   8064   1        0.0001      0.0000      3066    0.0001      5585   
+      [ensemble] IPDv05p4                                                               8064   8064   1        0.0000      0.0000      200     0.0001      4863   
+      [ensemble] IPDv05p2                                                               8064   8064   1        0.0000      0.0000      5375    0.0001      351    
+      [ensemble] IPDv05p3                                                               8064   8064   1        0.0000      0.0000      880     0.0001      1862   
+      [ensemble] IPDv05p8                                                               8064   8064   1        0.0000      0.0000      584     0.0001      6994   
+      [ensemble] IPDv05p6                                                               8064   8064   1        0.0000      0.0000      97      0.0001      6917   
+    [ensemble] FinalizePhase1                                                           8064   8064   1        58.0627     57.4494     4138    59.3175     5647   
+      [ESM0001] FinalizePhase1                                                          8064   8064   1        58.0587     57.4485     4824    59.3168     5647   
+        [OCN] FinalizePhase1                                                            2560   2560   1        59.1799     59.1082     5892    59.2103     6250   
+        [ATM] FinalizePhase1                                                            5400   5400   1        0.0204      0.0002      4818    0.0513      2555   
+        [MED-TO-OCN] FinalizePhase1                                                     7960   7960   1        0.0031      0.0001      4506    0.0349      7846   
+        [MED] FinalizePhase1                                                            5400   5400   1        0.0034      0.0000      2117    0.0357      4894   
+        [MED-TO-ATM] FinalizePhase1                                                     5400   5400   1        0.0003      0.0002      3841    0.0057      572    
+        [OCN-TO-MED] FinalizePhase1                                                     7960   7960   1        0.0001      0.0001      5051    0.0004      5596   
+        [MED-TO-LND] FinalizePhase1                                                     5400   5400   1        0.0002      0.0001      2689    0.0004      238    
+        [ICE-TO-MED] FinalizePhase1                                                     5400   5400   1        0.0002      0.0001      4589    0.0006      571    
+        [MED-TO-ICE] FinalizePhase1                                                     5400   5400   1        0.0002      0.0001      3047    0.0003      44     
+        [MED-TO-ROF] FinalizePhase1                                                     5400   5400   1        0.0002      0.0001      2795    0.0003      2318   
+        [LND-TO-MED] FinalizePhase1                                                     5400   5400   1        0.0002      0.0001      4584    0.0003      480    
+        [MED-TO-WAV] FinalizePhase1                                                     5504   5504   1        0.0001      0.0001      3413    0.0004      5499   
+        [MED-TO-GLC] FinalizePhase1                                                     5504   5504   1        0.0001      0.0001      2795    0.0008      5416   
+        [ATM-TO-MED] FinalizePhase1                                                     5400   5400   1        0.0001      0.0001      2624    0.0003      481    
+        [WAV-TO-MED] FinalizePhase1                                                     5504   5504   1        0.0001      0.0001      4591    0.0004      5453   
+        [GLC-TO-MED] FinalizePhase1                                                     5504   5504   1        0.0001      0.0001      4908    0.0004      5430   
+        [ROF-TO-MED] FinalizePhase1                                                     5400   5400   1        0.0001      0.0001      4355    0.0003      2374   
+        [LND] FinalizePhase1                                                            2624   2624   1        0.0001      0.0000      2421    0.0002      670    
+        [ICE] FinalizePhase1                                                            2776   2776   1        0.0001      0.0000      5300    0.0002      2624   
+        [ROF] FinalizePhase1                                                            2624   2624   1        0.0000      0.0000      917     0.0001      672    
+        [GLC] FinalizePhase1                                                            104    104    1        0.0001      0.0000      5416    0.0001      5445   
+        [WAV] FinalizePhase1                                                            104    104    1        0.0001      0.0000      5420    0.0001      5480   
