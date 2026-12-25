@@ -264,3 +264,5 @@ ERROR: Model did not complete - see /glade/derecho/scratch/hannay/b.e30_alpha12a
  ---------------------------------------------------
 2026-12-25 10:33:54: model execution starting 8697234.desched1
  ---------------------------------------------------
+2026-12-25 14:14:51: xmlchange success <command> ./xmlchange RESUBMIT=0  </command>
+ ---------------------------------------------------
