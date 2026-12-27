@@ -426,7 +426,7 @@
       <valid_values>TRUE,FALSE</valid_values>
       <desc>Logical to determine whether run has been submitted with the submit script or not</desc>
     </entry>
-    <entry id="JOB_IDS" value="case.run:8700947.desched1, case.st_archive:8700948.desched1">
+    <entry id="JOB_IDS" value="case.run:8720466.desched1, case.st_archive:8720467.desched1">
       <type>char</type>
       <desc>List of job ids for most recent case.submit</desc>
     </entry>
