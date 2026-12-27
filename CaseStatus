@@ -230,3 +230,5 @@ ERROR: /glade/work/hannay/cesm_tags/cesm3_0_alpha12b/components/cdeps/cime_confi
  ---------------------------------------------------
 2026-12-26 19:34:40: model execution starting 8721084.desched1
  ---------------------------------------------------
+2026-12-26 21:40:11: xmlchange success <command> ./xmlchange JOB_PRIORITY=regular  </command>
+ ---------------------------------------------------
