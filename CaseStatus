@@ -252,3 +252,5 @@ ERROR: /glade/work/hannay/cesm_tags/cesm3_0_alpha12b/components/cdeps/cime_confi
  ---------------------------------------------------
 2026-12-27 17:17:47: xmlchange success <command> ./xmlchange RESUBMIT=0  </command>
  ---------------------------------------------------
+2026-12-27 22:54:11: model execution success 8725820.desched1
+ ---------------------------------------------------
