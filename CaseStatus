@@ -150,3 +150,5 @@
  ---------------------------------------------------
 2026-12-27 17:18:56: xmlchange success <command> ./xmlchange JOB_PRIORITY=special --force  </command>
  ---------------------------------------------------
+2026-12-27 17:22:32: xmlchange success <command> ./xmlchange RESUBMIT=2  </command>
+ ---------------------------------------------------
