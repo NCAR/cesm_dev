@@ -12,3 +12,5 @@
  ---------------------------------------------------
 2026-12-28 13:59:03: xmlchange success <command> ./xmlchange RUN_REFCASE=b.e30_alpha08o.B1850C_MTso.ne30_t232_wgx3.334  </command>
  ---------------------------------------------------
+2026-12-28 13:59:10: xmlchange success <command> ./xmlchange RUN_REFDATE=0101-01-01  </command>
+ ---------------------------------------------------
