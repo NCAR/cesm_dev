@@ -1,8 +1,15 @@
 MEKE_IC_override_pointer = "rpointer.ocn.0101-01-01-00000"
 
+
+! changes the resolution scaling function to reduce KHTR and KHTH in the tropics
+KH_RES_FN_POWER = 8
+KH_RES_SCALE_COEF = 1.0
+VISC_RES_FN_POWER = 8
+VISC_RES_SCALE_COEF = 1.0
+
 ATM_ALT_CO2_OPT = "constant"
-USE_KH_BG_2D = False 
-TAPER_LEITHY = False 
+USE_KH_BG_2D = False
+TAPER_LEITHY = False
 
 KPP%
 KPP_NONSOLAR_BUOY_FLUX_BUG = False
