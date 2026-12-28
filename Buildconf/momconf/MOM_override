@@ -3,6 +3,10 @@
         MOM6 parameter changes may be made via SourceMods or user_nl_mom
         within CASEROOT.*/
 MEKE_IC_override_pointer = "rpointer.ocn.0101-01-01-00000"
+#override KH_RES_FN_POWER = 8
+#override KH_RES_SCALE_COEF = 1.0
+VISC_RES_FN_POWER = 8
+#override VISC_RES_SCALE_COEF = 1.0
 ATM_ALT_CO2_OPT = "constant"
 #override USE_KH_BG_2D = False
 #override TAPER_LEITHY = False
