@@ -1,0 +1,18 @@
+#!/bin/bash
+
+set -e
+
+# Created 2026-12-28 13:57:48
+
+CASEDIR="/glade/campaign/cesm/cesmdata/cseg/runs/cesm2_0/b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.456"
+
+/glade/work/gmarques/cesm.sandboxes/cesm3_0_a12b/cime/scripts/create_newcase --compset 1850_CAM70%LT_CLM60%BGC-CROP_CICE_MOM6%MARBL-BIO_MOSART_DGLC%NOEVOLVE_WW3_SESP --res ne30pg3_t233_wg37 --case b.e30_alpha12b.B1850_LTso.ne30_t233_wgx3.456 --run-unsupported --project cesm0002
+
+cd "${CASEDIR}"
+
+./xmlchange CAM_CONFIG_OPTS="-pcols 9" --append
+
+./xmlchange CASE_GIT_REPOSITORY=git@github.com:NCAR/cesm_dev.git
+
+./case.setup
+

@@ -1,0 +1,10 @@
+2026-12-28 13:58:32: xmlchange success <command> ./xmlchange CAM_CONFIG_OPTS=-pcols 9 --append  </command>
+ ---------------------------------------------------
+2026-12-28 13:58:42: xmlchange success <command> ./xmlchange CASE_GIT_REPOSITORY=git@github.com:NCAR/cesm_dev.git  </command>
+ ---------------------------------------------------
+2026-12-28 13:58:46: case.setup starting 
+ ---------------------------------------------------
+2026-12-28 13:58:49: case.setup success 
+ ---------------------------------------------------
+2026-12-28 13:58:49:   local git repository created
+ ---------------------------------------------------
