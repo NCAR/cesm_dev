@@ -34,3 +34,5 @@ cd "${CASEDIR}"
 
 ./xmlchange RESUBMIT=7,STOP_N=4,STOP_OPTION=nyears
 
+./case.build
+
