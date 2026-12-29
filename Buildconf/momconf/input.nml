@@ -27,7 +27,7 @@
 /
 
 &nam_stochy
-    stochini = .false.
+    stochini = .true.
     new_lscale = .true.
     OCNSKEB = 1.0
     OCNSKEB_LSCALE = 300e3
