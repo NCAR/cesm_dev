@@ -58,3 +58,5 @@ cd "${CASEDIR}"
 
 ./xmlchange OCN_DIAG_MODE=cmip7
 
+./xmlchange MARBL_DIAG_MODE=cmip7
+
