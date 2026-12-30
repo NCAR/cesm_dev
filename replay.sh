@@ -54,3 +54,5 @@ cd "${CASEDIR}"
 
 ./xmlchange MARBL_DIAG_MODE=cmip7
 
+./case.submit
+
