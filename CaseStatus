@@ -54,3 +54,5 @@
  ---------------------------------------------------
 2026-12-29 18:38:46: case.submit success case.run:8762746.desched1, case.st_archive:8762747.desched1
  ---------------------------------------------------
+2026-12-29 20:59:43: xmlchange success <command> ./xmlchange OCN_DIAG_MODE=cmip7  </command>
+ ---------------------------------------------------

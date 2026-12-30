@@ -54,3 +54,5 @@ cd "${CASEDIR}"
 
 ./case.submit
 
+./xmlchange OCN_DIAG_MODE=cmip7
+
