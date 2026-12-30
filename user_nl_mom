@@ -1,42 +1,48 @@
-!---------------------------------------------------------------------
-! Users should add all user specific MOM_input parameter changes after
-! these comments as follows:
-!   parameter_name = new_parameter_value
-!
-! If the parameter belongs to a parameter block, enter it within the
-! block, or prefixed with the block name, e.g., change N_SMOOTH within
-! the KPP block as follows:
-!   KPP%
-!   N_SMOOTH = 3
-!   %KPP
-! or:
-!   KPP%N_SMOOTH = 3
-!
-! Note: The parameter changes added to this file will automatically be
-!       applied to:
-!   $RUNDIR/MOM_override
-!
-! The diag_table may be changed via lines of the form
-!   diag_table%<stream>%<key> <operator> <value>
-! where <stream> is the name of an output file, e.g., h.native for the
-! files ${CASE}.mom6.h.native.*.nc, and <key> is fields, module, or a
-! file setting (see param_templates/diag_table.yaml), e.g.:
-!   diag_table%h.native%fields += MLD_0125, Kd_heat:Kd_heat_max:max
-!   diag_table%h.native%fields -= KE
-!   diag_table%h.sfc%output_freq = 5
-!   diag_table%h.z%fields = none
-! Fields are given as name[:output_name[:reduction]], and are removed
-! by output name. A new stream also needs the diagnostics module of its
-! fields (ocean_model, ocean_model_z or ocean_model_rho2), e.g.:
-!   diag_table%h.mine%module = ocean_model_z
-!   diag_table%h.mine%fields = thetao, so
-!
-! WARNING: If a MOM_override file is placed in SourceMods/src.mom/,
-! any additional parameter changes in this file will trigger an error,
-! and so will diag_table changes if a diag_table (or
-! diag_table.unresolved) file is placed there.
-!
-! Parameters:
-!---------------------------------------------------------------------
+MEKE_IC_override_pointer = "rpointer.ocn.0101-01-01-00000"
 
+ATM_ALT_CO2_OPT = "constant"
+USE_KH_BG_2D = False 
+TAPER_LEITHY = False 
 
+KPP%
+KPP_NONSOLAR_BUOY_FLUX_BUG = False
+%KPP
+
+USE_REGIONAL_DYES = True
+NUM_DYE_TRACERS = 2
+DYE_SOURCE_MINLON = -200.0, -62.0
+DYE_SOURCE_MAXLON = -172.0, -40.0
+DYE_SOURCE_MINLAT = -79.0, -79.0
+DYE_SOURCE_MAXLAT = -75.5, -74.5
+DYE_SOURCE_MINDEPTH = 400.0, 300.0
+DYE_SOURCE_MAXDEPTH = 1500.0, 1500.0
+
+BBL_EFFIC = 0.01
+NL_VSTRESS = True
+
+! HYBRID_MAP test 4 (2026-11-13)
+ALE_COORDINATE_CONFIG = "HYBRID_MAP:/glade/work/gmarques/mom6_input/hm4.nc,map,sigma2,dz"
+
+! Fix for noise-triggered CVMix convection in vanished bottom layers
+! (new parameters in SourceMods/src.mom/MOM_CVMix_conv.F90)
+CVMix_CONVECTION%
+CONV_VANISHED_THICKNESS = 0.01
+
+%CVMix_CONVECTION
+
+! MARBL IC's
+MARBL_TRACERS_IC_FILE_OVERRIDE_POINTER = ""
+MARBL_TRACERS_IC_FILE_IS_Z = True
+MARBL_TRACERS_IC_FILE = "/glade/derecho/scratch/hannay/archive/b.e30_alpha09d_m.B1850C_MTso_Gris_Marbl.ne30_t233_wgx3.377/ocn/hist/b.e30_alpha09d_m.B1850C_MTso_Gris_Marbl.ne30_t233_wgx3.377.mom6.h.bgc.z.0301-12.nc"
+AH = 2.0E+12
+LEITH_BI_CONST = 90.0
+LEITHY_CK = 0.88
+MEKE_GMCOEFF= 0.5
+SKEB_GM_COEF = 0.5
+MEKE_FRCOEFF = 0.25
+
+! dye tracers in the rho2, native and z streams (replaces SourceMods/src.mom/diag_table.unresolved of 441;
+! alpha12a lets user_nl_mom edit the streams)
+diag_table%h.rho2%fields   += dye001, dye002
+diag_table%h.native%fields += dye001, dye002
+diag_table%h.z%fields      += dye001, dye002
