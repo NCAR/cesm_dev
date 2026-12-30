@@ -60,3 +60,5 @@ cd "${CASEDIR}"
 
 ./xmlchange MARBL_DIAG_MODE=cmip7
 
+./xmlchange JOB_PRIORITY=special --force
+
